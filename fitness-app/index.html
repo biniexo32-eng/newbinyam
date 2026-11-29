@@ -16,37 +16,53 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&family=Noto+Sans+Ethiopic:wght@400;600&display=swap">
 <style>
-/* Layout: phone-first single column. Date bar sticks to the top, tab bar is fixed at the bottom,
-   and one big calorie ring leads the Today screen. Greens come from gomen, reds from berbere, gold from tsom. */
+/* Layout: phone-first single column. Glass date bar on top, glass tab bar at the bottom,
+   one big calorie ring leads Today. Colour grade: eucalyptus green fading into highland-mist blue,
+   honey for carbs and tsom, soft berbere coral for fat and "over". Surfaces float on soft shadows, not hard borders. */
 :root {
-  --bg: #f1f4ef; --surface: #ffffff; --surface-2: #f7f9f5; --ink: #18221c; --muted: #5a685f; --line: #dbe2da;
-  --accent: #2a7548; --accent-ink: #ffffff; --accent-soft: #e0efe5;
-  --berbere: #b3401a; --berbere-soft: #f7e4da;
-  --tsom: #8f6310; --tsom-soft: #f5ead2;
-  --carbs: #b5861c; --track: #e4e9e2;
-  --figure: #2d3a32; --figure-far: #97a59b; --mat: #dfe7dc;
+  --bg: #edf1ee; --bg-2: #f6f3ee; --surface: #ffffff; --surface-2: #f3f6f3; --ink: #1a2420; --muted: #64716a; --line: #e2e8e3;
+  --accent: #237a62; --accent-2: #3f7f9e; --accent-ink: #ffffff; --accent-soft: #e2efea;
+  --berbere: #c8583f; --berbere-2: #e48d5c; --berbere-soft: #f8e7e0;
+  --tsom: #96681d; --tsom-soft: #f5ecdb;
+  --carbs: #d0973a; --carbs-2: #e9c46e; --track: #e7ece8;
+  --figure: #2d3a32; --figure-far: #97a59b; --mat: #dde6df;
+  --glass: rgb(250 252 250 / .74);
+  --shadow: 0 1px 2px rgb(24 48 40 / .05), 0 6px 18px rgb(24 48 40 / .06);
+  --shadow-lift: 0 2px 6px rgb(24 48 40 / .08), 0 14px 30px rgb(24 48 40 / .11);
+  --grad-accent: linear-gradient(135deg, var(--accent), var(--accent-2));
+  --grad-warm: linear-gradient(90deg, var(--carbs), var(--carbs-2));
+  --grad-hot: linear-gradient(90deg, var(--berbere), var(--berbere-2));
+  --ease: cubic-bezier(.22, .8, .24, 1);
   --display: 'Sora', 'Noto Sans Ethiopic', system-ui, sans-serif;
   --body: 'Inter', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --am: 'Noto Sans Ethiopic', 'Nyala', 'Abyssinica SIL', system-ui, sans-serif;
-  --r: 14px;
+  --r: 18px;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #101512; --surface: #18201b; --surface-2: #1d2620; --ink: #e8eee9; --muted: #9aa89f; --line: #2a352e;
-    --accent: #5cc187; --accent-ink: #0c1a11; --accent-soft: #1d3326;
-    --berbere: #f08a5f; --berbere-soft: #3a2219;
-    --tsom: #e2b453; --tsom-soft: #33291a;
-    --carbs: #e0b54a; --track: #27312b; --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #243029;
+    --bg: #0d1412; --bg-2: #111820; --surface: #16201e; --surface-2: #1b2725; --ink: #e5ece8; --muted: #93a29a; --line: #24302d;
+    --accent: #4cc7a0; --accent-2: #72b2d6; --accent-ink: #052019; --accent-soft: #183229;
+    --berbere: #ef866a; --berbere-2: #f4ad79; --berbere-soft: #3a231d;
+    --tsom: #e3b766; --tsom-soft: #32291b;
+    --carbs: #e2b05a; --carbs-2: #efcd87; --track: #22302c;
+    --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #22302b;
+    --glass: rgb(18 27 25 / .72);
+    --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 22px rgb(0 0 0 / .22);
+    --shadow-lift: 0 2px 6px rgb(0 0 0 / .35), 0 16px 34px rgb(0 0 0 / .32);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #101512; --surface: #18201b; --surface-2: #1d2620; --ink: #e8eee9; --muted: #9aa89f; --line: #2a352e;
-  --accent: #5cc187; --accent-ink: #0c1a11; --accent-soft: #1d3326;
-  --berbere: #f08a5f; --berbere-soft: #3a2219;
-  --tsom: #e2b453; --tsom-soft: #33291a;
-  --carbs: #e0b54a; --track: #27312b; --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #243029;
-  color-scheme: dark;
+    --bg: #0d1412; --bg-2: #111820; --surface: #16201e; --surface-2: #1b2725; --ink: #e5ece8; --muted: #93a29a; --line: #24302d;
+    --accent: #4cc7a0; --accent-2: #72b2d6; --accent-ink: #052019; --accent-soft: #183229;
+    --berbere: #ef866a; --berbere-2: #f4ad79; --berbere-soft: #3a231d;
+    --tsom: #e3b766; --tsom-soft: #32291b;
+    --carbs: #e2b05a; --carbs-2: #efcd87; --track: #22302c;
+    --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #22302b;
+    --glass: rgb(18 27 25 / .72);
+    --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 8px 22px rgb(0 0 0 / .22);
+    --shadow-lift: 0 2px 6px rgb(0 0 0 / .35), 0 16px 34px rgb(0 0 0 / .32);
+    color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); -webkit-tap-highlight-color: transparent; }
@@ -216,6 +232,68 @@ nav.tabs button[aria-current="page"] { color: var(--accent); font-weight: 600; }
   @keyframes up { from { transform: translateY(24px); opacity: .6; } }
   .ring circle.val { transition: stroke-dashoffset .5s ease; }
 }
+
+/* ===== Polish: colour grading, depth and motion ===== */
+html { background: var(--bg); }
+body { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%) fixed; min-height: 100%; }
+header.bar { background: var(--glass); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); border-bottom-color: transparent; box-shadow: 0 1px 0 var(--line); }
+.brand span { background: var(--grad-accent); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.card { border-color: transparent; box-shadow: var(--shadow); }
+.btn { transition: transform .18s var(--ease), box-shadow .25s var(--ease), background-color .25s, color .25s, border-color .25s; }
+.btn:active, .iconbtn:active, .chip:active, .daydot:active { transform: scale(.96); }
+.btn.primary { background: var(--grad-accent); border-color: transparent; box-shadow: 0 8px 18px -8px var(--accent); }
+.btn.danger { border-color: color-mix(in srgb, var(--berbere) 55%, transparent); }
+.iconbtn, .chip, .daydot { transition: transform .18s var(--ease), background-color .25s, color .25s, border-color .25s, box-shadow .25s; }
+.chip { border-color: var(--line); }
+.chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 45%, transparent); font-weight: 600; }
+.chip.tsom[aria-pressed="true"] { background: var(--tsom-soft); color: var(--tsom); border-color: color-mix(in srgb, var(--tsom) 45%, transparent); }
+.banner { background: linear-gradient(120deg, var(--tsom-soft), color-mix(in srgb, var(--tsom-soft) 55%, var(--surface))); }
+.tip { background: linear-gradient(120deg, var(--tsom-soft), color-mix(in srgb, var(--tsom-soft) 50%, var(--surface))); }
+.food, .exrow, .excard { border-color: transparent; box-shadow: var(--shadow); transition: transform .22s var(--ease), box-shadow .3s var(--ease); }
+@media (hover: hover) { .food:hover, .exrow:hover, .excard:hover, .card.routine:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); } }
+.food:active, .exrow:active, .excard:active { transform: scale(.985); }
+.search, label.field input, label.field select, .stepper input { transition: border-color .2s, box-shadow .2s; }
+.search:focus, label.field input:focus, label.field select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+.meter { background: var(--track); }
+.meter i { transition: width .7s var(--ease); }
+.nextbox { background: linear-gradient(135deg, var(--accent-soft), color-mix(in srgb, var(--accent-soft) 35%, var(--surface))); border-color: transparent; }
+.daydot.done { background: var(--grad-accent); border-color: transparent; }
+.stage { border-color: transparent; background: radial-gradient(120% 90% at 30% 10%, var(--surface), var(--surface-2)); }
+.timer { background: radial-gradient(120% 70% at 50% 0%, var(--accent-soft), var(--bg) 60%); }
+.toast { box-shadow: var(--shadow-lift); }
+.sheet { border-top: 0; box-shadow: 0 -10px 40px rgb(0 0 0 / .18); }
+.sheet::before { content: ""; display: block; width: 40px; height: 4px; border-radius: 4px; background: var(--line); margin: 8px auto 0; }
+.scrim { background: rgb(8 16 14 / .42); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+/* Photo colour grade: calm the saturated gym backgrounds so photos sit inside the app's palette */
+.photo img { filter: saturate(.72) contrast(1.05) brightness(1.03); }
+.photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgb(35 122 98 / .10), rgb(12 30 26 / .30)); mix-blend-mode: multiply; }
+/* Tab bar: glass + sliding pill */
+nav.tabs { background: var(--glass); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); border-top-color: transparent; box-shadow: 0 -1px 0 var(--line); }
+nav.tabs .wrap { position: relative; }
+nav.tabs button { position: relative; z-index: 1; transition: color .25s; }
+.tab-ind { position: absolute; top: 6px; left: max(16px, env(safe-area-inset-left, 0px)); width: calc((100% - max(16px, env(safe-area-inset-left, 0px)) - max(16px, env(safe-area-inset-right, 0px))) / 5); height: 30px; transform: translateX(calc(var(--ti, 0) * 100%)); transition: transform .42s var(--ease); pointer-events: none; }
+.tab-ind::before { content: ""; position: absolute; inset: 0 22%; border-radius: 999px; background: var(--accent-soft); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter > * { animation: rise .55s var(--ease) both; animation-delay: calc(var(--i, 0) * 45ms); }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+  .enter .ring circle.val { animation: ringIn 1.1s var(--ease) both .1s; }
+  @keyframes ringIn { from { stroke-dashoffset: var(--c); } }
+  .ring circle.val { transition: stroke-dashoffset .8s var(--ease), stroke .3s; }
+  .sheet { animation: sheetUp .42s var(--ease) both; }
+  @keyframes sheetUp { from { transform: translateY(40px); opacity: 0; } }
+  .scrim:not([hidden]) { animation: fade .3s ease both; }
+  @keyframes fade { from { opacity: 0; } }
+  .toast:not([hidden]) { animation: toastIn .35s var(--ease) both; }
+  @keyframes toastIn { from { opacity: 0; transform: translate(-50%, 10px) scale(.96); } }
+  .timer:not([hidden]) .inner { animation: rise .45s var(--ease) both; }
+  .timer .count { transition: color .3s; }
+  .daydot.next { animation: breathe 2.4s ease-in-out infinite; }
+  @keyframes breathe { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 16%, transparent); } }
+  .entry, .food, .exrow { animation: rise .4s var(--ease) both; }
+  nav.tabs button[aria-current="page"] svg { animation: pop .4s var(--ease); }
+  @keyframes pop { 40% { transform: scale(1.18) translateY(-1px); } }
+}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -226,6 +304,7 @@ nav.tabs button[aria-current="page"] { color: var(--accent); font-weight: 600; }
 <main class="wrap" id="view"></main>
 
 <nav class="tabs" aria-label="Main"><div class="wrap">
+  <span class="tab-ind" aria-hidden="true"></span>
   <button data-tab="today"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Today</button>
   <button data-tab="food"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/></svg>Food</button>
   <button data-tab="move"><svg viewBox="0 0 24 24"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg>Workout</button>
@@ -400,7 +479,9 @@ function renderHeader() {
 }
 function go(tab) {
   ANIM.stop();
+  ui.enter = true;
   ui.tab = tab;
+  $('.tab-ind').style.setProperty('--ti', TABS.indexOf(tab));
   document.querySelectorAll('nav.tabs button').forEach((b) => b.setAttribute('aria-current', b.dataset.tab === tab ? 'page' : 'false'));
   try { if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab); } catch {}
   render();
@@ -409,10 +490,24 @@ function go(tab) {
 function render() {
   renderHeader();
   const v = $('#view');
+  const entering = ui.enter; ui.enter = false;
   ({ today: renderToday, food: renderFood, move: renderMove, progress: renderProgress, me: renderMe }[ui.tab] || renderToday)(v);
+  // Screens slide in, card by card, only when you switch tabs (not on every small update).
+  v.classList.remove('enter');
+  if (entering) { [...v.children].forEach((c, i) => c.style.setProperty('--i', Math.min(i, 8))); void v.offsetWidth; v.classList.add('enter'); countUp(v); }
+}
+const reduceMotion = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } };
+// Numbers marked data-count roll up from 0 to their value.
+function countUp(root) {
+  if (reduceMotion()) return;
+  root.querySelectorAll('[data-count]').forEach((el) => {
+    const end = +el.dataset.count, t0 = performance.now(), dur = 900;
+    const step = (now) => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(end * e); if (k < 1 && el.isConnected) requestAnimationFrame(step); };
+    el.textContent = '0'; requestAnimationFrame(step);
+  });
 }
 function toast(msg) {
-  const t = $('#toast'); t.textContent = msg; t.hidden = false;
+  const t = $('#toast'); t.textContent = msg; t.hidden = true; void t.offsetWidth; t.hidden = false;
   clearTimeout(toast.t); toast.t = setTimeout(() => (t.hidden = true), 1800);
 }
 
@@ -442,9 +537,13 @@ function renderToday(v) {
       <div class="ring ${over ? 'over' : ''}">
         <svg viewBox="0 0 150 150" aria-hidden="true">
           <circle cx="75" cy="75" r="64" fill="none" stroke="var(--track)" stroke-width="12"/>
-          <circle class="val" cx="75" cy="75" r="64" fill="none" stroke="${over ? 'var(--berbere)' : 'var(--accent)'}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}"/>
+          <defs>
+            <linearGradient id="rg-ok" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--accent-2)"/><stop offset="1" style="stop-color:var(--accent)"/></linearGradient>
+            <linearGradient id="rg-hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--berbere-2)"/><stop offset="1" style="stop-color:var(--berbere)"/></linearGradient>
+          </defs>
+          <circle class="val" cx="75" cy="75" r="64" fill="none" stroke="url(#${over ? 'rg-hot' : 'rg-ok'})" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}" style="--c:${C}"/>
         </svg>
-        <div class="center"><b class="num">${fmt(Math.abs(left))}</b><small>${over ? 'kcal over' : 'kcal left'}</small></div>
+        <div class="center"><b class="num" data-count="${Math.round(Math.abs(left))}">${fmt(Math.abs(left))}</b><small>${over ? 'kcal over' : 'kcal left'}</small></div>
       </div>
       <div class="kv">
         <div><span>Eaten</span><b>${fmt(t.kcal)} kcal</b></div>
@@ -454,7 +553,7 @@ function renderToday(v) {
     </div>
 
     <div class="card"><div class="macros">
-      ${mBar('Protein', t.p, T?.protein, 'var(--accent)')}${mBar('Carbs', t.c, T?.carbs, 'var(--carbs)')}${mBar('Fat', t.f, T?.fat, 'var(--berbere)')}
+      ${mBar('Protein', t.p, T?.protein, 'var(--grad-accent)')}${mBar('Carbs', t.c, T?.carbs, 'var(--grad-warm)')}${mBar('Fat', t.f, T?.fat, 'var(--grad-hot)')}
     </div></div>
 
     ${MEALS.map(([id, en, am]) => {
@@ -612,7 +711,7 @@ function renderMove(v) {
 
     <div class="card">
       <div class="row"><div class="grow"><h2>6-week plan</h2><p class="muted small">Easy → Medium → Hard · 3 workouts a week</p></div><b class="num">${doneCount}/${total}</b></div>
-      <div class="meter" style="margin:0"><i style="width:${(doneCount / total) * 100}%;background:var(--accent)"></i></div>
+      <div class="meter" style="margin:0"><i style="width:${(doneCount / total) * 100}%;background:var(--grad-accent)"></i></div>
       ${np ? `<div class="nextbox">
           <div class="row"><div class="grow"><small class="muted">Next workout · ${np.name}</small><h3>${np.title}</h3></div>${lvlTag(np.level)}</div>
           <p class="small muted">${np.list.length} exercises · ${np.sets} sets × ${np.work}s · about ${np.min} min</p>
@@ -725,7 +824,7 @@ function startRoutine(r, onDone) {
       ${note ? `<div class="muted small">${note}</div>` : ''}
       ${muscles ? `<div class="muscles"><span class="dot"></span> ${muscles}</div>` : ''}
       <div class="count num">${left}</div>
-      <div class="meter"><i style="width:${(elapsed / total) * 100}%;background:var(--accent)"></i></div>
+      <div class="meter"><i style="width:${(elapsed / total) * 100}%;background:var(--grad-accent)"></i></div>
       <div class="muted">${next ? 'Next: ' + esc(next[0]) : 'Last one!'}</div>
       <div class="row"><button class="btn" id="t-pause">${paused ? 'Resume' : 'Pause'}</button><button class="btn" id="t-skip">Skip</button><button class="btn danger" id="t-stop">Finish</button></div>
     </div>`;
@@ -1054,7 +1153,7 @@ function openGuide(id) {
   openSheet(`
     <div class="row"><div class="grow"><h2>${ex.name} <span class="am muted small">${ex.am}</span></h2><div class="muted small">${ex.muscles.map((k) => MUSCLES[k].label).join(' · ')}</div></div><button class="iconbtn" id="sheet-close" aria-label="Close">×</button></div>
     <div class="stage"><canvas id="ex-canvas"></canvas><div class="legend"><span class="dot"></span> Glowing = muscles doing the work</div></div>
-    <div class="meter" style="margin:0"><i id="ex-prog" style="width:0;background:var(--accent)"></i></div>
+    <div class="meter" style="margin:0"><i id="ex-prog" style="width:0;background:var(--grad-accent)"></i></div>
     <div class="row small muted"><span id="ex-step">Step 1 of 4</span><span class="grow"></span><span id="ex-time" class="num">0:00 / ${mmss(total)}</span></div>
     <p class="steptext" id="ex-text">${ex.steps[0]}</p>
     <div class="chips">${muscleChips(ex)}</div>
@@ -1145,7 +1244,7 @@ function renderMe(v) {
   v.innerHTML = `
     <div><h1>My goal</h1><p class="muted small">Everything stays on this phone. No account needed.</p></div>
     ${T ? `<div class="card">
-      <div class="row"><div class="grow"><small class="muted">Your daily calorie goal</small><div class="big">${fmt(T.kcal)} kcal</div></div></div>
+      <div class="row"><div class="grow"><small class="muted">Your daily calorie goal</small><div class="big"><span data-count="${T.kcal}">${fmt(T.kcal)}</span> kcal</div></div></div>
       <div class="kv">
         <div><span>Body at rest (BMR)</span><b>${fmt(T.bmr)} kcal</b></div>
         <div><span>With your activity</span><b>${fmt(T.tdee)} kcal</b></div>
