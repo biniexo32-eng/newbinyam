@@ -19,18 +19,15 @@ everything is saved on the user's own phone.
   and calves, each sorted Easy → Medium → Hard, with real photos, main/secondary muscles, equipment and steps.
 - **Meal photo scan**: take a photo of your plate and Claude estimates each food, the grams and the calories; you can
   adjust the grams before adding it. Works when the app is opened inside the Claude app (it uses the viewer's own Claude).
-- **Coach tips**: personal tips from your food, protein, fat, water, sleep, steps, workouts and fasting days.
+- **Coach tips**: personal tips from your food, protein, fat, water, sleep, workouts and fasting days.
   Inside Claude there is also an "Ask AI coach" button for a short personal plan.
-- **Move tracker** (phone motion sensors, three modes):
-  - *Walk & run*: counts steps and detects still / walking / brisk walking / running, with distance and calories.
+- **Move tracker** (phone motion sensors, two modes):
   - *Count reps*: squats, lunges, high knees, sit-ups, biceps curls (phone tilt), jumping jacks, jump rope, burpees,
     squat jumps, shoulder press, Eskista shakes (motion bounces) and push-ups (touch the screen with your chest).
-    Each exercise says where to hold the phone; ±1 buttons fix any miscount.
+    Each exercise shows a demo (3D animation with glowing muscles, or real photos) and where to hold the phone.
   - *Any sport*: dancing, football, cycling, housework and more, measured as light / moderate / vigorous effort.
-  Results are saved as workouts with calories. Sensors work in the installed web app (GitHub Pages → Add to Home
-  screen); the Claude app blocks them, but push-ups by touch work everywhere. All-day background counting would need
-  a native app.
-- **Daily check-in**: water glasses (target from your weight and workouts), sleep and steps.
+  Sensors work in the installed web app (GitHub Pages → Add to Home screen); push-ups by touch work everywhere.
+- **Daily check-in**: water glasses (target from your weight and workouts) and sleep.
 - **Health numbers**: BMI calculator with gauge and healthy weight range, body fat % (US Navy tape method),
   waist-to-height ratio, daily water, protein need, heart-rate zones, BMR and daily energy.
 - **Progress**: weight trend and last 7 days of calories.

@@ -1,5 +1,5 @@
 // Offline support: keep the app's own files on the phone. Bump VERSION after changing them.
-const VERSION = 'gebetafit-v7';
+const VERSION = 'gebetafit-v8';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './exercises.json'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(
