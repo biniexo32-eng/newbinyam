@@ -362,6 +362,25 @@ label.btn { display: block; text-align: center; cursor: pointer; }
   @keyframes live { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--berbere) 22%, transparent); } }
   .mvbar .meter i { transition: width .9s var(--ease); }
 }
+
+/* ===== Move tracker modes ===== */
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); padding: 4px; gap: 4px; border-radius: 12px; background: var(--surface-2); }
+.seg button { border: 0; background: transparent; padding: 8px 4px; border-radius: 9px; font-size: 13.5px; font-weight: 600; color: var(--muted); transition: background .25s, color .25s, box-shadow .25s; }
+.seg button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+.exchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.place { display: grid; gap: 3px; padding: 12px; border-radius: 12px; background: linear-gradient(135deg, var(--accent-soft), color-mix(in srgb, var(--accent-soft) 35%, var(--surface))); }
+.place span { font-size: 14px; } .place small { color: var(--muted); }
+.sense { height: 8px; border-radius: 999px; background: var(--track); overflow: hidden; }
+.sense i { display: block; height: 100%; width: 0; border-radius: 999px; background: var(--grad-accent); transition: width .25s linear; }
+.tappad { width: min(240px, 70vw); aspect-ratio: 1; justify-self: center; border-radius: 50%; border: 0; display: grid; place-content: center; gap: 4px; color: var(--accent-ink); background: radial-gradient(circle at 35% 30%, var(--accent-2), var(--accent)); box-shadow: 0 18px 40px -14px var(--accent); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.tappad span { font: 700 72px/1 var(--display); }
+.tappad small { font-size: 13px; opacity: .9; }
+.tappad:active { transform: scale(.96); }
+.t-light { background: var(--accent-2); } .t-moderate { background: var(--grad-accent); } .t-vigorous { background: var(--grad-hot); }
+@media (prefers-reduced-motion: no-preference) {
+  .bump { animation: bump .35s var(--ease); }
+  @keyframes bump { 40% { transform: scale(1.12); } }
+}
 </style>
 
 <header class="bar"><div class="wrap">
@@ -787,6 +806,8 @@ function renderMove(v) {
   v.innerHTML = `
     <div><h1>Workout</h1><p class="muted small">Start easy, get stronger every week.</p></div>
 
+    ${moveCard()}
+
     <div class="card">
       <div class="row"><div class="grow"><h2>6-week plan</h2><p class="muted small">Easy → Medium → Hard · 3 workouts a week</p></div><b class="num">${doneCount}/${total}</b></div>
       <div class="meter" style="margin:0"><i style="width:${(doneCount / total) * 100}%;background:var(--grad-accent)"></i></div>
@@ -837,6 +858,7 @@ function renderMove(v) {
   v.querySelectorAll('[data-x]').forEach((b) => (b.onclick = () => openExercise(b.dataset.x)));
   v.querySelectorAll('[data-plan]').forEach((b) => (b.onclick = () => { const [w, d] = b.dataset.plan.split(',').map(Number); openPlanDay(w, d); }));
   $('#plan-start')?.addEventListener('click', () => startPlan(np));
+  mountMove(v);
   $('#plan-see')?.addEventListener('click', () => openPlanDay(nx[0], nx[1]));
   $('#plan-reset')?.addEventListener('click', () => { ui.confirmPlanReset = true; render(); });
   $('#plan-reset-no')?.addEventListener('click', () => { ui.confirmPlanReset = false; render(); });
@@ -1550,43 +1572,32 @@ function mountBody(v) {
   });
 }
 
-/* ===================== Move tracker: steps + walk/run detection from motion sensors ===================== */
-// Pure step detector so it can be tested without a phone: feed it (timeMs, ax, ay, az, rotDegPerSec).
+/* ===================== Move tracker: steps, reps for many exercises, and effort for any sport ===================== */
+// Pure detectors (testable without a phone). Feed them (timeMs, ax, ay, az) from accelerationIncludingGravity.
 function makeStepDetector() {
-  let grav = 9.81, smooth = 0, armed = false, lastStep = -1e9, peak = 0, peakAvg = 3, gyroAvg = 0;
-  const steps = [];                                     // timestamps of recent steps (ms)
+  let grav = 9.81, smooth = 0, armed = false, lastStep = -1e9, peak = 0, peakAvg = 3;
+  const steps = [];
   return {
-    sample(t, ax, ay, az, rot = 0) {
+    sample(t, ax, ay, az) {
       const m = Math.hypot(ax, ay, az);
-      grav += (m - grav) * 0.08;                        // slow average = gravity
-      smooth += (m - grav - smooth) * 0.35;             // fast smoothing of the movement part
-      gyroAvg += (rot - gyroAvg) * 0.05;
-      const thr = Math.max(1.1, peakAvg * 0.45);       // adapts to how hard you move
+      grav += (m - grav) * 0.08; smooth += (m - grav - smooth) * 0.35;
+      const thr = Math.max(1.1, peakAvg * 0.45);
       let step = false;
       if (smooth > thr) { armed = true; peak = Math.max(peak, smooth); }
-      else if (armed && smooth < thr * 0.4) {           // peak finished → one step
-        armed = false;
-        const dt = t - lastStep;
-        if (dt > 240) {                                 // max ~4 steps per second
-          peakAvg += (peak - peakAvg) * 0.2;
-          if (dt < 2500 || steps.length === 0 || t - steps[steps.length - 1] > 2500) { steps.push(t); step = true; }
-          lastStep = t;
-        }
+      else if (armed && smooth < thr * 0.4) {
+        armed = false; const dt = t - lastStep;
+        if (dt > 240) { peakAvg += (peak - peakAvg) * 0.2; steps.push(t); step = true; lastStep = t; }
         peak = 0;
       }
       while (steps.length && t - steps[0] > 10000) steps.shift();
       return step;
     },
-    cadence(t) { const recent = steps.filter((s) => t - s < 6000); return recent.length < 3 ? 0 : (recent.length - 1) / ((recent[recent.length - 1] - recent[0]) / 60000); },
+    cadence(t) { const r = steps.filter((s) => t - s < 6000); return r.length < 3 ? 0 : (r.length - 1) / ((r[r.length - 1] - r[0]) / 60000); },
     moving(t) { return steps.length > 0 && t - steps[steps.length - 1] < 3000; },
     intensity() { return peakAvg; },
-    gyro() { return gyroAvg; },
+    level() { return Math.min(1, Math.abs(smooth) / 6); },
   };
 }
-const MOVE_TYPES = {
-  still: { label: 'Still', met: 0 }, walk: { label: 'Walking', met: 3.5 },
-  brisk: { label: 'Brisk walking', met: 4.3 }, run: { label: 'Running', met: 8.5 },
-};
 function classify(det, t) {
   if (!det.moving(t)) return 'still';
   const c = det.cadence(t);
@@ -1594,98 +1605,227 @@ function classify(det, t) {
   if (c >= 112) return 'brisk';
   return 'walk';
 }
+// Tilt reps: the phone's angle moves away from the start position and back (thigh in squats, torso in sit-ups, forearm in curls).
+function makeTiltDetector(ex) {
+  let g = null, base = null, n = 0, armed = false, last = -1e9, angle = 0;
+  return {
+    sample(t, x, y, z) {
+      g = g ? [g[0] + (x - g[0]) * 0.25, g[1] + (y - g[1]) * 0.25, g[2] + (z - g[2]) * 0.25] : [x, y, z];
+      if (n < 25) { base = base ? base.map((b, i) => b + (g[i] - b) / (n + 1)) : [...g]; n++; return false; }   // first 0.5 s = start position
+      const cos = (g[0] * base[0] + g[1] * base[1] + g[2] * base[2]) / (Math.hypot(...g) * Math.hypot(...base) || 1);
+      angle = deg(Math.acos(Math.max(-1, Math.min(1, cos))));
+      if (angle > ex.hi) armed = true;
+      else if (armed && angle < ex.lo) { armed = false; if (t - last > ex.gap) { last = t; return true; } }
+      return false;
+    },
+    level() { return Math.min(1, angle / (ex.hi * 1.25)); },
+  };
+}
+// Bounce reps: a sharp up-and-down push in acceleration (jumps, shakes, presses).
+function makeBounceDetector(ex) {
+  let grav = null, sm = 0, armed = false, last = -1e9, peak = 0, peakAvg = ex.thr * 1.6, lvl = 0;
+  return {
+    sample(t, x, y, z) {
+      const m = Math.hypot(x, y, z);
+      grav = grav == null ? m : grav + (m - grav) * 0.05; sm += (m - grav - sm) * 0.4; lvl += (Math.abs(sm) - lvl) * 0.1;
+      const thr = Math.max(ex.thr, peakAvg * 0.45);
+      if (sm > thr) { armed = true; peak = Math.max(peak, sm); }
+      else if (armed && sm < thr * 0.3) {
+        armed = false; const ok = t - last > ex.gap;
+        if (ok) { last = t; peakAvg += (peak - peakAvg) * 0.2; }
+        peak = 0; return ok;
+      }
+      return false;
+    },
+    level() { return Math.min(1, lvl / ex.thr); },
+  };
+}
+// Effort for any sport: how much the phone moves each second.
+function makeEffortMeter() {
+  let grav = null, sum = 0, cnt = 0, lvl = 0;
+  return {
+    sample(t, x, y, z) { const m = Math.hypot(x, y, z); grav = grav == null ? m : grav + (m - grav) * 0.05; const d = Math.abs(m - grav); sum += d; cnt++; lvl += (d - lvl) * 0.1; return false; },
+    take() { const a = cnt ? sum / cnt : 0; sum = 0; cnt = 0; return a < 0.45 ? 'still' : a < 1.8 ? 'light' : a < 4 ? 'moderate' : 'vigorous'; },
+    level() { return Math.min(1, lvl / 5); },
+  };
+}
 
-const MT = { on: false, det: null, steps: 0, startedAt: 0, last: 0, type: 'still', secs: { still: 0, walk: 0, brisk: 0, run: 0 }, stepsBy: { walk: 0, brisk: 0, run: 0 }, gotEvent: false, lock: null, timer: 0 };
+const MOVE_TYPES = { still: { label: 'Still', met: 0 }, walk: { label: 'Walking', met: 3.5 }, brisk: { label: 'Brisk walking', met: 4.3 }, run: { label: 'Running', met: 8.5 } };
+const EFFORT = { still: { label: 'Resting', met: 0 }, light: { label: 'Light', met: 3 }, moderate: { label: 'Moderate', met: 5.5 }, vigorous: { label: 'Vigorous', met: 8.5 } };
+const REP_EX = [
+  { id: 'squat', name: 'Squats', how: 'tilt', hi: 50, lo: 22, gap: 900, met: 5, place: 'Phone in your front trouser pocket.' },
+  { id: 'lunge', name: 'Lunges', how: 'tilt', hi: 42, lo: 18, gap: 900, met: 4.5, place: 'Phone in the front pocket of the leg that steps forward.' },
+  { id: 'highknees', name: 'High knees', how: 'tilt', hi: 45, lo: 18, gap: 220, met: 8, place: 'Phone in your front trouser pocket. Counts the pocket-side knee.' },
+  { id: 'situp', name: 'Sit-ups & crunches', how: 'tilt', hi: 28, lo: 10, gap: 900, met: 4, place: 'Hold the phone flat on your chest, then start lying down.' },
+  { id: 'curl', name: 'Biceps curls', how: 'tilt', hi: 75, lo: 30, gap: 900, met: 3.5, place: 'Hold the phone in the curling hand, with the weight or a water bottle.' },
+  { id: 'pushup', name: 'Push-ups', how: 'tap', gap: 500, met: 5, place: 'Put the phone on the floor under your chest. Touch the screen with your chest at the bottom of each push-up.' },
+  { id: 'jacks', name: 'Jumping jacks', how: 'bounce', thr: 4, gap: 450, met: 8, place: 'Phone in your pocket or hand.' },
+  { id: 'rope', name: 'Jump rope', how: 'bounce', thr: 3.5, gap: 220, met: 11, place: 'Phone in your pocket.' },
+  { id: 'burpee', name: 'Burpees', how: 'bounce', thr: 6, gap: 1800, met: 8, place: 'Phone in your pocket. The jump at the end counts each burpee.' },
+  { id: 'squatjump', name: 'Squat jumps', how: 'bounce', thr: 6, gap: 800, met: 8, place: 'Phone in your pocket.' },
+  { id: 'press', name: 'Shoulder press', how: 'bounce', thr: 2, gap: 900, met: 4.5, place: 'Hold the phone in your pressing hand with the weight.' },
+  { id: 'eskista', name: 'Eskista shakes', how: 'bounce', thr: 1.6, gap: 160, met: 6, place: 'Phone in a shirt pocket or held at your chest.' },
+];
+const REPI = Object.fromEntries(REP_EX.map((x) => [x.id, x]));
+const SPORTS = ['Dancing / Eskista', 'Football', 'Basketball', 'Volleyball', 'Cycling', 'Gym class', 'Boxing', 'Swimming (phone in waterproof case)', 'Cleaning & housework', 'Playing with kids', 'Other activity'];
+
+const MT = { on: false };
 const motionSupported = () => typeof window.DeviceMotionEvent !== 'undefined';
+const needsSensors = () => !(MT.mode === 'reps' && MT.ex.how === 'tap');
 function onMotion(e) {
   const a = e.accelerationIncludingGravity; if (!a || a.x == null) return;
   MT.gotEvent = true;
-  const t = e.timeStamp || performance.now(), r = e.rotationRate || {};
-  const rot = Math.hypot(r.alpha || 0, r.beta || 0, r.gamma || 0);
-  if (MT.det.sample(t, a.x, a.y, a.z, rot)) { MT.steps++; const ty = classify(MT.det, t); if (ty !== 'still') MT.stepsBy[ty]++; }
+  const t = e.timeStamp || performance.now();
+  if (MT.mode === 'walk') { if (MT.det.sample(t, a.x, a.y, a.z)) { MT.count++; const ty = classify(MT.det, t); if (ty !== 'still') MT.stepsBy[ty]++; } }
+  else if (MT.det.sample(t, a.x, a.y, a.z)) addRep(t);
 }
+function addRep(t = performance.now()) { MT.count++; MT.lastRep = t; try { navigator.vibrate?.(25); } catch {} const c = $('#mv-count'); if (c) { c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump'); } }
 function moveStats() {
-  const kg = currentKg(), cm = S.profile?.cm || 170;
-  const stride = { walk: cm * 0.00414, brisk: cm * 0.0045, run: cm * 0.0065 };
-  let dist = 0, kcal = 0;
-  for (const k of ['walk', 'brisk', 'run']) { dist += MT.stepsBy[k] * stride[k]; kcal += (MOVE_TYPES[k].met * kg * MT.secs[k]) / 3600; }
-  const active = MT.secs.walk + MT.secs.brisk + MT.secs.run;
-  return { dist, kcal, active, total: Math.round((performance.now() - MT.startedAt) / 1000) };
+  const kg = currentKg(), cm = S.profile?.cm || 170, total = Math.round((performance.now() - MT.startedAt) / 1000);
+  if (MT.mode === 'walk') {
+    const stride = { walk: cm * 0.00414, brisk: cm * 0.0045, run: cm * 0.0065 };
+    let dist = 0, kcal = 0;
+    for (const k of ['walk', 'brisk', 'run']) { dist += MT.stepsBy[k] * stride[k]; kcal += (MOVE_TYPES[k].met * kg * MT.secs[k]) / 3600; }
+    return { total, dist, kcal };
+  }
+  if (MT.mode === 'reps') return { total, active: MT.active, kcal: (MT.ex.met * kg * MT.active) / 3600 };
+  let kcal = 0, active = 0;
+  for (const k of ['light', 'moderate', 'vigorous']) { kcal += (EFFORT[k].met * kg * MT.secs[k]) / 3600; active += MT.secs[k]; }
+  return { total, active, kcal };
 }
 async function startMove() {
-  if (!motionSupported()) return moveMsg('This device or browser has no motion sensors. Use a phone.');
-  try {
-    if (typeof DeviceMotionEvent.requestPermission === 'function') {   // iPhone / iPad ask first
-      const res = await DeviceMotionEvent.requestPermission();
-      if (res !== 'granted') return moveMsg('Motion access was not allowed. Allow motion sensors for this site in your browser settings (iPhone: Settings → Safari → Motion & Orientation Access), then try again.');
-    }
-  } catch { return moveMsg('Motion access is blocked here. Open Gebeta Fit from its website or home-screen icon to count steps.'); }
-  Object.assign(MT, { on: true, det: makeStepDetector(), steps: 0, startedAt: performance.now(), last: performance.now(), type: 'still', gotEvent: false,
-    secs: { still: 0, walk: 0, brisk: 0, run: 0 }, stepsBy: { walk: 0, brisk: 0, run: 0 } });
-  window.addEventListener('devicemotion', onMotion);
+  const mode = ui.mvMode || 'walk';
+  Object.assign(MT, { mode, ex: REPI[ui.mvEx || 'squat'], sport: ui.mvSport || SPORTS[0], count: 0, lastRep: -1e9, active: 0, gotEvent: false, type: 'still' });
+  if (needsSensors()) {
+    if (!motionSupported()) return moveMsg('This device or browser has no motion sensors. Use a phone.');
+    try {
+      if (typeof DeviceMotionEvent.requestPermission === 'function') {
+        const res = await DeviceMotionEvent.requestPermission();
+        if (res !== 'granted') return moveMsg('Motion access was not allowed. Allow motion sensors for this site in your browser settings (iPhone: Settings → Safari → Motion & Orientation Access), then try again.');
+      }
+    } catch { return moveMsg('Motion access is blocked here. Open Gebeta Fit from its website or home-screen icon to use the sensors.'); }
+  }
+  MT.det = mode === 'walk' ? makeStepDetector() : mode === 'sport' ? makeEffortMeter() : MT.ex.how === 'tilt' ? makeTiltDetector(MT.ex) : MT.ex.how === 'bounce' ? makeBounceDetector(MT.ex) : null;
+  MT.secs = mode === 'walk' ? { still: 0, walk: 0, brisk: 0, run: 0 } : { still: 0, light: 0, moderate: 0, vigorous: 0 };
+  MT.stepsBy = { walk: 0, brisk: 0, run: 0 };
+  MT.on = true; MT.startedAt = MT.last = performance.now();
+  if (needsSensors()) window.addEventListener('devicemotion', onMotion);
   try { navigator.wakeLock?.request('screen').then((l) => (MT.lock = l)).catch(() => {}); } catch {}
   clearInterval(MT.timer);
   MT.timer = setInterval(() => {
     const now = performance.now(), dt = (now - MT.last) / 1000; MT.last = now;
-    MT.type = classify(MT.det, now); MT.secs[MT.type] += dt;
-    if (!MT.gotEvent && now - MT.startedAt > 2500) { stopMove(false); moveMsg('No motion data came in. Inside the Claude app, sensors are blocked: open Gebeta Fit from its website or home-screen icon to count steps.'); return; }
+    if (MT.mode === 'walk') { MT.type = classify(MT.det, now); MT.secs[MT.type] += dt; }
+    else if (MT.mode === 'sport') { MT.type = MT.det.take(); MT.secs[MT.type] += dt; }
+    else if (now - MT.lastRep < 8000) MT.active += dt;
+    if (needsSensors() && !MT.gotEvent && now - MT.startedAt > 2500) { stopMove(false); moveMsg('No motion data came in. Inside the Claude app the sensors are blocked: open Gebeta Fit from its website or home-screen icon. Push-ups (tap mode) work everywhere.'); return; }
     paintMove();
   }, 1000);
-  render();
+  ui.moveMsg = ''; render();
 }
 function stopMove(saveIt = true) {
   window.removeEventListener('devicemotion', onMotion); clearInterval(MT.timer); MT.on = false;
   try { MT.lock?.release(); } catch {}
   if (!saveIt) { render(); return; }
-  const st = moveStats(), d = day(todayKey());
-  if (MT.steps > 0) d.steps = (d.steps || 0) + MT.steps;
-  for (const k of ['walk', 'brisk', 'run']) {
-    const min = Math.round(MT.secs[k] / 60);
-    if (min >= 1) d.workouts.push({ name: `${MOVE_TYPES[k].label} (tracked)`, min, kcal: Math.round((MOVE_TYPES[k].met * currentKg() * MT.secs[k]) / 3600) });
+  const st = moveStats(), d = day(todayKey()), kg = currentKg();
+  if (MT.mode === 'walk') {
+    if (MT.count) d.steps = (d.steps || 0) + MT.count;
+    for (const k of ['walk', 'brisk', 'run']) { const min = Math.round(MT.secs[k] / 60); if (min >= 1) d.workouts.push({ name: `${MOVE_TYPES[k].label} (tracked)`, min, kcal: Math.round((MOVE_TYPES[k].met * kg * MT.secs[k]) / 3600) }); }
+    toast(MT.count ? `Saved ${fmt(MT.count)} steps · ${(st.dist / 1000).toFixed(2)} km` : 'No steps counted this time');
+  } else if (MT.mode === 'reps') {
+    if (MT.count) d.workouts.push({ name: `${MT.ex.name}: ${MT.count} reps (tracked)`, min: Math.max(1, Math.round(MT.active / 60)), kcal: Math.max(1, Math.round(st.kcal)) });
+    toast(MT.count ? `Saved ${MT.count} ${MT.ex.name.toLowerCase()}` : 'No reps counted this time');
+  } else {
+    const min = Math.round(st.active / 60);
+    if (min >= 1) d.workouts.push({ name: `${MT.sport} (tracked)`, min, kcal: Math.round(st.kcal) });
+    toast(min >= 1 ? `Saved ${min} active min of ${MT.sport.toLowerCase()}` : 'Less than 1 active minute, not saved');
   }
-  save(); viewDate = todayKey();
-  toast(MT.steps ? `Saved ${fmt(MT.steps)} steps · ${(st.dist / 1000).toFixed(2)} km` : 'No steps counted this time');
-  render();
+  save(); viewDate = todayKey(); render();
 }
 function moveMsg(text) { ui.moveMsg = text; render(); }
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const MOVE_SVG = '<svg viewBox="0 0 24 24"><circle cx="13.5" cy="4.5" r="2"/><path d="M9 21l2.5-6 2.5 2v4M7 12l3-4 3 1 2 3 3 1M11.5 15L10 9"/></svg>';
+const HOW = { tilt: 'Counts by the phone tilting', bounce: 'Counts each jump or push', tap: 'Counts screen touches' };
+
 function moveCard() {
-  const d = peek(viewDate), isToday = viewDate === todayKey();
-  if (!MT.on) return `<div class="card move" id="move-card">
-      <div class="row"><div class="move-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="13.5" cy="4.5" r="2"/><path d="M9 21l2.5-6 2.5 2v4M7 12l3-4 3 1 2 3 3 1M11.5 15L10 9"/></svg></div>
-        <div class="grow"><h2>Move tracker</h2><p class="muted small">Counts your steps with the phone's motion sensors and tells walking from running.</p></div></div>
-      <div class="row"><div class="grow"><small class="muted">Steps ${isToday ? 'today' : 'this day'}</small><div class="big num">${fmt(d.steps || 0)}</div></div>
-        ${isToday ? '<button class="btn primary" id="move-start">Start tracking</button>' : ''}</div>
-      ${ui.moveMsg ? `<p class="small err">${esc(ui.moveMsg)}</p>` : '<p class="small muted">Keep the app open with the screen on while you move. A phone in your hand or pocket both work.</p>'}
-    </div>`;
+  const d = peek(viewDate), isToday = viewDate === todayKey(), mode = ui.mvMode || 'walk';
+  if (MT.on) return liveCard();
+  const ex = REPI[ui.mvEx || 'squat'];
+  return `<div class="card move" id="move-card">
+    <div class="row"><div class="move-ic" aria-hidden="true">${MOVE_SVG}</div>
+      <div class="grow"><h2>Move tracker</h2><p class="muted small">Uses your phone's motion sensors to count steps, reps and active minutes.</p></div></div>
+    <div class="seg" role="tablist">${[['walk', 'Walk & run'], ['reps', 'Count reps'], ['sport', 'Any sport']].map(([k, l]) => `<button role="tab" data-mvmode="${k}" aria-selected="${mode === k}">${l}</button>`).join('')}</div>
+    ${mode === 'walk' ? `
+      <div class="row"><div class="grow"><small class="muted">Steps ${isToday ? 'today' : 'this day'}</small><div class="big num">${fmt(d.steps || 0)}</div></div></div>
+      <p class="small muted">Counts steps and tells walking, brisk walking and running apart. Phone in your hand or pocket.</p>`
+    : mode === 'reps' ? `
+      <div class="exchips">${REP_EX.map((x) => `<button class="chip" data-mvex="${x.id}" aria-pressed="${x.id === ex.id}">${x.name}</button>`).join('')}</div>
+      <div class="place"><b>${ex.name}</b><span>${ex.place}</span><small>${HOW[ex.how]}${ex.how === 'tilt' ? '. Stand or lie in the start position and keep still for a moment after you tap Start.' : '.'}</small></div>`
+    : `
+      <div class="exchips">${SPORTS.map((s) => `<button class="chip" data-mvsport="${esc(s)}" aria-pressed="${(ui.mvSport || SPORTS[0]) === s}">${esc(s)}</button>`).join('')}</div>
+      <p class="small muted">Keep the phone on your body (pocket, armband or waist). It measures how hard you move each second: light, moderate or vigorous.</p>`}
+    ${isToday ? `<button class="btn primary block" id="move-start">Start ${mode === 'walk' ? 'walk or run' : mode === 'reps' ? ex.name.toLowerCase() : 'tracking'}</button>` : ''}
+    ${ui.moveMsg ? `<p class="small err">${esc(ui.moveMsg)}</p>` : ''}
+  </div>`;
+}
+function liveCard() {
+  const title = MT.mode === 'walk' ? 'Walk & run' : MT.mode === 'reps' ? MT.ex.name : MT.sport;
+  const unit = MT.mode === 'walk' ? 'steps' : MT.mode === 'reps' ? 'reps' : 'active minutes';
   return `<div class="card move live" id="move-card">
-      <div class="row"><span class="livedot" aria-hidden="true"></span><h2 class="grow">Tracking</h2><span class="pill good" id="mv-type">${MOVE_TYPES[MT.type].label}</span></div>
-      <div class="stepbig num" id="mv-steps">${fmt(MT.steps)}</div><div class="muted small" style="text-align:center;margin-top:-8px">steps</div>
-      <div class="mvgrid">
-        <div><small>Time</small><b class="num" id="mv-time">0:00</b></div>
-        <div><small>Pace</small><b class="num" id="mv-cad">–</b></div>
-        <div><small>Distance</small><b class="num" id="mv-dist">0.00 km</b></div>
-        <div><small>Calories</small><b class="num" id="mv-kcal">0</b></div>
-      </div>
-      <div class="mvbars" id="mv-bars"></div>
-      <button class="btn danger block" id="move-stop">Stop and save</button>
-    </div>`;
+    <div class="row"><span class="livedot" aria-hidden="true"></span><h2 class="grow">${esc(title)}</h2><span class="pill good" id="mv-type"></span></div>
+    ${MT.mode === 'reps' && MT.ex.how === 'tap' ? `<button class="tappad" id="mv-tap" aria-label="Count one push-up"><span class="num" id="mv-count">0</span><small>Touch with your chest</small></button>`
+      : `<div class="stepbig num" id="mv-count">0</div><div class="muted small" style="text-align:center;margin-top:-8px">${unit}</div>`}
+    ${MT.mode === 'reps' && MT.ex.how !== 'tap' ? `<p class="small muted" style="text-align:center">${MT.ex.place}</p>` : ''}
+    ${MT.mode !== 'reps' || MT.ex.how !== 'tap' ? '<div class="sense" aria-hidden="true"><i id="mv-level"></i></div>' : ''}
+    <div class="mvgrid">
+      <div><small>Time</small><b class="num" id="mv-time">0:00</b></div>
+      <div><small>${MT.mode === 'walk' ? 'Pace' : MT.mode === 'reps' ? 'Active' : 'Effort'}</small><b class="num" id="mv-mid">–</b></div>
+      <div><small>${MT.mode === 'walk' ? 'Distance' : 'Per min'}</small><b class="num" id="mv-dist">–</b></div>
+      <div><small>Calories</small><b class="num" id="mv-kcal">0</b></div>
+    </div>
+    ${MT.mode === 'reps' ? '<div class="row" style="justify-content:center"><button class="btn small" id="mv-minus">−1 rep</button><button class="btn small" id="mv-plus">+1 rep</button></div>' : '<div class="mvbars" id="mv-bars"></div>'}
+    <button class="btn danger block" id="move-stop">Stop and save</button>
+  </div>`;
 }
 function paintMove() {
-  const c = $('#move-card'); if (!c || !MT.on) return;
+  const c = $('#move-card'); if (!c || !MT.on || !$('#mv-time', c)) return;
   const st = moveStats(), now = performance.now();
-  $('#mv-steps', c).textContent = fmt(MT.steps);
-  const ty = $('#mv-type', c); ty.textContent = MOVE_TYPES[MT.type].label; ty.className = 'pill ' + (MT.type === 'run' ? 'bad' : MT.type === 'still' ? '' : 'good');
+  const ty = $('#mv-type', c), lvl = $('#mv-level', c);
   $('#mv-time', c).textContent = mmss(st.total);
-  const cad = MT.det.cadence(now); $('#mv-cad', c).textContent = cad ? `${Math.round(cad)} /min` : '–';
-  $('#mv-dist', c).textContent = `${(st.dist / 1000).toFixed(2)} km`;
   $('#mv-kcal', c).textContent = fmt(st.kcal);
-  const tot = Math.max(1, st.total);
-  $('#mv-bars', c).innerHTML = ['walk', 'brisk', 'run', 'still'].map((k) => `<div class="mvbar"><span>${MOVE_TYPES[k].label}</span><div class="meter"><i class="t-${k}" style="width:${(MT.secs[k] / tot) * 100}%"></i></div><b class="num">${mmss(MT.secs[k])}</b></div>`).join('');
+  if (lvl && MT.det?.level) lvl.style.width = MT.det.level() * 100 + '%';
+  if (MT.mode === 'walk') {
+    $('#mv-count', c).textContent = fmt(MT.count);
+    ty.textContent = MOVE_TYPES[MT.type].label; ty.className = 'pill ' + (MT.type === 'run' ? 'bad' : MT.type === 'still' ? '' : 'good');
+    const cad = MT.det.cadence(now); $('#mv-mid', c).textContent = cad ? `${Math.round(cad)}/min` : '–';
+    $('#mv-dist', c).textContent = `${(st.dist / 1000).toFixed(2)} km`;
+    bars(c, ['walk', 'brisk', 'run', 'still'], MOVE_TYPES, st.total);
+  } else if (MT.mode === 'reps') {
+    $('#mv-count', c).textContent = MT.count;
+    const moving = now - MT.lastRep < 8000; ty.textContent = moving ? 'Working' : MT.count ? 'Resting' : 'Ready'; ty.className = 'pill ' + (moving ? 'good' : '');
+    $('#mv-mid', c).textContent = mmss(MT.active);
+    $('#mv-dist', c).textContent = MT.active > 10 ? Math.round(MT.count / (MT.active / 60)) : '–';
+  } else {
+    $('#mv-count', c).textContent = Math.floor(st.active / 60);
+    ty.textContent = EFFORT[MT.type].label; ty.className = 'pill ' + (MT.type === 'vigorous' ? 'bad' : MT.type === 'moderate' ? 'good' : MT.type === 'light' ? 'info' : '');
+    $('#mv-mid', c).textContent = EFFORT[MT.type].label;
+    $('#mv-dist', c).textContent = st.active > 30 ? `${Math.round(st.kcal / (st.active / 60))} kcal` : '–';
+    bars(c, ['light', 'moderate', 'vigorous', 'still'], EFFORT, st.total);
+  }
+}
+function bars(c, keys, defs, total) {
+  const tot = Math.max(1, total);
+  $('#mv-bars', c).innerHTML = keys.map((k) => `<div class="mvbar"><span>${defs[k].label}</span><div class="meter"><i class="t-${k}" style="width:${(MT.secs[k] / tot) * 100}%"></i></div><b class="num">${mmss(MT.secs[k])}</b></div>`).join('');
 }
 function mountMove(v) {
+  v.querySelectorAll('[data-mvmode]').forEach((b) => (b.onclick = () => { ui.mvMode = b.dataset.mvmode; ui.moveMsg = ''; render(); }));
+  v.querySelectorAll('[data-mvex]').forEach((b) => (b.onclick = () => { ui.mvEx = b.dataset.mvex; ui.moveMsg = ''; render(); }));
+  v.querySelectorAll('[data-mvsport]').forEach((b) => (b.onclick = () => { ui.mvSport = b.dataset.mvsport; render(); }));
   $('#move-start', v)?.addEventListener('click', () => { ui.moveMsg = ''; startMove(); });
   $('#move-stop', v)?.addEventListener('click', () => stopMove(true));
+  let lastTap = 0;
+  $('#mv-tap', v)?.addEventListener('pointerdown', (e) => { e.preventDefault(); const t = performance.now(); if (t - lastTap > MT.ex.gap) { lastTap = t; addRep(t); paintMove(); } });
+  $('#mv-plus', v)?.addEventListener('click', () => { addRep(); paintMove(); });
+  $('#mv-minus', v)?.addEventListener('click', () => { MT.count = Math.max(0, MT.count - 1); paintMove(); });
   if (MT.on) paintMove();
 }
 
