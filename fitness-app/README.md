@@ -17,6 +17,13 @@ everything is saved on the user's own phone.
   shorter rests each week. Days: chest/shoulders/triceps, legs/glutes, back/biceps/core. Progress is saved.
 - **Exercises by muscle**: 56 exercises for chest, shoulders, biceps, triceps, back, abs, quads, hamstrings, glutes
   and calves, each sorted Easy → Medium → Hard, with real photos, main/secondary muscles, equipment and steps.
+- **Meal photo scan**: take a photo of your plate and Claude estimates each food, the grams and the calories; you can
+  adjust the grams before adding it. Works when the app is opened inside the Claude app (it uses the viewer's own Claude).
+- **Coach tips**: personal tips from your food, protein, fat, water, sleep, steps, workouts and fasting days.
+  Inside Claude there is also an "Ask AI coach" button for a short personal plan.
+- **Daily check-in**: water glasses (target from your weight and workouts), sleep and steps.
+- **Health numbers**: BMI calculator with gauge and healthy weight range, body fat % (US Navy tape method),
+  waist-to-height ratio, daily water, protein need, heart-rate zones, BMR and daily energy.
 - **Progress**: weight trend and last 7 days of calories.
 - **Ethiopian calendar date** shown next to the normal date.
 
@@ -25,7 +32,7 @@ Calorie values are estimates per 100 g; home cooking varies (especially oil and 
 ## Exercise photos and data
 
 From [free-exercise-db](https://github.com/yuhonas/free-exercise-db), released into the **public domain** (Unlicense,
-see `ex-img/LICENSE-free-exercise-db.md`). Free for any use, including commercial. Photos were resized to 420 px.
+see `ex-img/LICENSE-free-exercise-db.md`). Free for any use, including commercial. Photos are kept at full size (850 px) as sharpened WebP.
 
 ## Files
 
