@@ -9,6 +9,10 @@ everything is saved on the user's own phone.
 - **ጾም mode**: shows fasting (no animal products) foods first; optional automatic Wednesday/Friday fasting.
 - **Home workouts with a timer**: First steps (10 min), Eskista cardio (15 min), Home strength (20 min), plus quick logging
   for walking, football, dancing and more.
+- **Exercise guide**: 20 exercises (push-up, squat, biceps curl, chair dips, shoulder press, row, plank, lunge, glute bridge,
+  superman, calf raise, Eskista shoulder shake and more). Each has a 26-second animated, step-by-step guide with a
+  3D-style anatomy figure, and the muscles doing the work glow. Filter by chest, biceps, triceps, shoulders, back, abs,
+  legs, glutes or calves. The same animation plays inside the workout timer.
 - **Progress**: weight trend and last 7 days of calories.
 - **Ethiopian calendar date** shown next to the normal date.
 

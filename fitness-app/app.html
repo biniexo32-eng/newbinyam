@@ -12,6 +12,7 @@
   --berbere: #b3401a; --berbere-soft: #f7e4da;
   --tsom: #8f6310; --tsom-soft: #f5ead2;
   --carbs: #b5861c; --track: #e4e9e2;
+  --figure: #2d3a32; --figure-far: #97a59b; --mat: #dfe7dc;
   --display: 'Sora', 'Noto Sans Ethiopic', system-ui, sans-serif;
   --body: 'Inter', 'Noto Sans Ethiopic', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --am: 'Noto Sans Ethiopic', 'Nyala', 'Abyssinica SIL', system-ui, sans-serif;
@@ -23,7 +24,7 @@
     --accent: #5cc187; --accent-ink: #0c1a11; --accent-soft: #1d3326;
     --berbere: #f08a5f; --berbere-soft: #3a2219;
     --tsom: #e2b453; --tsom-soft: #33291a;
-    --carbs: #e0b54a; --track: #27312b;
+    --carbs: #e0b54a; --track: #27312b; --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #243029;
     color-scheme: dark;
   }
 }
@@ -32,7 +33,7 @@
   --accent: #5cc187; --accent-ink: #0c1a11; --accent-soft: #1d3326;
   --berbere: #f08a5f; --berbere-soft: #3a2219;
   --tsom: #e2b453; --tsom-soft: #33291a;
-  --carbs: #e0b54a; --track: #27312b;
+  --carbs: #e0b54a; --track: #27312b; --figure: #d3ddd6; --figure-far: #5f6e64; --mat: #243029;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -141,6 +142,20 @@ label.field input, label.field select { padding: 10px 12px; border-radius: 10px;
 .timer .move.rest { color: var(--muted); }
 .timer .count { font: 700 88px/1 var(--display); font-variant-numeric: tabular-nums; }
 .timer .row { justify-content: center; }
+
+/* Exercise guide */
+.stage { position: relative; width: 100%; aspect-ratio: 4 / 3; max-width: 100%; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage .legend { position: absolute; left: 10px; top: 8px; font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--berbere); display: inline-block; flex: none; }
+.steptext { font-size: 16px; line-height: 1.45; min-height: 3em; }
+.exgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.excard { display: grid; gap: 6px; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px; min-width: 0; }
+.excard .stage { border: 0; }
+.excard b { font-size: 14px; line-height: 1.25; }
+.excard span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+.timer .stage { width: min(360px, 100%); max-height: 32vh; justify-self: center; aspect-ratio: 4 / 3; }
+.timer .muscles { font-size: 13px; color: var(--muted); display: flex; gap: 6px; justify-content: center; align-items: center; flex-wrap: wrap; }
 
 /* Progress */
 .chart { width: 100%; height: auto; display: block; }
@@ -341,6 +356,7 @@ function renderHeader() {
   $('#hdr-eth').textContent = `${ETH_DAYS[d.getDay()]}፣ ${ETH_MONTHS[e.month - 1]} ${e.day}፣ ${e.year} ዓ.ም`;
 }
 function go(tab) {
+  ANIM.stop();
   ui.tab = tab;
   document.querySelectorAll('nav.tabs button').forEach((b) => b.setAttribute('aria-current', b.dataset.tab === tab ? 'page' : 'false'));
   try { if (location.hash !== '#' + tab) history.replaceState(null, '', '#' + tab); } catch {}
@@ -458,7 +474,7 @@ function renderFood(v) {
 function openSheet(html, mount) {
   $('#sheet-body').innerHTML = html; $('#sheet').hidden = false; $('#scrim').hidden = false; mount?.($('#sheet-body'));
 }
-function closeSheet() { $('#sheet').hidden = true; $('#scrim').hidden = true; }
+function closeSheet() { ANIM.stop(); $('#sheet').hidden = true; $('#scrim').hidden = true; }
 
 function openAddFood(fid) {
   const fd = FOOD[fid]; let meal = ui.meal || defaultMeal();
@@ -509,7 +525,15 @@ function renderMove(v) {
       </div>
       <div class="row"><div class="grow"><span class="big" id="act-kcal"></span> <span class="muted small">burned (estimate)</span></div><button class="btn primary" id="act-log">Log it</button></div>
     </div>
-    ${S.profile ? '' : '<p class="muted small">Estimates use 70 kg until you add your weight in Me.</p>'}`;
+    ${S.profile ? '' : '<p class="muted small">Estimates use 70 kg until you add your weight in Me.</p>'}
+    <div class="stack">
+      <div><h2>Exercise guide</h2><p class="muted small">Tap an exercise to watch a 26-second step-by-step guide. Glowing muscles show where the work happens.</p></div>
+      <div class="chips">${MUSCLE_GROUPS.map(([g]) => `<button class="chip" data-mg="${g}" aria-pressed="${(ui.mg || 'All') === g}">${g}</button>`).join('')}</div>
+      <div class="exgrid">${EX.filter((x) => { const g = MUSCLE_GROUPS.find((m) => m[0] === (ui.mg || 'All'))[1]; return !g || g.some((k) => x.muscles.includes(k)); })
+        .map((x) => `<button class="excard" data-ex="${x.id}"><div class="stage"><canvas></canvas></div><b>${x.name}</b><span>${x.muscles.map((k) => MUSCLES[k].label.split(' (')[0]).join(' · ')}</span></button>`).join('')}</div>
+    </div>`;
+  v.querySelectorAll('[data-mg]').forEach((b) => (b.onclick = () => { ui.mg = b.dataset.mg; render(); }));
+  v.querySelectorAll('[data-ex]').forEach((b) => { drawThumb($('canvas', b), EXI[b.dataset.ex]); b.onclick = () => openGuide(b.dataset.ex); });
   const est = () => { const a = ACTIVITIES.find((x) => x[0] === $('#act').value), m = parseFloat($('#act-min').value) || 0; return { a, m, kcal: a[2] * kg * m / 60 }; };
   const upd = () => ($('#act-kcal').textContent = fmt(est().kcal) + ' kcal');
   $('#act').onchange = upd; $('#act-min').oninput = upd; upd();
@@ -532,27 +556,367 @@ function startRoutine(r) {
   const total = r.moves.reduce((s, m) => s + m[1], 0);
   const draw = () => {
     const [name] = r.moves[i], next = r.moves[i + 1];
+    void name;
     el.innerHTML = `<div class="inner">
       <div class="muted small">${r.name} · step ${i + 1} of ${r.moves.length}</div>
+      <div class="stage"><canvas id="t-canvas"></canvas></div>
       <div class="move ${name === 'Rest' ? 'rest' : ''}">${name}</div>
+      ${MOVE_EX[name] ? `<div class="muscles"><span class="dot"></span> ${EXI[MOVE_EX[name][0]].muscles.map((k) => MUSCLES[k].label.split(' (')[0]).join(' · ')}</div>` : ''}
       <div class="count num">${left}</div>
       <div class="meter"><i style="width:${(elapsed / total) * 100}%;background:var(--accent)"></i></div>
       <div class="muted">${next ? 'Next: ' + next[0] : 'Last one!'}</div>
       <div class="row"><button class="btn" id="t-pause">${paused ? 'Resume' : 'Pause'}</button><button class="btn" id="t-skip">Skip</button><button class="btn danger" id="t-stop">Finish</button></div>
     </div>`;
+    const mx = MOVE_EX[name];
+    if (paused) { ANIM.stop(); drawScene($('#t-canvas'), mx ? EXI[mx[0]] : REST_EX, 0, 0); } else loopOn($('#t-canvas'), mx ? EXI[mx[0]] : REST_EX, mx ? mx[1] : 1);
     $('#t-pause').onclick = () => { paused = !paused; draw(); };
     $('#t-skip').onclick = () => advance();
     $('#t-stop').onclick = () => finish();
   };
   const advance = () => { i++; if (i >= r.moves.length) return finish(); left = r.moves[i][1]; beep(r.moves[i][0] === 'Rest' ? 520 : 880); draw(); };
   const finish = () => {
-    clearInterval(tick); el.hidden = true; try { lock?.release(); } catch {}
+    clearInterval(tick); ANIM.stop(); el.hidden = true; try { lock?.release(); } catch {}
     const min = Math.round(elapsed / 60);
     if (min >= 1) { day(todayKey()).workouts.push({ name: r.name, min, kcal: Math.round(r.met * currentKg() * elapsed / 3600) }); save(); toast(`Great work! ${min} min saved`); viewDate = todayKey(); go('today'); }
     else toast('Workout stopped (under 1 minute, not saved)');
   };
   const tick = setInterval(() => { if (paused) return; elapsed++; left--; if (left <= 0) advance(); else { if (left <= 3) beep(660, 80); $('.count', el) && ($('.count', el).textContent = left); $('.meter i', el) && ($('.meter i', el).style.width = (elapsed / total) * 100 + '%'); } }, 1000);
   el.hidden = false; beep(); draw();
+}
+
+/* ===================== Exercise guide: animated 3D-style anatomy figure ===================== */
+// Side view, facing right. Units ≈ cm. y = 0 is the floor, up is negative.
+// Angles: 0 = pointing down, 90 = forward (right), 180 = up, -90 = backward.
+const BL = { torso: 50, neck: 7, head: 10, ua: 28, fa: 26, th: 42, sh: 42, foot: 12 };
+const rad = (d) => (d * Math.PI) / 180;
+const deg = (r) => (r * 180) / Math.PI;
+const dirv = (a) => [Math.sin(rad(a)), Math.cos(rad(a))];
+const angOf = (x, y) => deg(Math.atan2(x, y));
+const vadd = (a, b) => [a[0] + b[0], a[1] + b[1]];
+const vmul = (v, k) => [v[0] * k, v[1] * k];
+
+function limb(start, spec, L1, L2) {
+  if (spec.a) {
+    const j = vadd(start, vmul(dirv(spec.a[0]), L1));
+    return { j, e: vadd(j, vmul(dirv(spec.a[1]), L2)), a1: spec.a[0], a2: spec.a[1] };
+  }
+  // Two-bone IK: reach target spec.t, bend direction spec.b (+1 / -1)
+  const dx = spec.t[0] - start[0], dy = spec.t[1] - start[1];
+  const d = Math.min(Math.max(Math.hypot(dx, dy), Math.abs(L1 - L2) + 0.01), L1 + L2 - 0.01);
+  const alpha = deg(Math.acos((L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)));
+  const a1 = angOf(dx, dy) + (spec.b ?? 1) * alpha;
+  const j = vadd(start, vmul(dirv(a1), L1));
+  const a2 = angOf(spec.t[0] - j[0], spec.t[1] - j[1]);
+  return { j, e: vadd(j, vmul(dirv(a2), L2)), a1, a2 };
+}
+function solvePose(p) {
+  const hip = p.hip;
+  const top = vadd(hip, vmul(dirv(p.torso), BL.torso));
+  const shoulder = [top[0], top[1] + (p.shrug || 0)];
+  const headA = p.headA ?? p.torso + (p.neck || 0);
+  const neckEnd = vadd(top, vmul(dirv(headA), BL.neck));
+  const head = vadd(neckEnd, vmul(dirv(headA), BL.head * 0.9));
+  const armN = limb(shoulder, p.armN, BL.ua, BL.fa), armF = limb(shoulder, p.armF || p.armN, BL.ua, BL.fa);
+  const legN = limb(hip, p.legN, BL.th, BL.sh), legF = limb(hip, p.legF || p.legN, BL.th, BL.sh);
+  return { hip, shoulder, neckEnd, head, headA, torsoA: angOf(shoulder[0] - hip[0], shoulder[1] - hip[1]), armN, armF, legN, legF,
+    footN: p.footN ?? legN.a2 + 90, footF: p.footF ?? p.footN ?? legF.a2 + 90 };
+}
+const ease = (t) => t * t * (3 - 2 * t);
+function lerpDeep(a, b, t) {
+  if (typeof a === 'number') return a + ((b ?? a) - a) * t;
+  if (Array.isArray(a)) return a.map((v, i) => lerpDeep(v, b[i], t));
+  if (a && typeof a === 'object') { const o = {}; for (const k in a) o[k] = b && k in b ? lerpDeep(a[k], b[k], t) : a[k]; return o; }
+  return a;
+}
+function poseAt(ex, phase) {
+  const n = ex.frames.length, x = (((phase % 1) + 1) % 1) * n, i = Math.floor(x), t = ease(x - i), k = (i + 1) % n;
+  return { p: lerpDeep(ex.frames[i], ex.frames[k], t), effort: ex.effort[i] + (ex.effort[k] - ex.effort[i]) * t };
+}
+
+// Muscle groups, placed on body segments. side: 1 = front, -1 = back, 0 = centred.
+const MUSCLES = {
+  chest: { label: 'Chest', seg: 'torso', side: 1, pos: 0.76, len: 0.34, w: 0.62 },
+  abs: { label: 'Abs & core', seg: 'torso', side: 1, pos: 0.36, len: 0.44, w: 0.5 },
+  back: { label: 'Back', seg: 'torso', side: -1, pos: 0.62, len: 0.56, w: 0.6 },
+  shoulders: { label: 'Shoulders', seg: 'ua', side: 0, pos: 0.13, len: 0.36, w: 1.15 },
+  biceps: { label: 'Biceps', seg: 'ua', side: 1, pos: 0.55, len: 0.58, w: 0.68 },
+  triceps: { label: 'Triceps', seg: 'ua', side: -1, pos: 0.52, len: 0.6, w: 0.68 },
+  forearms: { label: 'Forearms', seg: 'fa', side: 1, pos: 0.32, len: 0.52, w: 0.7 },
+  glutes: { label: 'Glutes', seg: 'th', side: -1, pos: 0.12, len: 0.34, w: 0.85 },
+  quads: { label: 'Quads (front thigh)', seg: 'th', side: 1, pos: 0.52, len: 0.72, w: 0.62 },
+  hamstrings: { label: 'Hamstrings (back thigh)', seg: 'th', side: -1, pos: 0.58, len: 0.62, w: 0.55 },
+  calves: { label: 'Calves', seg: 'sh', side: -1, pos: 0.3, len: 0.46, w: 0.72 },
+};
+const MUSCLE_GROUPS = [['All', null], ['Chest', ['chest']], ['Biceps', ['biceps']], ['Triceps', ['triceps']], ['Shoulders', ['shoulders']],
+  ['Back', ['back']], ['Abs', ['abs']], ['Legs', ['quads', 'hamstrings']], ['Glutes', ['glutes']], ['Calves', ['calves']]];
+
+// ---- Pose helpers ----
+const STAND = { hip: [0, -83.5], torso: 180, legN: { t: [3, 0] }, legF: { t: [-3, 0] }, armN: { a: [4, 2] }, armF: { a: [-3, -2] } };
+const lineFrom = (A, e, len = 84) => ({ hip: [A[0] + len * Math.cos(rad(e)), A[1] - len * Math.sin(rad(e))], torso: 90 + e });
+const PA = [-78, -9];                                            // toes for push-up / plank
+const PU_E = deg(Math.asin((54 + PA[1]) / 134));                 // body angle with straight arms
+const PU_HX = PA[0] + 134 * Math.cos(rad(PU_E));                  // hands under shoulders
+const pushPose = (e) => ({ ...lineFrom(PA, e), legN: { t: PA }, legF: { t: [PA[0] - 4, PA[1]] }, armN: { t: [PU_HX, 0], b: -1 }, armF: { t: [PU_HX - 5, 0], b: -1 }, footN: -15, footF: -15 });
+const KA = [-30, -4];                                            // knee on the floor
+const KP_E = deg(Math.asin((54 + KA[1]) / 92)), KP_HX = KA[0] + 92 * Math.cos(rad(KP_E));
+const kneePose = (e) => ({ ...lineFrom(KA, e, 42), legN: { a: [e - 90, -135] }, legF: { a: [e - 90, -128] }, armN: { t: [KP_HX, 0], b: -1 }, armF: { t: [KP_HX - 5, 0], b: -1 }, footN: -60, footF: -55 });
+const PL_E = deg(Math.asin((32 + PA[1]) / 134));
+const plankPose = (e) => ({ ...lineFrom(PA, e), legN: { t: PA }, legF: { t: [PA[0] - 4, PA[1]] }, armN: { a: [0, 90] }, armF: { a: [-2, 88] }, footN: -15, footF: -15 });
+const BR_S = [-50, -7];
+const bridgePose = (d) => { const a = d - 90, dv = dirv(a); return { hip: [BR_S[0] - 50 * dv[0], BR_S[1] - 50 * dv[1]], torso: a, headA: -93, legN: { t: [36, 0] }, legF: { t: [32, 0] }, armN: { a: [93, 91] }, armF: { a: [95, 92] }, footN: 92, footF: 92 }; };
+const knees = (k, lift) => {
+  const up = { a: [k, k - 85 + 5] }, down = { a: [2, -2] };
+  return lift === 'N' ? { legN: up, legF: down } : lift === 'F' ? { legN: down, legF: up } : { legN: { a: [3, -1] }, legF: { a: [-2, -2] } };
+};
+const MC_HIP = lineFrom(PA, PU_E).hip;
+
+const STEPS_PLAN = [['hold', 6], ['slow', 8], ['reps', 7], ['reps', 5]]; // 26-second guide
+const EX = [
+  { id: 'squat', name: 'Squat', am: 'ስኳት', muscles: ['quads', 'glutes', 'hamstrings'], period: 3, effort: [0.15, 1],
+    frames: [{ ...STAND, armN: { a: [4, 2] }, armF: { a: [-3, -2] } }, { ...STAND, hip: [-24, -46], torso: 148, armN: { a: [84, 88] }, armF: { a: [80, 85] } }],
+    steps: ['Stand with feet shoulder-width apart, toes slightly out, chest up.', 'Push your hips back and bend your knees, like sitting on a chair. Arms go forward for balance.', 'Go down until your thighs are about level with the floor, then push through your heels to stand up.', 'Keep your heels down and knees in line with your toes. Breathe in going down, out coming up.'] },
+  { id: 'pushup', name: 'Push-up', am: 'ፑሽ አፕ', muscles: ['chest', 'triceps', 'shoulders', 'abs'], period: 2.6, effort: [0.3, 1], frames: [pushPose(PU_E), pushPose(7)],
+    steps: ['Hands under your shoulders, body in one straight line from head to heels.', 'Bend your elbows and lower your chest toward the floor. Elbows point back, not out to the side.', 'Push the floor away to come back up. Squeeze your stomach so your hips don\'t sag.', 'Too hard? Do knee push-ups instead. Breathe in going down, out going up.'] },
+  { id: 'kneepushup', name: 'Knee push-up', am: 'በጉልበት ፑሽ አፕ', muscles: ['chest', 'triceps', 'shoulders'], period: 2.6, effort: [0.3, 1], frames: [kneePose(KP_E), kneePose(12)],
+    steps: ['Knees on the floor, hands under your shoulders, body straight from head to knees.', 'Lower your chest slowly by bending your elbows back.', 'Push back up until your arms are straight.', 'Keep your hips in line with your back. When this feels easy, try full push-ups.'] },
+  { id: 'dips', name: 'Chair dips', am: 'ዲፕስ', muscles: ['triceps', 'chest', 'shoulders'], period: 2.6, effort: [0.3, 1], props: ['chair'],
+    frames: [{ hip: [-13.7, -51], torso: 178, legN: { t: [52, 0] }, legF: { t: [48, 0] }, armN: { t: [-14, -47], b: -1 }, armF: { t: [-18, -47], b: -1 }, footN: 150, footF: 150 },
+             { hip: [-10.7, -28], torso: 178, legN: { t: [52, 0] }, legF: { t: [48, 0] }, armN: { t: [-14, -47], b: -1 }, armF: { t: [-18, -47], b: -1 }, footN: 150, footF: 150 }],
+    steps: ['Sit on the edge of a stable chair, hands next to your hips, fingers forward.', 'Slide forward off the chair and bend your elbows straight back to lower your body.', 'Push through your palms to straighten your arms and come back up.', 'Keep your back close to the chair and your shoulders down, away from your ears.'] },
+  { id: 'curl', name: 'Biceps curl', am: 'ባይሴፕስ', muscles: ['biceps', 'forearms'], period: 2.6, effort: [0.2, 1], props: ['weights'],
+    frames: [{ ...STAND, armN: { a: [5, 5] }, armF: { a: [-2, -2] } }, { ...STAND, armN: { a: [9, 150] }, armF: { a: [2, 146] } }],
+    steps: ['Stand tall holding a weight in each hand. Full water bottles work great.', 'Keep your elbows by your sides and curl the weights up toward your shoulders.', 'Squeeze at the top, then lower slowly all the way down.', 'Don\'t swing your body. Only your forearms move.'] },
+  { id: 'press', name: 'Shoulder press', am: 'ሾልደር ፕሬስ', muscles: ['shoulders', 'triceps'], period: 2.6, effort: [0.3, 1], props: ['weights'],
+    frames: [{ ...STAND, armN: { a: [30, 168] }, armF: { a: [24, 166] } }, { ...STAND, armN: { a: [176, 178] }, armF: { a: [172, 176] } }],
+    steps: ['Stand tall with the weights at shoulder height, palms facing forward.', 'Push the weights straight up over your head until your arms are straight.', 'Lower them slowly back to your shoulders.', 'Tighten your stomach and don\'t lean back.'] },
+  { id: 'row', name: 'Bent-over row', am: 'ሮው', muscles: ['back', 'biceps', 'shoulders'], period: 2.6, effort: [0.3, 1], props: ['weights'],
+    frames: [{ hip: [-12, -80], torso: 112, legN: { t: [4, 0] }, legF: { t: [-2, 0] }, armN: { a: [2, 0] }, armF: { a: [-2, -2] } },
+             { hip: [-12, -80], torso: 112, legN: { t: [4, 0] }, legF: { t: [-2, 0] }, armN: { a: [-75, -5] }, armF: { a: [-78, -8] } }],
+    steps: ['Hold a weight in each hand. Bend your knees a little and lean forward with a flat back.', 'Pull your elbows back toward your hips, squeezing your shoulder blades together.', 'Lower the weights slowly until your arms are straight.', 'Keep your back flat, not rounded. Your neck stays in line with your back.'] },
+  { id: 'plank', name: 'Plank', am: 'ፕላንክ', muscles: ['abs', 'shoulders', 'glutes'], period: 3.5, effort: [0.85, 1], props: ['mat'], frames: [plankPose(PL_E), plankPose(PL_E + 0.8)],
+    steps: ['Forearms on the floor, elbows under your shoulders.', 'Lift your body into a straight line from head to heels. Squeeze your stomach and glutes.', 'Hold still and keep breathing slowly. Don\'t hold your breath.', 'Don\'t let your hips sag or lift high. Start with 20 seconds and build up.'] },
+  { id: 'crunch', name: 'Crunch', am: 'ክራንች', muscles: ['abs'], period: 2.4, effort: [0.15, 1], props: ['mat'],
+    frames: [{ hip: [0, -7], torso: -90, headA: -92, legN: { t: [36, 0] }, legF: { t: [32, 0] }, armN: { a: [96, 92] }, armF: { a: [98, 94] }, footN: 92, footF: 92 },
+             { hip: [0, -7], torso: -122, headA: -128, legN: { t: [36, 0] }, legF: { t: [32, 0] }, armN: { a: [72, 76] }, armF: { a: [74, 78] }, footN: 92, footF: 92 }],
+    steps: ['Lie on your back with knees bent and feet flat on the floor.', 'Tighten your stomach and lift your head and shoulders off the floor, reaching toward your knees.', 'Lower back down slowly with control.', 'Don\'t pull on your neck. The movement is small: lift with your stomach.'] },
+  { id: 'mountain', name: 'Mountain climbers', am: 'ማውንቴን ክላይምበር', muscles: ['abs', 'shoulders', 'quads'], period: 1.4, effort: [1, 1],
+    frames: [{ ...pushPose(PU_E), legN: { t: [MC_HIP[0] + 18, -10] }, legF: { t: [PA[0] - 4, PA[1]] } }, { ...pushPose(PU_E), legN: { t: PA }, legF: { t: [MC_HIP[0] + 14, -10] } }],
+    steps: ['Start in a high plank: hands under your shoulders, body straight.', 'Drive one knee toward your chest, then switch legs.', 'Switch faster, like running, while keeping your hips low.', 'Keep your shoulders over your hands the whole time.'] },
+  { id: 'lunge', name: 'Lunge', am: 'ላንጅ', muscles: ['quads', 'glutes', 'hamstrings'], period: 3, effort: [0.15, 1],
+    frames: [{ hip: [-3, -80], torso: 180, legN: { t: [24, 0] }, legF: { t: [-32, -8] }, armN: { a: [6, 4] }, armF: { a: [-4, -3] }, footN: 90, footF: 50 },
+             { hip: [-3, -46], torso: 180, legN: { t: [24, 0] }, legF: { t: [-32, -8] }, armN: { a: [6, 4] }, armF: { a: [-4, -3] }, footN: 90, footF: 50 }],
+    steps: ['Stand tall, then take a big step forward with one foot.', 'Lower your back knee toward the floor. Both knees bend to about 90°.', 'Push through your front heel to come back up. Switch legs each set.', 'Keep your front knee above your ankle and your chest up.'] },
+  { id: 'bridge', name: 'Glute bridge', am: 'ብሪጅ', muscles: ['glutes', 'hamstrings', 'abs'], period: 3, effort: [0.2, 1], props: ['mat'], frames: [bridgePose(0), bridgePose(33)],
+    steps: ['Lie on your back, knees bent, feet flat on the floor, arms by your sides.', 'Squeeze your glutes and lift your hips until your body is straight from shoulders to knees.', 'Hold for 1 second at the top, then lower slowly.', 'Push through your heels and don\'t arch your lower back.'] },
+  { id: 'superman', name: 'Superman', am: 'ሱፐርማን', muscles: ['back', 'glutes', 'hamstrings'], period: 3, effort: [0.2, 1], props: ['mat'],
+    frames: [{ hip: [0, -7], torso: 91, legN: { a: [-91, -91] }, legF: { a: [-92, -92] }, armN: { a: [92, 92] }, armF: { a: [93, 93] }, footN: -88, footF: -88 },
+             { hip: [0, -7], torso: 102, legN: { a: [-101, -103] }, legF: { a: [-100, -102] }, armN: { a: [110, 112] }, armF: { a: [108, 110] }, footN: -98, footF: -98 }],
+    steps: ['Lie face down with your arms stretched forward and legs straight.', 'Lift your arms, chest and legs a little off the floor at the same time.', 'Hold for 2 seconds, then lower slowly.', 'Look at the floor, not forward, to protect your neck.'] },
+  { id: 'calf', name: 'Calf raise', am: 'ካልፍ ሬዝ', muscles: ['calves'], period: 2.2, effort: [0.2, 1],
+    frames: [{ ...STAND, footN: 90, footF: 90 }, { ...STAND, hip: [0, -91.5], legN: { t: [3, -8] }, legF: { t: [-3, -8] }, footN: 48, footF: 48 }],
+    steps: ['Stand tall with feet hip-width apart. Hold a wall for balance if you need to.', 'Rise up onto your toes as high as you can.', 'Pause at the top, then lower your heels slowly.', 'Do it on the edge of a stair to make it harder.'] },
+  { id: 'squatjump', name: 'Squat jump', am: 'ስኳት ጃምፕ', muscles: ['quads', 'glutes', 'calves'], period: 1.8, effort: [1, 0.7, 0.3],
+    frames: [{ ...STAND, hip: [-24, -46], torso: 148, armN: { a: [-40, -30] }, armF: { a: [-36, -28] }, footN: 90, footF: 90 },
+             { ...STAND, hip: [0, -94], legN: { t: [3, -10] }, legF: { t: [-3, -10] }, armN: { a: [170, 175] }, armF: { a: [166, 172] }, footN: 35, footF: 35 },
+             { ...STAND, armN: { a: [20, 30] }, armF: { a: [16, 26] }, footN: 90, footF: 90 }],
+    steps: ['Start in a squat: hips back, knees bent, arms back.', 'Swing your arms up and jump straight up as high as you can.', 'Land softly with bent knees and go straight into the next squat.', 'Land quietly. Rest if your knees hurt.'] },
+  { id: 'highknees', name: 'High knees', am: 'ሀይ ኒስ', muscles: ['quads', 'abs', 'calves'], period: 1, effort: [1, 0.6, 1, 0.6],
+    frames: [{ ...STAND, hip: [0, -84], ...knees(92, 'N'), armN: { a: [-35, 30] }, armF: { a: [45, 120] } }, { ...STAND, hip: [0, -86], ...knees(0), armN: { a: [5, 60] }, armF: { a: [5, 60] } },
+             { ...STAND, hip: [0, -84], ...knees(92, 'F'), armN: { a: [45, 120] }, armF: { a: [-35, 30] } }, { ...STAND, hip: [0, -86], ...knees(0), armN: { a: [5, 60] }, armF: { a: [5, 60] } }],
+    steps: ['Stand tall with your arms ready to swing.', 'Drive one knee up to hip height, then switch legs.', 'Go faster, like running in place. Swing your arms with your legs.', 'Land softly on the balls of your feet and keep your chest up.'] },
+  { id: 'march', name: 'March in place', am: 'በቦታ መራመድ', muscles: ['quads', 'calves'], period: 1.6, effort: [0.7, 0.4, 0.7, 0.4],
+    frames: [{ ...STAND, hip: [0, -84], ...knees(60, 'N'), armN: { a: [-25, -5] }, armF: { a: [30, 50] } }, { ...STAND, hip: [0, -84], ...knees(0), armN: { a: [3, 10] }, armF: { a: [3, 10] } },
+             { ...STAND, hip: [0, -84], ...knees(60, 'F'), armN: { a: [30, 50] }, armF: { a: [-25, -5] } }, { ...STAND, hip: [0, -84], ...knees(0), armN: { a: [3, 10] }, armF: { a: [3, 10] } }],
+    steps: ['Stand tall with your arms relaxed.', 'Lift one knee, then the other, like walking in place.', 'Swing your arms with your steps and keep a steady pace.', 'A good warm-up before every workout.'] },
+  { id: 'jacks', name: 'Jumping jacks', am: 'ጃምፒንግ ጃክ', muscles: ['shoulders', 'calves', 'quads'], period: 1.2, effort: [0.4, 1],
+    frames: [{ ...STAND, hip: [0, -84], legN: { a: [1, -1] }, legF: { a: [-1, 1] }, armN: { a: [4, 2] }, armF: { a: [-3, -2] }, footN: 90, footF: 90 },
+             { ...STAND, hip: [0, -91], legN: { a: [4, 0] }, legF: { a: [-4, 0] }, armN: { a: [176, 178] }, armF: { a: [174, 176] }, footN: 40, footF: 40 }],
+    steps: ['Stand with feet together and arms by your sides.', 'Jump your feet out wide while raising your arms over your head.', 'Jump back to the start. Keep a steady rhythm.', 'Land softly. For low impact, step out to the side instead of jumping.'] },
+  { id: 'eskista', name: 'Eskista shoulder shake', am: 'እስክስታ', muscles: ['shoulders', 'back', 'abs'], period: 0.5, effort: [0.6, 1],
+    frames: [{ ...STAND, shrug: 0, torso: 180, armN: { a: [-18, 55] }, armF: { a: [-14, 58] } }, { ...STAND, shrug: -6, torso: 175, neck: 5, armN: { a: [-22, 50] }, armF: { a: [-18, 54] } }],
+    steps: ['Stand tall, knees soft, hands near your waist.', 'Bounce your shoulders up and back in a quick rhythm while your chest moves forward and back.', 'Keep the rhythm going. Let the music lead you.', 'Keep your neck relaxed. This works your shoulders, upper back and core.'] },
+  { id: 'stretch', name: 'Hamstring stretch', am: 'መለጠጥ', muscles: ['hamstrings', 'back'], period: 5, effort: [0.2, 0.7],
+    frames: [{ ...STAND, legN: { t: [-2, 0] }, legF: { t: [-6, 0] } }, { ...STAND, hip: [-12, -83], torso: 55, legN: { t: [-2, 0] }, legF: { t: [-6, 0] }, armN: { a: [-15, -10] }, armF: { a: [-18, -12] } }],
+    steps: ['Stand tall with your feet together.', 'Hinge at your hips and reach your hands toward your toes.', 'Hold where you feel a gentle stretch in the back of your legs. Breathe slowly.', 'Bend your knees a little if you need to. Never bounce.'] },
+];
+const EXI = Object.fromEntries(EX.map((x) => [x.id, x]));
+const REST_EX = { id: 'rest', name: 'Rest', muscles: [], period: 4, effort: [0, 0], frames: [{ ...STAND }, { ...STAND, hip: [0, -84.2], torso: 179 }] };
+// Routine step name → [exercise id, speed]
+const MOVE_EX = { 'March in place': ['march', 1], 'Squats': ['squat', 1], 'Knee push-ups': ['kneepushup', 1], 'Glute bridge': ['bridge', 1], 'Plank': ['plank', 1],
+  'Shoulder rolls': ['eskista', 0.3], 'Eskista shoulder shake': ['eskista', 1], 'High knees': ['highknees', 1], 'Jumping jacks': ['jacks', 1], 'Squat jumps': ['squatjump', 1],
+  'Stretch': ['stretch', 1], 'Push-ups': ['pushup', 1], 'Lunges': ['lunge', 1], 'Superman': ['superman', 1] };
+
+// ---- Drawing ----
+const ANAT = { muscle: '#b4604c', muscleDark: '#6e2f25', muscleLight: '#e39a80', tendon: '#ead8c8', skin: 'rgba(255, 226, 205, 0.55)', hot: '#ff4b2b', hotCore: '#ffd2a6', prop: '#7d8a83', propDark: '#4e5953' };
+function readCols() { const cs = getComputedStyle(document.documentElement); const g = (n) => cs.getPropertyValue(n).trim(); return { line: g('--line'), mat: g('--mat'), muted: g('--muted') }; }
+
+function fitView(ex, W, H) {
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = 0;
+  const addPt = (p, r = 0) => { x0 = Math.min(x0, p[0] - r); x1 = Math.max(x1, p[0] + r); y0 = Math.min(y0, p[1] - r); y1 = Math.max(y1, p[1] + r); };
+  for (let i = 0; i < 16; i++) {
+    const s = solvePose(poseAt(ex, i / 16).p);
+    [s.hip, s.shoulder, s.armN.j, s.armN.e, s.armF.e, s.legN.j, s.legN.e, s.legF.j, s.legF.e].forEach((p) => addPt(p, 8));
+    addPt(s.head, 12);
+  }
+  if (ex.props?.includes('chair')) { addPt([-48, -96]); addPt([-4, 0]); }
+  const pad = 0.1, bw = x1 - x0, bh = y1 - y0;
+  const s = Math.min((W * (1 - 2 * pad)) / bw, (H * (1 - 2 * pad)) / Math.max(bh, 120), H * 0.0042);
+  return { s, ox: W / 2 - ((x0 + x1) / 2) * s, oy: H * (1 - pad * 0.9) - y1 * s };
+}
+
+function capsule(ctx, a, b, r1, r2, fill, edge) {
+  const d = [b[0] - a[0], b[1] - a[1]], L = Math.hypot(d[0], d[1]) || 1e-6, n = [-d[1] / L, d[0] / L];
+  const th = Math.atan2(n[1], n[0]);
+  ctx.beginPath();
+  ctx.moveTo(a[0] + n[0] * r1, a[1] + n[1] * r1);
+  ctx.lineTo(b[0] + n[0] * r2, b[1] + n[1] * r2);
+  ctx.arc(b[0], b[1], r2, th, th - Math.PI, true);
+  ctx.lineTo(a[0] - n[0] * r1, a[1] - n[1] * r1);
+  ctx.arc(a[0], a[1], r1, th + Math.PI, th, true);
+  ctx.closePath();
+  // cylinder shading: dark edges, light band toward the top-left light
+  const r = Math.max(r1, r2), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const g = ctx.createLinearGradient(m[0] + n[0] * r, m[1] + n[1] * r, m[0] - n[0] * r, m[1] - n[1] * r);
+  g.addColorStop(0, fill[0]); g.addColorStop(0.35, fill[1]); g.addColorStop(0.62, fill[2]); g.addColorStop(1, fill[0]);
+  ctx.fillStyle = g; ctx.fill();
+  if (edge) { ctx.strokeStyle = edge; ctx.lineWidth = 1.2; ctx.stroke(); }
+}
+
+function drawScene(canvas, ex, phase, time, effortScale = 1) {
+  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth, H = canvas.clientHeight;
+  if (!W || !H) return;
+  if (canvas.width !== Math.round(W * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+  const cols = canvas._cols || (canvas._cols = readCols());
+  const view = canvas._view && canvas._view.ex === ex.id && canvas._view.W === W ? canvas._view : (canvas._view = { ...fitView(ex, W, H), ex: ex.id, W });
+  const { s, ox, oy } = view, T = (p) => [ox + p[0] * s, oy + p[1] * s];
+  const { p, effort: e0 } = poseAt(ex, phase), effort = e0 * effortScale, st = solvePose(p);
+
+  // floor, shadow, props
+  ctx.strokeStyle = cols.line; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(0, oy); ctx.lineTo(W, oy); ctx.stroke();
+  const sx = T(st.hip)[0];
+  const sh = ctx.createRadialGradient(sx, oy, 2, sx, oy, 70 * s); sh.addColorStop(0, 'rgba(0,0,0,.22)'); sh.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = sh; ctx.beginPath(); ctx.ellipse(sx, oy + 2, 70 * s, 7 * s, 0, 0, Math.PI * 2); ctx.fill();
+  if (ex.props?.includes('mat')) { ctx.fillStyle = cols.mat; ctx.fillRect(T([-95, 0])[0], oy - 2.5 * s, 205 * s, 3 * s); }
+  if (ex.props?.includes('chair')) {
+    ctx.strokeStyle = ANAT.prop; ctx.lineCap = 'round'; ctx.lineWidth = 3.2 * s;
+    [[[-46, -47], [-6, -47]], [[-44, -47], [-46, -96]], [[-42, -47], [-42, 0]], [[-9, -47], [-9, 0]]].forEach(([a, b]) => { ctx.beginPath(); ctx.moveTo(...T(a)); ctx.lineTo(...T(b)); ctx.stroke(); });
+  }
+
+  const near = [ANAT.muscleDark, ANAT.muscleLight, ANAT.muscle], far = ['#4a201a', '#9b5545', '#7a3b30'];
+  const working = new Set(ex.muscles);
+  const pulse = 0.78 + 0.22 * Math.sin(time * 7);
+  const seg = (name, a, b, angle, w, frontSign = 1) => ({ name, a, b, angle, w, frontSign });
+  function muscle(sg, key, isFar) {
+    const m = MUSCLES[key]; if (m.seg !== sg.name) return;
+    const L = Math.hypot(sg.b[0] - sg.a[0], sg.b[1] - sg.a[1]);
+    const u = [(sg.b[0] - sg.a[0]) / L, (sg.b[1] - sg.a[1]) / L], perp = [Math.cos(rad(sg.angle)) * sg.frontSign, -Math.sin(rad(sg.angle)) * sg.frontSign];
+    const c = [sg.a[0] + (sg.b[0] - sg.a[0]) * m.pos + perp[0] * m.side * sg.w * 0.28, sg.a[1] + (sg.b[1] - sg.a[1]) * m.pos + perp[1] * m.side * sg.w * 0.28];
+    const [cx, cy] = T(c), rx = (m.len * L * s) / 2, ry = (sg.w * m.w * s) / 2, rot = Math.atan2(u[1], u[0]);
+    const on = working.has(key);
+    ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot);
+    if (on) {
+      const k = Math.min(1, 0.35 + 0.65 * effort) * (effort > 0.5 ? pulse : 1) * (isFar ? 0.55 : 1);
+      ctx.shadowColor = ANAT.hot; ctx.shadowBlur = 16 * k;
+      const g = ctx.createRadialGradient(-rx * 0.2, -ry * 0.3, 1, 0, 0, Math.max(rx, ry));
+      g.addColorStop(0, ANAT.hotCore); g.addColorStop(0.45, ANAT.hot); g.addColorStop(1, 'rgba(200,30,10,0.75)');
+      ctx.globalAlpha = 0.45 + 0.55 * k; ctx.fillStyle = g;
+    } else {
+      const g = ctx.createRadialGradient(-rx * 0.2, -ry * 0.3, 1, 0, 0, Math.max(rx, ry));
+      g.addColorStop(0, isFar ? '#a35a49' : '#d98a70'); g.addColorStop(1, isFar ? '#5a2820' : '#8e4234');
+      ctx.globalAlpha = 0.55; ctx.fillStyle = g;
+    }
+    ctx.beginPath(); ctx.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.shadowBlur = 0;
+    // muscle fibres
+    ctx.globalAlpha = on ? 0.35 : 0.22; ctx.strokeStyle = on ? '#fff1e6' : ANAT.muscleDark; ctx.lineWidth = 0.8;
+    for (let i = -2; i <= 2; i++) { const yy = (i / 3) * ry; const xx = rx * Math.sqrt(Math.max(0, 1 - (yy / ry) ** 2)) * 0.85; ctx.beginPath(); ctx.moveTo(-xx, yy); ctx.quadraticCurveTo(0, yy * 1.15, xx, yy); ctx.stroke(); }
+    ctx.restore(); ctx.globalAlpha = 1;
+  }
+  function part(a, b, r1, r2, isFar, sgs) {
+    capsule(ctx, T(a), T(b), r1 * s, r2 * s, isFar ? far : near, isFar ? null : ANAT.skin);
+    for (const sg of sgs || []) for (const k in MUSCLES) muscle(sg, k, isFar);
+  }
+  function drawLeg(L, footA, isFar) {
+    const toe = vadd(L.e, vmul(dirv(footA), BL.foot));
+    part(L.e, toe, 3.6, 2.4, isFar);
+    part(L.j, L.e, 5.2, 3.4, isFar, [seg('sh', L.j, L.e, L.a2, 10)]);
+    part(st.hip, L.j, 7.4, 5.4, isFar, [seg('th', st.hip, L.j, L.a1, 14)]);
+    // knee cap tendon
+    ctx.fillStyle = isFar ? '#6b4a40' : ANAT.tendon; ctx.globalAlpha = 0.6; ctx.beginPath(); ctx.arc(...T(L.j), 2.6 * s, 0, Math.PI * 2); ctx.fill(); ctx.globalAlpha = 1;
+  }
+  function drawArm(A, isFar) {
+    part(A.j, A.e, 3.8, 2.8, isFar, [seg('fa', A.j, A.e, A.a2, 8)]);
+    part(st.shoulder, A.j, 5.2, 3.9, isFar, [seg('ua', st.shoulder, A.j, A.a1, 10)]);
+    ctx.fillStyle = isFar ? far[2] : ANAT.muscleLight; ctx.beginPath(); ctx.arc(...T(A.e), 3.4 * s, 0, Math.PI * 2); ctx.fill();
+    if (ex.props?.includes('weights')) {
+      const [hx, hy] = T(A.e), r = rad(A.a2);
+      ctx.save(); ctx.translate(hx, hy); ctx.rotate(-r);
+      ctx.fillStyle = isFar ? ANAT.propDark : ANAT.prop; ctx.fillRect(-7 * s, -2.2 * s, 14 * s, 4.4 * s);
+      ctx.fillStyle = isFar ? '#3b4440' : ANAT.propDark; ctx.fillRect(-9 * s, -5 * s, 4 * s, 10 * s); ctx.fillRect(5 * s, -5 * s, 4 * s, 10 * s);
+      ctx.restore();
+    }
+  }
+  drawArm(st.armF, true);
+  drawLeg(st.legF, st.footF, true);
+  // torso: tapered, wider at the chest
+  part(st.hip, st.shoulder, 8.6, 10.6, false, [seg('torso', st.hip, st.shoulder, st.torsoA, 20, -1)]);
+  // neck + head (translucent skull-like sphere)
+  capsule(ctx, T(st.shoulder), T(st.neckEnd), 4.2 * s, 3.6 * s, near, ANAT.skin);
+  const [hx, hy] = T(st.head), hr = BL.head * s;
+  const hg = ctx.createRadialGradient(hx - hr * 0.35, hy - hr * 0.4, hr * 0.1, hx, hy, hr);
+  hg.addColorStop(0, '#f0c2ac'); hg.addColorStop(0.6, ANAT.muscle); hg.addColorStop(1, ANAT.muscleDark);
+  ctx.fillStyle = hg; ctx.beginPath(); ctx.arc(hx, hy, hr, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = ANAT.skin; ctx.lineWidth = 1.2; ctx.stroke();
+  drawLeg(st.legN, st.footN, false);
+  drawArm(st.armN, false);
+}
+
+// ---- One animation at a time ----
+const ANIM = { raf: 0, stop() { cancelAnimationFrame(this.raf); this.raf = 0; } };
+function loopOn(canvas, ex, speed = 1) {
+  ANIM.stop(); const t0 = performance.now();
+  const frame = (now) => { if (!canvas.isConnected) return ANIM.stop(); const t = (now - t0) / 1000; drawScene(canvas, ex, (t * speed) / ex.period, t); ANIM.raf = requestAnimationFrame(frame); };
+  ANIM.raf = requestAnimationFrame(frame);
+}
+function drawThumb(canvas, ex) {
+  const peak = ex.effort.indexOf(Math.max(...ex.effort));
+  drawScene(canvas, ex, peak / ex.frames.length, 0.22);
+}
+const muscleChips = (ex) => ex.muscles.map((k) => `<span class="chip"><span class="dot"></span> ${MUSCLES[k].label}</span>`).join('');
+
+function openGuide(id) {
+  const ex = EXI[id], total = STEPS_PLAN.reduce((s, x) => s + x[1], 0);
+  const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+  openSheet(`
+    <div class="row"><div class="grow"><h2>${ex.name} <span class="am muted small">${ex.am}</span></h2><div class="muted small">${ex.muscles.map((k) => MUSCLES[k].label).join(' · ')}</div></div><button class="iconbtn" id="sheet-close" aria-label="Close">×</button></div>
+    <div class="stage"><canvas id="ex-canvas"></canvas><div class="legend"><span class="dot"></span> Glowing = muscles doing the work</div></div>
+    <div class="meter" style="margin:0"><i id="ex-prog" style="width:0;background:var(--accent)"></i></div>
+    <div class="row small muted"><span id="ex-step">Step 1 of 4</span><span class="grow"></span><span id="ex-time" class="num">0:00 / ${mmss(total)}</span></div>
+    <p class="steptext" id="ex-text">${ex.steps[0]}</p>
+    <div class="chips">${muscleChips(ex)}</div>
+    <div class="row"><button class="btn" id="ex-play">Pause</button><button class="btn" id="ex-replay">Replay</button></div>`, (el) => {
+    const cv = $('#ex-canvas', el);
+    let t = 0, playing = true, last = performance.now(), lastStep = -1, repPhase = 0;
+    const tick = (now) => {
+      if (!cv.isConnected) return ANIM.stop();
+      const dt = Math.min(0.1, (now - last) / 1000); last = now;
+      if (playing) t = Math.min(total, t + dt);
+      let acc = 0, si = 0; while (si < STEPS_PLAN.length - 1 && t >= acc + STEPS_PLAN[si][1]) acc += STEPS_PLAN[si++][1];
+      const mode = STEPS_PLAN[si][0];
+      if (playing && mode !== 'hold') repPhase += dt / (ex.period * (mode === 'slow' ? 2 : 1));
+      drawScene(cv, ex, mode === 'hold' ? 0 : repPhase, now / 1000, mode === 'hold' ? 0.5 : 1);
+      if (si !== lastStep) { lastStep = si; $('#ex-step', el).textContent = `Step ${si + 1} of ${STEPS_PLAN.length}`; $('#ex-text', el).textContent = ex.steps[si]; }
+      $('#ex-prog', el).style.width = (t / total) * 100 + '%';
+      $('#ex-time', el).textContent = `${mmss(t)} / ${mmss(total)}`;
+      if (t >= total && playing) { playing = false; $('#ex-play', el).textContent = 'Play again'; }
+      ANIM.raf = requestAnimationFrame(tick);
+    };
+    ANIM.stop(); ANIM.raf = requestAnimationFrame(tick);
+    $('#ex-play', el).onclick = () => { if (t >= total) { t = 0; repPhase = 0; lastStep = -1; } playing = !playing; $('#ex-play', el).textContent = playing ? 'Pause' : 'Play'; };
+    $('#ex-replay', el).onclick = () => { t = 0; repPhase = 0; lastStep = -1; playing = true; $('#ex-play', el).textContent = 'Pause'; };
+    $('#sheet-close', el).onclick = closeSheet;
+  });
 }
 
 /* ===================== Progress ===================== */
