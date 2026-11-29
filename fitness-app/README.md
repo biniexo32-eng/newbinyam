@@ -21,6 +21,10 @@ everything is saved on the user's own phone.
   adjust the grams before adding it. Works when the app is opened inside the Claude app (it uses the viewer's own Claude).
 - **Coach tips**: personal tips from your food, protein, fat, water, sleep, steps, workouts and fasting days.
   Inside Claude there is also an "Ask AI coach" button for a short personal plan.
+- **Move tracker**: counts steps with the phone's accelerometer and gyroscope while the app is open, detects
+  still / walking / brisk walking / running from your pace, and estimates distance and calories. Saves steps and
+  walking/running minutes to your day. Works in the installed web app (GitHub Pages → Add to Home screen); the
+  Claude app blocks motion sensors. All-day background counting would need a native app.
 - **Daily check-in**: water glasses (target from your weight and workouts), sleep and steps.
 - **Health numbers**: BMI calculator with gauge and healthy weight range, body fat % (US Navy tape method),
   waist-to-height ratio, daily water, protein need, heart-rate zones, BMR and daily energy.
