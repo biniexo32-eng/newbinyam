@@ -13,10 +13,19 @@ everything is saved on the user's own phone.
   superman, calf raise, Eskista shoulder shake and more). Each has a 26-second animated, step-by-step guide with a
   3D-style anatomy figure, and the muscles doing the work glow. Filter by chest, biceps, triceps, shoulders, back, abs,
   legs, glutes or calves. The same animation plays inside the workout timer.
+- **6-week training plan**: 3 workouts a week, Easy (weeks 1–2) → Medium (3–4) → Hard (5–6), with more sets and
+  shorter rests each week. Days: chest/shoulders/triceps, legs/glutes, back/biceps/core. Progress is saved.
+- **Exercises by muscle**: 56 exercises for chest, shoulders, biceps, triceps, back, abs, quads, hamstrings, glutes
+  and calves, each sorted Easy → Medium → Hard, with real photos, main/secondary muscles, equipment and steps.
 - **Progress**: weight trend and last 7 days of calories.
 - **Ethiopian calendar date** shown next to the normal date.
 
 Calorie values are estimates per 100 g; home cooking varies (especially oil and niter kibbeh).
+
+## Exercise photos and data
+
+From [free-exercise-db](https://github.com/yuhonas/free-exercise-db), released into the **public domain** (Unlicense,
+see `ex-img/LICENSE-free-exercise-db.md`). Free for any use, including commercial. Photos were resized to 420 px.
 
 ## Files
 
@@ -25,6 +34,7 @@ Calorie values are estimates per 100 g; home cooking varies (especially oil and 
 | `app.html` | The whole app (edit this one) |
 | `build.sh` | Turns `app.html` into `index.html` |
 | `index.html` | Built app for GitHub Pages (don't edit by hand) |
+| `exercises.json`, `ex-img/` | Exercise data and photos |
 | `manifest.webmanifest`, `icon-*.png`, `sw.js` | Lets people install it on their phone and use it offline |
 
 After editing `app.html`, run `sh fitness-app/build.sh`.

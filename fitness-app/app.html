@@ -157,6 +157,37 @@ label.field input, label.field select { padding: 10px 12px; border-radius: 10px;
 .timer .stage { width: min(360px, 100%); max-height: 32vh; justify-self: center; aspect-ratio: 4 / 3; }
 .timer .muscles { font-size: 13px; color: var(--muted); display: flex; gap: 6px; justify-content: center; align-items: center; flex-wrap: wrap; }
 
+/* Exercise library + plan */
+.photo { position: relative; width: 100%; aspect-ratio: 3 / 2; border-radius: 12px; overflow: hidden; background: var(--surface-2); }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; max-width: none; }
+.photo img + img { animation: flip 2.6s ease-in-out infinite; }
+.timer.paused .photo img + img { animation-play-state: paused; }
+@keyframes flip { 0%, 38% { opacity: 0; } 50%, 88% { opacity: 1; } 100% { opacity: 0; } }
+.photo.thumb { width: 92px; flex: none; border-radius: 10px; }
+.photo.big { border: 1px solid var(--line); }
+.timer .photo.big { width: min(400px, 100%); justify-self: center; max-height: 34vh; }
+.upnext { position: relative; display: grid; opacity: .75; }
+.upnext span { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); background: var(--ink); color: var(--bg); font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+.exrow { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.exrow .grow { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.exrow b { font-size: 14.5px; line-height: 1.3; overflow-wrap: anywhere; }
+.exrow span:not(.chev) { font-size: 12.5px; color: var(--muted); line-height: 1.35; }
+.exrow .chev { color: var(--muted); font-size: 22px; padding-right: 4px; }
+.lvl { font-size: 11.5px; font-weight: 600; padding: 2px 9px; border-radius: 999px; white-space: nowrap; letter-spacing: .02em; }
+.lvl.l1 { background: var(--accent-soft); color: var(--accent); }
+.lvl.l2 { background: var(--tsom-soft); color: var(--tsom); }
+.lvl.l3 { background: var(--berbere-soft); color: var(--berbere); }
+.lvlhead { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.nextbox { display: grid; gap: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+.weeks { display: grid; gap: 6px; }
+.weekrow { display: flex; align-items: center; gap: 8px; }
+.weekrow .grow { flex: 1; }
+.daydot { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); font-size: 13px; font-weight: 600; color: var(--muted); }
+.daydot.done { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.daydot.next { border: 2px solid var(--accent); color: var(--accent); }
+.howto { margin: 0; padding-left: 20px; display: grid; gap: 8px; line-height: 1.5; }
+@media (prefers-reduced-motion: reduce) { .photo img + img { animation-duration: 5s; } }
+
 /* Progress */
 .chart { width: 100%; height: auto; display: block; }
 .chart text { fill: var(--muted); font: 11px var(--body); }
@@ -509,14 +540,95 @@ function openAddFood(fid) {
 }
 
 /* ===================== Workouts ===================== */
+/* ===================== Exercise library (free-exercise-db photos, public domain) ===================== */
+let XDB = null; const XI = {};
+const XGROUPS = ['Chest', 'Shoulders', 'Biceps', 'Triceps', 'Back', 'Abs', 'Quads', 'Hamstrings', 'Glutes', 'Calves'];
+const GROUP_AM = { Chest: 'ደረት', Shoulders: 'ትከሻ', Biceps: 'ባይሴፕስ', Triceps: 'ትራይሴፕስ', Back: 'ጀርባ', Abs: 'ሆድ', Quads: 'የፊት ጭን', Hamstrings: 'የኋላ ጭን', Glutes: 'መቀመጫ', Calves: 'ባት' };
+const LEVELS = ['', 'Easy', 'Medium', 'Hard'];
+const MUSCLE_NAME = { abdominals: 'Abs', quadriceps: 'Quads', lats: 'Lats (back)', 'middle back': 'Middle back', 'lower back': 'Lower back', traps: 'Traps', glutes: 'Glutes', hamstrings: 'Hamstrings', calves: 'Calves', chest: 'Chest', shoulders: 'Shoulders', biceps: 'Biceps', triceps: 'Triceps', forearms: 'Forearms', abductors: 'Outer thigh', adductors: 'Inner thigh', neck: 'Neck' };
+fetch('exercises.json').then((r) => r.json()).then((list) => { XDB = list; list.forEach((x) => (XI[x.id] = x)); if (ui.tab === 'move') render(); })
+  .catch(() => { XDB = []; if (ui.tab === 'move') render(); });
+const lvlTag = (l) => `<span class="lvl l${l}">${LEVELS[l]}</span>`;
+const photo = (x, cls = '') => `<div class="photo ${cls}"><img src="${x.img[0]}" alt="${esc(x.name)}: start position" loading="lazy">${x.img[1] ? `<img src="${x.img[1]}" alt="${esc(x.name)}: end position" loading="lazy">` : ''}</div>`;
+
+/* ---- 6-week plan: easy → hard ---- */
+const PLAN_WEEKS = [
+  { level: 1, sets: 2, work: 30, rest: 30 }, { level: 1, sets: 3, work: 30, rest: 30 },
+  { level: 2, sets: 3, work: 35, rest: 25 }, { level: 2, sets: 3, work: 40, rest: 20 },
+  { level: 3, sets: 3, work: 40, rest: 20 }, { level: 3, sets: 4, work: 45, rest: 15 },
+];
+const PLAN_DAYS = [
+  { name: 'Chest, shoulders & triceps', groups: ['Chest', 'Shoulders', 'Triceps', 'Chest', 'Abs'] },
+  { name: 'Legs & glutes', groups: ['Quads', 'Glutes', 'Hamstrings', 'Quads', 'Calves'] },
+  { name: 'Back, biceps & core', groups: ['Back', 'Biceps', 'Back', 'Abs', 'Abs'] },
+];
+function planWorkout(w, d) {
+  const W = PLAN_WEEKS[w], D = PLAN_DAYS[d], used = new Set(), list = [];
+  for (const g of D.groups) {
+    const pool = XDB.filter((x) => x.group === g && !used.has(x.id));
+    const lv = Math.min(W.level, Math.max(...pool.map((x) => x.level)));
+    const at = pool.filter((x) => x.level === lv);
+    const pick = at[(w + d) % at.length] || pool[pool.length - 1];
+    if (pick) { used.add(pick.id); list.push(pick); }
+  }
+  const moves = [['March in place', 60]];
+  list.forEach((x, k) => {
+    for (let s = 1; s <= W.sets; s++) {
+      moves.push([x.name, W.work, x.id, `Set ${s} of ${W.sets}`]);
+      if (!(k === list.length - 1 && s === W.sets)) moves.push(['Rest', W.rest]);
+    }
+  });
+  moves.push(['Stretch', 60]);
+  const key = `w${w + 1}d${d + 1}`;
+  return { key, name: `Week ${w + 1} · Day ${d + 1}`, title: D.name, level: W.level, list, moves, met: 4 + W.level, sets: W.sets, work: W.work, rest: W.rest,
+    min: Math.round(moves.reduce((s, m) => s + m[1], 0) / 60) };
+}
+const planState = () => (S.plan ||= { done: {} });
+function nextPlan() {
+  for (let w = 0; w < PLAN_WEEKS.length; w++) for (let d = 0; d < 3; d++) if (!planState().done[`w${w + 1}d${d + 1}`]) return [w, d];
+  return null;
+}
+
 function renderMove(v) {
   const kg = currentKg();
+  if (!XDB) { v.innerHTML = '<div><h1>Workout</h1></div><p class="muted">Loading exercises…</p>'; return; }
+  const nx = nextPlan(), doneCount = Object.keys(planState().done).length, total = PLAN_WEEKS.length * 3;
+  const np = nx && planWorkout(nx[0], nx[1]);
+  const g = ui.xg || 'Chest';
   v.innerHTML = `
-    <div><h1>Workout</h1><p class="muted small">No gym needed. Follow the timer and the workout is saved for you.</p></div>
-    ${ROUTINES.map((r) => { const min = Math.round(r.moves.reduce((s, m) => s + m[1], 0) / 60); return `
-      <div class="card routine"><h2>${r.name} <span class="am muted small">${r.am}</span></h2>
-      <p class="muted small">${r.level} · ${min} min · about ${fmt(r.met * kg * min / 60)} kcal</p>
-      <button class="btn primary" data-start="${r.id}">Start</button></div>`; }).join('')}
+    <div><h1>Workout</h1><p class="muted small">Start easy, get stronger every week.</p></div>
+
+    <div class="card">
+      <div class="row"><div class="grow"><h2>6-week plan</h2><p class="muted small">Easy → Medium → Hard · 3 workouts a week</p></div><b class="num">${doneCount}/${total}</b></div>
+      <div class="meter" style="margin:0"><i style="width:${(doneCount / total) * 100}%;background:var(--accent)"></i></div>
+      ${np ? `<div class="nextbox">
+          <div class="row"><div class="grow"><small class="muted">Next workout · ${np.name}</small><h3>${np.title}</h3></div>${lvlTag(np.level)}</div>
+          <p class="small muted">${np.list.length} exercises · ${np.sets} sets × ${np.work}s · about ${np.min} min</p>
+          <div class="row"><button class="btn primary" id="plan-start">Start workout</button><button class="btn" id="plan-see">See exercises</button></div>
+        </div>` : '<p><b>Plan finished! 🎉</b> Repeat the hard weeks, or reset the plan below.</p>'}
+      <div class="weeks">${PLAN_WEEKS.map((W, w) => `<div class="weekrow"><span class="small">Week ${w + 1}</span>${lvlTag(W.level)}<span class="grow"></span>
+        ${[0, 1, 2].map((d) => { const k = `w${w + 1}d${d + 1}`, done = planState().done[k], isNext = nx && nx[0] === w && nx[1] === d;
+          return `<button class="daydot ${done ? 'done' : isNext ? 'next' : ''}" data-plan="${w},${d}" aria-label="Week ${w + 1} day ${d + 1}${done ? ', done' : ''}">${done ? '✓' : d + 1}</button>`; }).join('')}</div>`).join('')}</div>
+      ${doneCount ? (ui.confirmPlanReset ? '<div class="row"><button class="btn danger small" id="plan-reset-yes">Yes, start over</button><button class="btn small" id="plan-reset-no">Cancel</button></div>' : '<button class="btn ghost small" id="plan-reset" style="justify-self:start">Start the plan over</button>') : ''}
+    </div>
+
+    <div class="stack">
+      <div><h2>Exercises by muscle</h2><p class="muted small">Each list goes from easy to hard. Tap one to see how to do it.</p></div>
+      <div class="chips">${XGROUPS.map((x) => `<button class="chip" data-xg="${x}" aria-pressed="${g === x}">${x}</button>`).join('')}</div>
+      <div class="row"><h3 class="grow">${g} <span class="am muted small">${GROUP_AM[g]}</span></h3><span class="muted small">${XDB.filter((x) => x.group === g).length} exercises</span></div>
+      ${[1, 2, 3].map((l) => { const items = XDB.filter((x) => x.group === g && x.level === l); return items.length ? `
+        <div class="stack"><div class="lvlhead">${lvlTag(l)}<span class="muted small">${['', 'Start here', 'When the easy ones feel easy', 'For strong, experienced people'][l]}</span></div>
+        ${items.map((x) => `<button class="exrow" data-x="${x.id}">${photo(x, 'thumb')}<div class="grow"><b>${esc(x.name)}</b><span>${esc(x.equip)}</span><span>${x.primary.map((m) => MUSCLE_NAME[m] || m).join(' · ')}</span></div><span class="chev">›</span></button>`).join('')}</div>` : ''; }).join('')}
+    </div>
+
+    <div class="stack">
+      <div><h2>Quick workouts</h2><p class="muted small">Short routines with no equipment.</p></div>
+      ${ROUTINES.map((r) => { const min = Math.round(r.moves.reduce((s, m) => s + m[1], 0) / 60); return `
+        <div class="card routine"><h3>${r.name} <span class="am muted small">${r.am}</span></h3>
+        <p class="muted small">${r.level} · ${min} min · about ${fmt(r.met * kg * min / 60)} kcal</p>
+        <button class="btn primary" data-start="${r.id}">Start</button></div>`; }).join('')}
+    </div>
+
     <div class="card">
       <h2>Log another activity</h2>
       <div class="grid2">
@@ -525,20 +637,54 @@ function renderMove(v) {
       </div>
       <div class="row"><div class="grow"><span class="big" id="act-kcal"></span> <span class="muted small">burned (estimate)</span></div><button class="btn primary" id="act-log">Log it</button></div>
     </div>
-    ${S.profile ? '' : '<p class="muted small">Estimates use 70 kg until you add your weight in Me.</p>'}
-    <div class="stack">
-      <div><h2>Exercise guide</h2><p class="muted small">Tap an exercise to watch a 26-second step-by-step guide. Glowing muscles show where the work happens.</p></div>
-      <div class="chips">${MUSCLE_GROUPS.map(([g]) => `<button class="chip" data-mg="${g}" aria-pressed="${(ui.mg || 'All') === g}">${g}</button>`).join('')}</div>
-      <div class="exgrid">${EX.filter((x) => { const g = MUSCLE_GROUPS.find((m) => m[0] === (ui.mg || 'All'))[1]; return !g || g.some((k) => x.muscles.includes(k)); })
-        .map((x) => `<button class="excard" data-ex="${x.id}"><div class="stage"><canvas></canvas></div><b>${x.name}</b><span>${x.muscles.map((k) => MUSCLES[k].label.split(' (')[0]).join(' · ')}</span></button>`).join('')}</div>
-    </div>`;
-  v.querySelectorAll('[data-mg]').forEach((b) => (b.onclick = () => { ui.mg = b.dataset.mg; render(); }));
-  v.querySelectorAll('[data-ex]').forEach((b) => { drawThumb($('canvas', b), EXI[b.dataset.ex]); b.onclick = () => openGuide(b.dataset.ex); });
+    <p class="muted small">Exercise photos: free-exercise-db (public domain).${S.profile ? '' : ' Calorie estimates use 70 kg until you add your weight in Me.'}</p>`;
+
   const est = () => { const a = ACTIVITIES.find((x) => x[0] === $('#act').value), m = parseFloat($('#act-min').value) || 0; return { a, m, kcal: a[2] * kg * m / 60 }; };
   const upd = () => ($('#act-kcal').textContent = fmt(est().kcal) + ' kcal');
   $('#act').onchange = upd; $('#act-min').oninput = upd; upd();
   $('#act-log').onclick = () => { const { a, m, kcal } = est(); if (!(m > 0)) return; day().workouts.push({ name: a[1], min: Math.round(m), kcal: Math.round(kcal) }); save(); toast(`Logged ${a[1]}`); go('today'); };
   v.querySelectorAll('[data-start]').forEach((b) => (b.onclick = () => startRoutine(ROUTINES.find((r) => r.id === b.dataset.start))));
+  v.querySelectorAll('[data-xg]').forEach((b) => (b.onclick = () => { ui.xg = b.dataset.xg; render(); }));
+  v.querySelectorAll('[data-x]').forEach((b) => (b.onclick = () => openExercise(b.dataset.x)));
+  v.querySelectorAll('[data-plan]').forEach((b) => (b.onclick = () => { const [w, d] = b.dataset.plan.split(',').map(Number); openPlanDay(w, d); }));
+  $('#plan-start')?.addEventListener('click', () => startPlan(np));
+  $('#plan-see')?.addEventListener('click', () => openPlanDay(nx[0], nx[1]));
+  $('#plan-reset')?.addEventListener('click', () => { ui.confirmPlanReset = true; render(); });
+  $('#plan-reset-no')?.addEventListener('click', () => { ui.confirmPlanReset = false; render(); });
+  $('#plan-reset-yes')?.addEventListener('click', () => { S.plan = { done: {} }; ui.confirmPlanReset = false; save(); render(); });
+}
+
+function startPlan(p) {
+  startRoutine(p, (elapsed, total) => { if (elapsed >= total * 0.6) { planState().done[p.key] = todayKey(); save(); return `${p.name} done!`; } return null; });
+}
+function openPlanDay(w, d) {
+  const p = planWorkout(w, d), done = planState().done[p.key];
+  openSheet(`
+    <div class="row"><div class="grow"><small class="muted">${p.name}</small><h2>${p.title}</h2></div>${lvlTag(p.level)}<button class="iconbtn" id="sheet-close" aria-label="Close">×</button></div>
+    <p class="small muted">${p.sets} sets of each · ${p.work}s work, ${p.rest}s rest · about ${p.min} min${done ? ` · <b>done on ${dateOf(done).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</b>` : ''}</p>
+    <div class="stack">${p.list.map((x) => `<button class="exrow" data-x="${x.id}">${photo(x, 'thumb')}<div class="grow"><b>${esc(x.name)}</b><span>${x.group} · ${LEVELS[x.level]}</span><span>${esc(x.equip)}</span></div><span class="chev">›</span></button>`).join('')}</div>
+    <button class="btn primary block" id="pd-start">Start this workout</button>`, (el) => {
+    $('#sheet-close', el).onclick = closeSheet;
+    el.querySelectorAll('[data-x]').forEach((b) => (b.onclick = () => openExercise(b.dataset.x, () => openPlanDay(w, d))));
+    $('#pd-start', el).onclick = () => { closeSheet(); startPlan(p); };
+  });
+}
+function openExercise(id, back) {
+  const x = XI[id];
+  const chips = (arr, on) => arr.map((m) => `<span class="chip"><span class="dot" style="${on ? '' : 'opacity:.35'}"></span> ${MUSCLE_NAME[m] || m}</span>`).join('');
+  openSheet(`
+    <div class="row">${back ? '<button class="iconbtn" id="x-back" aria-label="Back">‹</button>' : ''}<div class="grow"><h2>${esc(x.name)}</h2><div class="small muted">${x.group} <span class="am">${GROUP_AM[x.group]}</span> · ${esc(x.equip)}</div></div>${lvlTag(x.level)}<button class="iconbtn" id="sheet-close" aria-label="Close">×</button></div>
+    ${photo(x, 'big')}
+    ${x.fig ? `<button class="btn block" id="x-3d">▶ Watch the 3D muscle guide (26 s)</button>` : ''}
+    <div class="stack"><small class="muted">Main muscles</small><div class="chips" style="flex-wrap:wrap">${chips(x.primary, true)}</div>
+      ${x.secondary.length ? `<small class="muted">Also works</small><div class="chips" style="flex-wrap:wrap">${chips(x.secondary, false)}</div>` : ''}</div>
+    <div class="stack"><h3>How to do it</h3><ol class="howto">${x.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></div>
+    <p class="small muted">Photo: free-exercise-db (public domain)</p>`, (el) => {
+    $('#sheet-close', el).onclick = closeSheet;
+    $('#x-back', el)?.addEventListener('click', back);
+    $('#x-3d', el)?.addEventListener('click', () => openGuide(x.fig));
+  });
+  $('#sheet').scrollTop = 0;
 }
 
 let audio;
@@ -550,25 +696,30 @@ function beep(freq = 880, ms = 140) {
     o.start(); o.stop(audio.currentTime + ms / 1000);
   } catch {}
 }
-function startRoutine(r) {
+// moves: [label, seconds, exerciseId?, note?]. onDone(elapsed, total) may return a message.
+function startRoutine(r, onDone) {
   const el = $('#timer'); let i = 0, left = r.moves[0][1], paused = false, elapsed = 0, lock = null;
   try { navigator.wakeLock?.request('screen').then((l) => (lock = l)).catch(() => {}); } catch {}
   const total = r.moves.reduce((s, m) => s + m[1], 0);
   const draw = () => {
-    const [name] = r.moves[i], next = r.moves[i + 1];
-    void name;
+    const [name, , xid, note] = r.moves[i], next = r.moves[i + 1], isRest = name === 'Rest';
+    const x = xid && XI[xid], upcoming = isRest && next && next[2] && XI[next[2]];
+    const mx = MOVE_EX[name];
+    const muscles = x ? x.primary.map((m) => MUSCLE_NAME[m] || m).join(' · ') : mx ? EXI[mx[0]].muscles.map((k) => MUSCLES[k].label.split(' (')[0]).join(' · ') : '';
     el.innerHTML = `<div class="inner">
-      <div class="muted small">${r.name} · step ${i + 1} of ${r.moves.length}</div>
-      <div class="stage"><canvas id="t-canvas"></canvas></div>
-      <div class="move ${name === 'Rest' ? 'rest' : ''}">${name}</div>
-      ${MOVE_EX[name] ? `<div class="muscles"><span class="dot"></span> ${EXI[MOVE_EX[name][0]].muscles.map((k) => MUSCLES[k].label.split(' (')[0]).join(' · ')}</div>` : ''}
+      <div class="muted small">${esc(r.name)} · step ${i + 1} of ${r.moves.length}</div>
+      ${x ? photo(x, 'big') : upcoming ? `<div class="upnext">${photo(upcoming, 'big')}<span>Up next</span></div>` : '<div class="stage"><canvas id="t-canvas"></canvas></div>'}
+      <div class="move ${isRest ? 'rest' : ''}">${esc(name)}</div>
+      ${note ? `<div class="muted small">${note}</div>` : ''}
+      ${muscles ? `<div class="muscles"><span class="dot"></span> ${muscles}</div>` : ''}
       <div class="count num">${left}</div>
       <div class="meter"><i style="width:${(elapsed / total) * 100}%;background:var(--accent)"></i></div>
-      <div class="muted">${next ? 'Next: ' + next[0] : 'Last one!'}</div>
+      <div class="muted">${next ? 'Next: ' + esc(next[0]) : 'Last one!'}</div>
       <div class="row"><button class="btn" id="t-pause">${paused ? 'Resume' : 'Pause'}</button><button class="btn" id="t-skip">Skip</button><button class="btn danger" id="t-stop">Finish</button></div>
     </div>`;
-    const mx = MOVE_EX[name];
-    if (paused) { ANIM.stop(); drawScene($('#t-canvas'), mx ? EXI[mx[0]] : REST_EX, 0, 0); } else loopOn($('#t-canvas'), mx ? EXI[mx[0]] : REST_EX, mx ? mx[1] : 1);
+    const cv = $('#t-canvas');
+    if (cv) { if (paused) { ANIM.stop(); drawScene(cv, mx ? EXI[mx[0]] : REST_EX, 0, 0); } else loopOn(cv, mx ? EXI[mx[0]] : REST_EX, mx ? mx[1] : 1); } else ANIM.stop();
+    el.classList.toggle('paused', paused);
     $('#t-pause').onclick = () => { paused = !paused; draw(); };
     $('#t-skip').onclick = () => advance();
     $('#t-stop').onclick = () => finish();
@@ -576,8 +727,8 @@ function startRoutine(r) {
   const advance = () => { i++; if (i >= r.moves.length) return finish(); left = r.moves[i][1]; beep(r.moves[i][0] === 'Rest' ? 520 : 880); draw(); };
   const finish = () => {
     clearInterval(tick); ANIM.stop(); el.hidden = true; try { lock?.release(); } catch {}
-    const min = Math.round(elapsed / 60);
-    if (min >= 1) { day(todayKey()).workouts.push({ name: r.name, min, kcal: Math.round(r.met * currentKg() * elapsed / 3600) }); save(); toast(`Great work! ${min} min saved`); viewDate = todayKey(); go('today'); }
+    const min = Math.round(elapsed / 60), extra = onDone?.(elapsed, total);
+    if (min >= 1) { day(todayKey()).workouts.push({ name: r.name + (r.title ? ' · ' + r.title : ''), min, kcal: Math.round(r.met * currentKg() * elapsed / 3600) }); save(); toast(extra || `Great work! ${min} min saved`); viewDate = todayKey(); go('today'); }
     else toast('Workout stopped (under 1 minute, not saved)');
   };
   const tick = setInterval(() => { if (paused) return; elapsed++; left--; if (left <= 0) advance(); else { if (left <= 3) beep(660, 80); $('.count', el) && ($('.count', el).textContent = left); $('.meter i', el) && ($('.meter i', el).style.width = (elapsed / total) * 100 + '%'); } }, 1000);
