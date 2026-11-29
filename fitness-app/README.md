@@ -15,15 +15,18 @@ everything is saved on the user's own phone.
   legs, glutes or calves. The same animation plays inside the workout timer.
 - **6-week training plan**: 3 workouts a week, Easy (weeks 1–2) → Medium (3–4) → Hard (5–6), with more sets and
   shorter rests each week. Days: chest/shoulders/triceps, legs/glutes, back/biceps/core. Progress is saved.
-- **Exercises by muscle**: 56 exercises for chest, shoulders, biceps, triceps, back, abs, quads, hamstrings, glutes
-  and calves, each sorted Easy → Medium → Hard, with real photos, main/secondary muscles, equipment and steps.
+- **Exercise library**: 232 exercises in 14 groups (chest, shoulders, biceps, triceps, back, abs, quads, hamstrings,
+  glutes, calves, forearms, inner & outer thighs, cardio, stretching), each sorted Easy → Medium → Hard, with real
+  photos, muscles worked, equipment and steps. Filter by equipment (none, dumbbells, home gear, gym) or search by name.
+  The 6-week plan uses a hand-picked home-friendly set.
 - **Meal photo scan**: take a photo of your plate and Claude estimates each food, the grams and the calories; you can
   adjust the grams before adding it. Works when the app is opened inside the Claude app (it uses the viewer's own Claude).
 - **Coach tips**: personal tips from your food, protein, fat, water, sleep, workouts and fasting days.
   Inside Claude there is also an "Ask AI coach" button for a short personal plan.
 - **Move tracker** (phone motion sensors, two modes):
-  - *Count reps*: squats, lunges, high knees, sit-ups, biceps curls (phone tilt), jumping jacks, jump rope, burpees,
-    squat jumps, shoulder press, Eskista shakes (motion bounces) and push-ups (touch the screen with your chest).
+  - *Count reps*: 36 exercises in 6 groups (legs & glutes, chest & push-ups, arms & shoulders, core, jumps & cardio,
+    holds), counted by phone tilt, motion bounces, chest touches (push-up variations) or a hold timer (plank,
+    side plank, wall sit).
     Each exercise shows a demo (3D animation with glowing muscles, or real photos) and where to hold the phone.
   - *Any sport*: dancing, football, cycling, housework and more, measured as light / moderate / vigorous effort.
   Sensors work in the installed web app (GitHub Pages → Add to Home screen); push-ups by touch work everywhere.
