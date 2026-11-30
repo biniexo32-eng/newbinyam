@@ -1,6 +1,6 @@
 {
  "category": "HEALTH_AND_FITNESS",
- "generatedAt": "2026-11-24T00:25:54.024Z",
+ "generatedAt": "2026-11-30T15:44:52.982Z",
  "apps": [
   {
    "appId": "com.fitbit.FitbitMobile",
@@ -12,51 +12,51 @@
    "installs": "100,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 239,
-   "opportunityScore": 166,
+   "lowStarReviews": 219,
+   "opportunityScore": 157,
    "painPoints": [
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
-     "mentions": 47,
-     "share": 20,
+     "mentions": 48,
+     "share": 22,
      "fix": "Reliable local storage + easy backup/export",
      "quotes": [
-      "doesn't sync with the things fitbit did in the past. including my capital one cards",
-      "Not syncing with other apps or takes hours to sync"
+      "Terribly slow syncing. The UI should be cleaner; too many useless info.",
+      "I receive errors when pairing devices that cause data to be lost."
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 46,
+     "mentions": 42,
      "share": 19,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "downloading the update for my Versa 4 and Samsung Versa has been a nightmare. let's download and install the latest and appropriate software for my phone/watch before any more rating instalation recommendations, please!",
-      "since the update my connected apps are still not syncing. My steps and exercise activities are missing. I disconnected, reconnected, uninstalled, reinstalled and still not synching. After years with Fitbit/Google Health I will switch to another smart watch."
+      "does not refresh and update eaasily",
+      "I am getting an error to update and I hate the layout. I want to see how many steps I do each hour like it was. iThis is horrible"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 27,
-     "share": 11,
+     "mentions": 28,
+     "share": 13,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "improved from one star but a long way to go. the UI is still bad.",
-      "I miss the old fitbit app. this app is so cluttered and unreadable now. looking for a new app/watch because I just can't use this one anymore. Google really broke a good product"
+      "Terribly slow syncing. The UI should be cleaner; too many useless info.",
+      "Brak możliwości wpisywania diety i produktów. W Polsce nie działa AI mimo opcji PRO. Słabe UI/UX aplikacja niedopracowana."
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 21,
-     "share": 9,
+     "mentions": 26,
+     "share": 12,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "please roll out all the features in Nepal as well. its frustrating not to have all the features even when using premium account.",
-      "Google don't care about old watches like the Fitbit Charge 2... Ever since Google took over the watch no longer syncs on it's own or tells me if it's on low power, thank you for ruining this app Google👍👍👍👍👍😮‍💨😮‍💨😮‍💨😮‍💨"
+      "Since the recent update, the app doesn't find my Charge 6.",
+      "This app really sucks. Google destroyed the Fitbit web app when they bought Fitbit. Now the replacement Health app stops syncing, loses data, and tricks you into another subscription for their \"premium\" BS."
      ]
     },
     {
@@ -66,22 +66,103 @@
      "share": 8,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "I linked this to the Vitality app as advised before 31st October, but now it seems to have unlinked itself and I'm missing out on all my Vitality points! Instructions are not working to relink it. I'm just going round in circles. Very frustrating!",
-      "The app is not working properly. I've followed all the help instructions and still can't see my sleep, plus it's not recording my steps"
+      "I receive errors when pairing devices that cause data to be lost.",
+      "I am getting an error to update and I hate the layout. I want to see how many steps I do each hour like it was. iThis is horrible"
      ]
     }
    ],
    "featureRequests": [
+    "should have access unless I give permission",
+    "Please add the ability to set weekly cardio target manually",
+    "needs to be refined",
+    "I wish they had left Fitbit alone with making it Googlehealth",
     "needs and doesn't shove the AI coach in my face",
     "need a credit card",
     "needs to me user friendly and give practical, understandable data analysis",
-    "NEED TO GET IT TOGETHER",
-    "would be great if we could get an update that allows for time ranges to be adjusted",
-    "should have simply copied the program and changed the name and then added improvements (if they had any)",
-    "Needs ability to add notes",
-    "I wish I could give a negative stars"
+    "NEED TO GET IT TOGETHER"
    ],
    "pitch": "A Health & Fitness app like Google Health (Fitbit), but: reliable local storage + easy backup/export; keep the features users loved in the old version; clean, simple interface that does one thing well."
+  },
+  {
+   "appId": "com.onepeloton.callisto",
+   "title": "Peloton - Fitness & Workouts",
+   "developer": "Peloton Interactive, Inc",
+   "icon": "https://play-lh.googleusercontent.com/tCjB7IdFfDyJTX_o0vG94xVhHJGhGX9THy4s9rxr5dFneyFnFAld-gvoiqlK5Hbn98ARckQen25WUcZEQ3zJ",
+   "url": "https://play.google.com/store/apps/details?id=com.onepeloton.callisto&hl=en&gl=us",
+   "rating": 4,
+   "installs": "1,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 176,
+   "opportunityScore": 78,
+   "painPoints": [
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 40,
+     "share": 23,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Used to love it, super glitchy now. Content is great but tech support is useless, even for paid memberships. Maybe because of all of their layoffs? Peloton doesn't care about their customers, obviously.",
+      "Crashes in backgroud when doing \"just lift/walk/run\" etc. If my phone goes off of the Peloton screen (for ex. to check a msg or check map), it freezes and closes out my workout in progress. Never used to do this. Really frustrating!"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 33,
+     "share": 19,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Used to love it, super glitchy now. Content is great but tech support is useless, even for paid memberships. Maybe because of all of their layoffs? Peloton doesn't care about their customers, obviously.",
+      "Crashes in backgroud when doing \"just lift/walk/run\" etc. If my phone goes off of the Peloton screen (for ex. to check a msg or check map), it freezes and closes out my workout in progress. Never used to do this. Really frustrating!"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 33,
+     "share": 19,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "the fact that they make you pay for a bunch of programming and services you will never use to just bike makes this an immediate one star.",
+      "Deceptive pricing model. I paid for a yearly subscription via the app thinking it would work with their product because it specifically mentioned cycling. Support can't provide a refund so I can upgrade to one of the other plans that supports their product."
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 22,
+     "share": 13,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "app does not continuously transmit heart rate data to the bike during a workout. stops transmitting when I put my hand back on the handlebar. will transmit again if I raise my wrist.",
+      "Strive score doesn't sync on Pixel Watch 3 due to heart rate loading and sync issue"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 19,
+     "share": 11,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Deceptive pricing model. I paid for a yearly subscription via the app thinking it would work with their product because it specifically mentioned cycling. Support can't provide a refund so I can upgrade to one of the other plans that supports their product.",
+      "Used to love it, super glitchy now. Content is great but tech support is useless, even for paid memberships. Maybe because of all of their layoffs? Peloton doesn't care about their customers, obviously."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "Why isn't there an option to match system settings for day and night mode",
+    "need to add the ability to customize which activities you want to show up in your feed and which activities you want to hide",
+    "need to type everything out no QR code",
+    "needs an update to the latest Android version",
+    "need to track for training etc",
+    "I wish I could turn that off",
+    "I wish I could pay the app price for JUST the bike",
+    "needs an immediate developer fix for S24 users"
+   ],
+   "pitch": "A Health & Fitness app like Peloton - Fitness & Workouts, but: keep the features users loved in the old version; rock-solid stability as the #1 selling point; generous free tier, fair one-time price instead of forced subscription."
   },
   {
    "appId": "com.weward",
@@ -89,18 +170,18 @@
    "developer": "WeWard",
    "icon": "https://play-lh.googleusercontent.com/Z6tFQJDixN_5u_U_nJK9HMTmr0AkWKm-m8ZeQ837Attyd_sirYvG_AcdB1_MTNBwqSt69nBMtxdJjbcoB7Lpdw",
    "url": "https://play.google.com/store/apps/details?id=com.weward&hl=en&gl=us",
-   "rating": 4.18,
+   "rating": 4.15,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 158,
-   "opportunityScore": 73,
+   "lowStarReviews": 159,
+   "opportunityScore": 76,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 21,
-     "share": 13,
+     "mentions": 22,
+     "share": 14,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
       "this app tricks you into paying $50 for premium by offering a \"free week\" but makes it impossible to cancel before forcing you to pay kind of stupid to pay anything for an app that you installed to earn money",
@@ -108,10 +189,21 @@
      ]
     },
     {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 16,
+     "share": 10,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "I just redeemed a gift card and now I'm getting an error logging in with my original Gmail account. I've tried restarting and reinstalling. I keep getting an error that I'm already logged in?",
+      "useless & time wasting. map to collect cards & chests doesn't work most of the time. takes too long to redeem anything & there are far better walking apps available."
+     ]
+    },
+    {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 19,
-     "share": 12,
+     "mentions": 16,
+     "share": 10,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
       "don't bother they are a scam I guess I can report them to the FBI the 8th time",
@@ -119,50 +211,120 @@
      ]
     },
     {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
+     "theme": "account",
+     "label": "Login / account problems",
      "mentions": 14,
      "share": 9,
-     "fix": "Rock-solid stability as the #1 selling point",
+     "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "does not count all your steps does a lot of glitching my watch counts every single step, this app is annoying needs tweeting, plus u have to carry phone every where with u.",
-      "Glitches a lot and doesn't count steps even after troubleshooting with phone's health app and this app. Which is a shame, I was hoping this one would work."
+      "I just redeemed a gift card and now I'm getting an error logging in with my original Gmail account. I've tried restarting and reinstalling. I keep getting an error that I'm already logged in?",
+      "waste time walking steps rewards on account everyday half rewards get lost"
      ]
     },
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
-     "mentions": 14,
-     "share": 9,
+     "mentions": 13,
+     "share": 8,
      "fix": "Reliable local storage + easy backup/export",
      "quotes": [
-      "I was playing one of the games on there to rank up coins and when I went back after playing it for hours it was gone and I made no coins",
-      "so far im not impressed. the widget isnt even working and I somehow lost 1,000 steps while im still currently walking."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 12,
-     "share": 8,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "The customer service is non-existent. I have a major problem with my points being deducted unfairly, and I have contacted support several times without any response. I expect a solution and a reply.",
-      "This app are scam even what they claim to be a support team are not helping issues at all, they are all scammers"
+      "waste time walking steps rewards on account everyday half rewards get lost",
+      "Doesn't sync with my watch steps, so I am missing 2 to 3k steps a day in the app that I should have earned."
      ]
     }
    ],
    "featureRequests": [
+    "need to walk 115 million miles over 95 thousand years to earn 5 cents",
+    "need a certain amount of coins to draw a certain amount",
+    "should have earned",
     "would be nice to have a phone number or an online chat to be able to talk to someone and getting it working like it did before",
     "would be great if it synched with my Garmin as my watch tells me i have walked more steps than the app itself",
     "need to do a lot of walking",
     "NEED TO LOG 4 OUT OF THE 7 STEP GOAL THAT I ENROLLED IN THAT I SPENT 50 WARDS ON",
-    "need to remember every time at midnight to convert it",
-    "need a minimum of $10 to do so",
-    "why doesn't it track distance anymore",
-    "should have earned at milestones reached"
+    "need to remember every time at midnight to convert it"
    ],
-   "pitch": "A Health & Fitness app like WeWard - Walk & Earn Rewards, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; rock-solid stability as the #1 selling point."
+   "pitch": "A Health & Fitness app like WeWard - Walk & Earn Rewards, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "com.watch.life",
+   "title": "VeryFit",
+   "developer": "Smart Wearable Devices",
+   "icon": "https://play-lh.googleusercontent.com/ovCgtoHIy_ZZdE5suYg_y7znwNHfEyF_i97CCFh00_BXR1x8BqqocGW3eBgFoEDSHoO0EPumR9fRdglBxLI7Lg",
+   "url": "https://play.google.com/store/apps/details?id=com.watch.life&hl=en&gl=us",
+   "rating": 4.42,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 196,
+   "opportunityScore": 63,
+   "painPoints": [
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 46,
+     "share": 23,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "Absolutely useless with your full page screaming ads. As soon as my new watch gets here I will delete you!",
+      "having loud ads anytime you start up the app was an idiotic choice. it taking 20 seconds just to get to the app because of the ad is also an idiotic choice. I didn't expect a lot getting a knockoff watch it was fine until you shoved ads down my throat."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 39,
+     "share": 20,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Not working since latest update, keeps circling back to asking if I want to update. Had this watch for almost a year now and never seen so much advertising being pushed onto a device! It's VERY annoying!",
+      "unable to update and synch watch"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 15,
+     "share": 8,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Not working since latest update, keeps circling back to asking if I want to update. Had this watch for almost a year now and never seen so much advertising being pushed onto a device! It's VERY annoying!",
+      "The app is awful. It kept crashing and freezing my phone. Disconnecting my other Bluetooth devices. And over all was just a nightmare to have open. It force paired Bluetooth and kept looking for the first arch whenever I turned on Bluetooth. Had to uninstall"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 15,
+     "share": 8,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "DO NOT PAY FOR SUBSCRIPTION!!! they will take your money and if your device is defective and you have to return it they WONT cancel your subscription or refund and they can no human help, all AI chat",
+      "it was good years ago. now it is a money grad with no helpful health information even from the watch"
+     ]
+    },
+    {
+     "theme": "notifications",
+     "label": "Spammy notifications",
+     "mentions": 13,
+     "share": 7,
+     "fix": "Quiet by default, fully controllable notifications",
+     "quotes": [
+      "nice but lacking in features . like discord notifications, it's an app I use a lot.",
+      "I'm unable to add my main messaging app (Signal) to the VeryFit app & smartwatch. Therefore I'm unable to receive notifications from that particular one. Disappointed."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to fix this",
+    "need to get reading glasses to see a tiny font YOU put on the app",
+    "need to change the 24-hour display to twelve",
+    "I wish I could send it back",
+    "please add the option to shut off all possible notifications when we load the app",
+    "add the option to shut off all possible notifications when we load the app",
+    "need to watch an ad to login to this app which is a fitness tracker app",
+    "need to be updated) the upsides (long battery life, decent functionality, low price) seemed to work for me"
+   ],
+   "pitch": "A Health & Fitness app like VeryFit, but: few or no ads (or a one-time \"remove ads\" purchase); keep the features users loved in the old version; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.planetfitness",
@@ -180,8 +342,8 @@
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 90,
-     "share": 38,
+     "mentions": 89,
+     "share": 37,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
       "Update was trash and the ads are annoying.",
@@ -191,30 +353,30 @@
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 30,
+     "mentions": 32,
      "share": 13,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "App won't let me login. They get rid of cards but won't make sure the app functions. Dumb.",
-      "this new update is bad who ever came up with the idea needs to be fired. took forever to log in my account and still directs me to website I couldn't work out as scheduled definitely canceling this going to a different gym"
+      "my account showed that it was current 8 days after my payment due date, on day 9 its showing past due with a fee which is super annoying.",
+      "I have called and emailed planet fitness. that is what I was told to do to cancel my membership. why am I still getting emails that my account is past due?"
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 28,
-     "share": 12,
+     "mentions": 30,
+     "share": 13,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "App is no longer compatible with my device. No one should be forced to upgrade their device To be included in services they already pay for. My device works just fine I'm not looking to upgrade it anytime soon. Goodbye PF.",
-      "WOULD MAKE ZERO STARS IF I COULD. i have a separate digital subscription but its asking me to upgrade to black card+ and i do not have access to the +features anymore even though i was charged!!! i have emailed repeatedly asking for a refund. total BS"
+      "WOULD MAKE ZERO STARS IF I COULD. i have a separate digital subscription but its asking me to upgrade to black card+ and i do not have access to the +features anymore even though i was charged!!! i have emailed repeatedly asking for a refund. total BS",
+      "doesnt let you cancel the membership unless you call them or go in person tried to cancel online and it said i did and still got charged"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 25,
-     "share": 10,
+     "mentions": 26,
+     "share": 11,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
       "I can't even log in anymore?? What's going on??? I can't go to the gym without my barcode. Even the full website is glitching and won't let me log in!!",
@@ -246,242 +408,6 @@
    "pitch": "A Health & Fitness app like Planet Fitness, but: keep the features users loved in the old version; works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription."
   },
   {
-   "appId": "com.watch.life",
-   "title": "VeryFit",
-   "developer": "Smart Wearable Devices",
-   "icon": "https://play-lh.googleusercontent.com/ovCgtoHIy_ZZdE5suYg_y7znwNHfEyF_i97CCFh00_BXR1x8BqqocGW3eBgFoEDSHoO0EPumR9fRdglBxLI7Lg",
-   "url": "https://play.google.com/store/apps/details?id=com.watch.life&hl=en&gl=us",
-   "rating": 4.42,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 191,
-   "opportunityScore": 62,
-   "painPoints": [
-    {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 46,
-     "share": 24,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": [
-      "Absolutely useless with your full page screaming ads. As soon as my new watch gets here I will delete you!",
-      "having loud ads anytime you start up the app was an idiotic choice. it taking 20 seconds just to get to the app because of the ad is also an idiotic choice. I didn't expect a lot getting a knockoff watch it was fine until you shoved ads down my throat."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 36,
-     "share": 19,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "i just wanted the watch updated. Nothing to write on. No watch faces, adds aplenty and doesn't seem to have customization to the watch either. Thank you",
-      "Since the last update(nov 2026), watch sleep patterns do not calculate the REM sleep anymore. why why why?"
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 15,
-     "share": 8,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "DO NOT PAY FOR SUBSCRIPTION!!! they will take your money and if your device is defective and you have to return it they WONT cancel your subscription or refund and they can no human help, all AI chat",
-      "it was good years ago. now it is a money grad with no helpful health information even from the watch"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 14,
-     "share": 7,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "The app is awful. It kept crashing and freezing my phone. Disconnecting my other Bluetooth devices. And over all was just a nightmare to have open. It force paired Bluetooth and kept looking for the first arch whenever I turned on Bluetooth. Had to uninstall",
-      "App doesn't work. You can refresh all you want. It won't load."
-     ]
-    },
-    {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 12,
-     "share": 6,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "nice but lacking in features . like discord notifications, it's an app I use a lot.",
-      "I'm unable to add my main messaging app (Signal) to the VeryFit app & smartwatch. Therefore I'm unable to receive notifications from that particular one. Disappointed."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to fix this",
-    "need to get reading glasses to see a tiny font YOU put on the app",
-    "need to change the 24-hour display to twelve",
-    "I wish I could send it back",
-    "please add the option to shut off all possible notifications when we load the app",
-    "add the option to shut off all possible notifications when we load the app",
-    "need to watch an ad to login to this app which is a fitness tracker app",
-    "need to be updated) the upsides (long battery life, decent functionality, low price) seemed to work for me"
-   ],
-   "pitch": "A Health & Fitness app like VeryFit, but: few or no ads (or a one-time \"remove ads\" purchase); keep the features users loved in the old version; generous free tier, fair one-time price instead of forced subscription."
-  },
-  {
-   "appId": "com.calm.android",
-   "title": "Calm - Sleep, Meditate, Relax",
-   "developer": "Calm.com, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/Xkdn4M50zGD8JQk4jsNSAu_s5XaaPJDDTifjTi52R3lnKYYhva9mnNsxKG3rE2Ib-yspI90WWXrIqneMHlL0ag",
-   "url": "https://play.google.com/store/apps/details?id=com.calm.android&hl=en&gl=us",
-   "rating": 4.48,
-   "installs": "50,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 155,
-   "opportunityScore": 57,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 89,
-     "share": 57,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "charges you every time you even attempt to use it",
-      "hate the fact that most stories and tracks require premium. let the people who cant afford premium have something nice for a change."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 19,
-     "share": 12,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "30-day free trial doesnt open many options. App options ask for additional signing in names and 7-day offers. if",
-      "make an account to use an app I've been using for over a year? why... uninstall"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 14,
-     "share": 9,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "When I paid for the calm app online, right before I entered my email address, it kicked me out. My card was charged and for weeks, I have had no response but generic emails from customer service. Horrible customer service.",
-      "the app is fine but there customer service is a nightmare. After multiple requests and emails still no answer. they decided suddenly to double my yearly payment. Horrible after being a user for some years"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 13,
-     "share": 8,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "Awful cash grab. 0/10, disgusting money grubbing design.",
-      "Audio stutter, AI slop and confusing navigation."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 8,
-     "share": 5,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "I used to use Calm and it was free. If you wanted Premium, you would pay more. Now you have to pay. IT'S NOT FREE LIKE IT SAYS. It's time to find a different app.",
-      "Okay well the app changed. I used to be able to change the background and just listen to it. Now it's impossible to find tha part of the app. It was at the top when first opened. Now it's hidden somewhere."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "should have been played on New Years day as this is what Tamara was talking about",
-    "need to make money, however, considering Calm's status at this point, it seems they're either desperate for money or money hungry",
-    "Why can't you assist your paying customers",
-    "need to cancel subscription asap",
-    "i wish it did not make me log in every time i open it",
-    "Should have stayed with Headspace",
-    "need to create an account and a payment plan to play white noise",
-    "I wish it was free, I'm grateful for the free content on here"
-   ],
-   "pitch": "A Health & Fitness app like Calm - Sleep, Meditate, Relax, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
-  },
-  {
-   "appId": "com.ifit.atlasapp",
-   "title": "iFIT Personal Trainer",
-   "developer": "iFit",
-   "icon": "https://play-lh.googleusercontent.com/R3LDkGbwjvS_DhWMpuZr-lOZFutDwNiDq6QbRILpWLkFg_cT0otCOD3vYDBNAsKoYUeCVyW6J4IopdRI3vrEaQM",
-   "url": "https://play.google.com/store/apps/details?id=com.ifit.atlasapp&hl=en&gl=us",
-   "rating": 4.26,
-   "installs": "100,000+",
-   "free": true,
-   "reviewsSampled": 114,
-   "lowStarReviews": 62,
-   "opportunityScore": 49,
-   "painPoints": [
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 12,
-     "share": 19,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "can't get past the pictures to log in. doesn't tell you which pictures to choose. Uninstalled.",
-      "I couldn't get the app to work it kept signing me out no matter what I tried and when I tried to sign back in the questions malfunctioned and I couldn't do anything"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 10,
-     "share": 16,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "this app doesn't actually work if you're a true beginner. it assumes a base level of fitness and assumes a base amount of strength training knowledge. i wanted to like it but it doesn't work for actual beginners.",
-      "App has been glitching, I can't even see my plan."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "App was great until it updated today and now it will not let me complete my sessions without upgrading to tailor +."
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "haptic vibrating is ridiculous. I couldn't even give the app a chance because it vibrates every time you respond to the ai bot. there's no way to turn it off even in the phone system settings. ended the trial immediately.",
-      "wants you to pay monthly subscription"
-     ]
-    },
-    {
-     "theme": "offline",
-     "label": "Needs internet / no offline mode",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Full offline mode",
-     "quotes": [
-      "app is stuck on the screen \"Tailoring your fitness plan\" tried several times for hours on different wifi and without wifi"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "would be great that someone contact me and try work this out",
-    "need to wait 18 days to workout again",
-    "would be nice not to have to re order them myself"
-   ],
-   "pitch": "A Health & Fitness app like iFIT Personal Trainer, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; keep the features users loved in the old version."
-  },
-  {
    "appId": "com.alltrails.alltrails",
    "title": "AllTrails: Hike, Bike & Run",
    "developer": "AllTrails, LLC",
@@ -491,151 +417,220 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 133,
-   "opportunityScore": 48,
+   "lowStarReviews": 137,
+   "opportunityScore": 49,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 50,
-     "share": 38,
+     "mentions": 53,
+     "share": 39,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "It keeps interrupting my experience because it keeps asking me to purchase a premium subscription. I'm not spending money on anymore freaking subscriptions. Especially when the ads for it annoy the heck out of me.",
-      "The way this app intensively promotes it's subscription has convinced me to find an alternative. It feels impossible to use without paying."
+      "Awful. Would not let me sign up for the black friday sale price, wants to charge me full price. Will not work through Google Play at all, so cannot use balance on Play account. Thoroughly disappointed.",
+      "app doesn't work any longer. all it does is asked to update the premium"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 18,
-     "share": 14,
+     "mentions": 20,
+     "share": 15,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "please update the trail length slide indicator. you can't see what you're choosing, it's so stupid. just let people type in the length they want. it also crashes if I slide the indicator too fast or too many times",
-      "Useless since the latest update. Unable to download maps, and it crashes every time I try to access my saved maps. Enough of the unnecessary bells and whistles - make the features that people pay for actually work."
+      "I used it for 5 years. but with the recent update they start turning off the map if you don't have a connection to the internet leaving you in the middle of the trail without a way to get out. such a shame. I think I'm going to come back to GPSX",
+      "app doesn't work any longer. all it does is asked to update the premium"
      ]
     },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 17,
-     "share": 13,
+     "mentions": 20,
+     "share": 15,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "It keeps interrupting my experience because it keeps asking me to purchase a premium subscription. I'm not spending money on anymore freaking subscriptions. Especially when the ads for it annoy the heck out of me.",
-      "invasive to use. can't even load a trail without popup popup popup. why bother? spotty service already, lets waste MORE data. right?"
+      "It would be nice if they stopped force feeding the upgrade ads down our throats. Ad pops up for 30% off and can't get back to the map when you close it out as the screen stays white. We get it. We can upgrade. Stop the nonsense.",
+      "showing me ads in my notifications, absolutely not."
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 17,
-     "share": 13,
+     "mentions": 19,
+     "share": 14,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "Cluttered interface these days. can't get a full-screen map in planning or use.",
-      "if their goal is just annoying you with pop ups, they're doing a great job"
+      "they really changed that application for the worse. lots of popups, confusing navigation, unnecessary features. I just want to check the map, find a trail and save it for later. that's it.",
+      "Cluttered interface these days. can't get a full-screen map in planning or use."
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 8,
-     "share": 6,
+     "mentions": 11,
+     "share": 8,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "please update the trail length slide indicator. you can't see what you're choosing, it's so stupid. just let people type in the length they want. it also crashes if I slide the indicator too fast or too many times",
-      "Useless since the latest update. Unable to download maps, and it crashes every time I try to access my saved maps. Enough of the unnecessary bells and whistles - make the features that people pay for actually work."
+      "From 1 week ago the app is crashing because it has a bug",
+      "app doesn't work any longer. all it does is asked to update the premium"
      ]
     }
    ],
    "featureRequests": [
+    "would be nice if they stopped force feeding the upgrade ads down our throats",
     "need to accomplish anything costs $$",
     "needs a simple version for people who just want to find a trail to hike on",
     "need to be reminded every two clicks with large pop ups",
     "I wish the map had a view of trails already visited, trails you want to try, and trails you have completed",
     "need to see the search results on a map",
     "would be great if it worked",
-    "need to upgrade to an even higher tier subscription",
-    "need to find an alternative if this isn't resolved"
+    "need to upgrade to an even higher tier subscription"
    ],
    "pitch": "A Health & Fitness app like AllTrails: Hike, Bike & Run, but: generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version; few or no ads (or a one-time \"remove ads\" purchase)."
   },
   {
-   "appId": "com.strava",
-   "title": "Strava: Run, Bike, Walk",
-   "developer": "Strava Inc.",
-   "icon": "https://play-lh.googleusercontent.com/J4LN2qH2PQkZ3sFQonz-HWYkd7M38BtEO4Grzh1Xn7L2J6NUILHPkhYvPjdhMZQzrdm4BarUj547wfthyMz_vWM",
-   "url": "https://play.google.com/store/apps/details?id=com.strava&hl=en&gl=us",
-   "rating": 4.61,
-   "installs": "100,000,000+",
+   "appId": "com.bloodpressure.health.healthtracker",
+   "title": "Health Tracker: BP Monitor App",
+   "developer": "HealthTracker Apps",
+   "icon": "https://play-lh.googleusercontent.com/bAjFK2Em6Mx1wVjzrKrVZAZk6UiZrlr9svXbGz1J7IuPCKc7xJTeS03NHWHKwntiDpkZKg-YeJCiyUBs3j51rQ",
+   "url": "https://play.google.com/store/apps/details?id=com.bloodpressure.health.healthtracker&hl=en&gl=us",
+   "rating": 4.3,
+   "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 147,
-   "opportunityScore": 47,
+   "lowStarReviews": 81,
+   "opportunityScore": 48,
    "painPoints": [
     {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 34,
-     "share": 23,
-     "fix": "Keep the features users loved in the old version",
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 36,
+     "share": 44,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "ever since the latest update, I can't scroll down to select the shoe that I want for my runs. Someone vibe coded something and didn't test before releasing. Thanks Strava",
-      "Used to be great, now drops GPS on the same walks I've done for years, which makes it useless"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 28,
-     "share": 19,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "app keeps crashing back to the login screen",
-      "Another bug today, we can't scroll down the shoe list. Strava definitely not great at testing their release."
+      "Absolutely unusable because anywhere you tap an ad opens. Infuriating.",
+      "Fake app. Asking for too many permission and showing ads on every click. They even hacked my phone and showing me ads when i was trying to clear the data. Uninstall immediately,"
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 21,
-     "share": 14,
+     "mentions": 8,
+     "share": 10,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "Too much promotional banner and pop-up for purchase their subscription. so annoying.",
-      "Purposely bug the app so that you pay the subscription. If you don't want headache after you save so many progress please do not install this app"
+      "the ads are ridiculous. it's not user friendly. I can only manually add data. waste of money. returning it.",
+      "Such a useless app. They said is totally free but after installing it, it ask me to test a free trial then ask to download another app for BP. MXM."
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 20,
-     "share": 14,
-     "fix": "Works without an account, or simple one-tap login",
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 7,
+     "share": 9,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "app keeps crashing back to the login screen",
-      "I can't even register or login. The app just keep going back to the front page. very unhappy"
+      "Fake app. Asking for too many permission and showing ads on every click. They even hacked my phone and showing me ads when i was trying to clear the data. Uninstall immediately,",
+      "tries to get you to scans your fingerprint using the camera with \"heart rate measurement\" or supposed blood sugar measurement. seems to be scam or trying to get your fingerprint"
      ]
     },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "useless.. heart rate only. If you have high blood pressure this app will finish you off. RIP",
+      "all it does is take heart rate only! B S garbage"
+     ]
+    },
+    {
+     "theme": "notifications",
+     "label": "Spammy notifications",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Quiet by default, fully controllable notifications",
+     "quotes": []
+    }
+   ],
+   "featureRequests": [],
+   "pitch": "A Health & Fitness app like Health Tracker: BP Monitor App, but: few or no ads (or a one-time \"remove ads\" purchase); generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "com.garmin.android.apps.connectmobile",
+   "title": "Garmin Connect™",
+   "developer": "Garmin",
+   "icon": "https://play-lh.googleusercontent.com/wQVBsxZBX7buxjAlBIsBTRth7hknBOcbOUbzxNprfH22T9_ejF6VO5QC3CrMpvNivFvkyHHKvmiTnFO9P39S",
+   "url": "https://play.google.com/store/apps/details?id=com.garmin.android.apps.connectmobile&hl=en&gl=us",
+   "rating": 4.4,
+   "installs": "50,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 73,
+   "opportunityScore": 46,
+   "painPoints": [
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
-     "mentions": 11,
-     "share": 7,
+     "mentions": 15,
+     "share": 21,
      "fix": "Reliable local storage + easy backup/export",
      "quotes": [
-      "error presist. new version keep reset and shut down due to errors. i always lost recent activity and cannot resume",
-      "I used to love the app. But if you use the battery saver, it gives such wild statistics. Also it is requested to create a local backup of the activity before posting it there"
+      "Lost months of women's health data with the latest update. Otherwise I'm very happy with it",
+      "They try to make u pay 4 support. Hey Garmin if u have a bug reporting it & getting a slution should be free...! The data synchronization is very problematic."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 15,
+     "share": 21,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Lost months of women's health data with the latest update. Otherwise I'm very happy with it",
+      "Updated personal beta apps never gets the update, even after clearing data of the Android app. = 0 stars"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 9,
+     "share": 12,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "They try to make u pay 4 support. Hey Garmin if u have a bug reporting it & getting a slution should be free...! The data synchronization is very problematic.",
+      "Love Garmin, but this app is terrible. It keeps giving errors around every corner. And just about every week it just doesn't open. Then I have to uninstall and reinstall, and then connect my watch all over again"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 8,
+     "share": 11,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "They try to make u pay 4 support. Hey Garmin if u have a bug reporting it & getting a slution should be free...! The data synchronization is very problematic.",
+      "hey garmin, your in-app ads for your paid subscriptions are getting way to aggressive. do you want me to switch to coros or suunto?"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 7,
+     "share": 10,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "Okay, it could have a better UI/UX - it's got great features, but it's really hard to find what you're looking for within the app. i have a few suggestions if you want to reach out.",
+      "helpful and annoying at the same time. nothing is as awesome as I want to get home from a 16-hour shift fall asleep for 20 minutes and get a notification and vibration telling me to get up and move 🙄🙄🙄"
      ]
     }
    ],
    "featureRequests": [
-    "needs to stop nagging me",
-    "needs to be brought back, I don't want to have to start running before I know if it's being tracked properly or not"
+    "need to buy their power meter for \"only\" $500",
+    "Needs a complete UI overhaul"
    ],
-   "pitch": "A Health & Fitness app like Strava: Run, Bike, Walk, but: keep the features users loved in the old version; rock-solid stability as the #1 selling point; generous free tier, fair one-time price instead of forced subscription."
+   "pitch": "A Health & Fitness app like Garmin Connect™, but: reliable local storage + easy backup/export; keep the features users loved in the old version; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.ecw.healow",
@@ -647,29 +642,18 @@
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 154,
+   "lowStarReviews": 157,
    "opportunityScore": 45,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 21,
-     "share": 14,
+     "mentions": 20,
+     "share": 13,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "app doesn't let me log in from another device. Uninstalled and reinstalled ... still insists on making me \"get started\" rather than log in.",
-      "all my doctors use it, and I get them all confused!!!! My phone gets my passwords confused, and I HATE IT!!"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 16,
-     "share": 10,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "App not working, two years trying. Doctor's office couldn't get it to work. 😡",
-      "This site is either freezing up, not saving information, the like. It's very unstable and impossible to pre-register as it pertains to my primary appointments."
+      "the more I try to install with username created account done everything and I still cannot get this app started it says to contact my doctor's office, I did I have a code and nothing works I put my information and nothing works and it's not found 😐",
+      "just takes me to an endless loop of using my biometrics to log in making the app useless"
      ]
     },
     {
@@ -679,15 +663,26 @@
      "share": 10,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "Horrible clunky app with an awful UI. But I don't have a choice because my Dr uses it.",
-      "very confusing app, no support."
+      "way too confusing. jusy send me an email",
+      "Horrible clunky app with an awful UI. But I don't have a choice because my Dr uses it."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 16,
+     "share": 10,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "This thing is a mess. Constant reminder to check in when I have already checked in. If I try to check in again, it gives me an error",
+      "Broken on Pixel 11 Pro XL / Android 17"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 8,
-     "share": 5,
+     "mentions": 9,
+     "share": 6,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
       "It is very nerve-wracking trying to update my information within the portal such as phone number email , etc",
@@ -701,99 +696,22 @@
      "share": 4,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "very poor communications with contacting BE WELL PRIMARY CARE.",
-      "very confusing app, no support."
+      "the more I try to install with username created account done everything and I still cannot get this app started it says to contact my doctor's office, I did I have a code and nothing works I put my information and nothing works and it's not found 😐",
+      "very poor communications with contacting BE WELL PRIMARY CARE."
      ]
     }
    ],
    "featureRequests": [
+    "Needs to be a big button right at the top of the screen that says switch organization or something",
     "WHY ISN'T THIS AVAILABLE IN MYCHART",
     "need to see which prescriptions were sent",
     "need to keep asking same questions when it should be memorialized",
     "need to enter, yet once I hit submit the app crashes",
     "need to check my calendar in another window), it kicks you out of your appt",
     "needs to be added to app",
-    "I wish my provider didn't even use Healow",
-    "need to switch apps to get the verification code healow sent me and requires me to access their app"
+    "I wish my provider didn't even use Healow"
    ],
-   "pitch": "A Health & Fitness app like healow, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; clean, simple interface that does one thing well."
-  },
-  {
-   "appId": "com.garmin.android.apps.connectmobile",
-   "title": "Garmin Connect™",
-   "developer": "Garmin",
-   "icon": "https://play-lh.googleusercontent.com/wQVBsxZBX7buxjAlBIsBTRth7hknBOcbOUbzxNprfH22T9_ejF6VO5QC3CrMpvNivFvkyHHKvmiTnFO9P39S",
-   "url": "https://play.google.com/store/apps/details?id=com.garmin.android.apps.connectmobile&hl=en&gl=us",
-   "rating": 4.4,
-   "installs": "50,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 68,
-   "opportunityScore": 45,
-   "painPoints": [
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 13,
-     "share": 19,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "new update (Nov 26) has stopped instinct 2 watch from syncing to app. no issues until now. have restarted both and still stuck with syncing. sleep data, activities and elevation not syncing. Steps are connecting though??",
-      "app will not start after recent update"
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 11,
-     "share": 16,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "new update (Nov 26) has stopped instinct 2 watch from syncing to app. no issues until now. have restarted both and still stuck with syncing. sleep data, activities and elevation not syncing. Steps are connecting though??",
-      "Feels like a downgrade from the Fitbit. Worse sleep tracking, less reliable syncing, and naps don't get tracked in same detail as each night of sleep. Would not get again."
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 8,
-     "share": 12,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "helpful and annoying at the same time. nothing is as awesome as I want to get home from a 16-hour shift fall asleep for 20 minutes and get a notification and vibration telling me to get up and move 🙄🙄🙄",
-      "US focused app, dates are always month day, and many other details, where it's confusing the operating system is overruled"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 7,
-     "share": 10,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "Not working at all on new Samsung S26.. was ok on Xiaomi T14. Can't pass thru login. Keeps kicking out",
-      "unable to select plan getting this error"
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 6,
-     "share": 9,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "The app is constantly getting stuck at the loading screen.",
-      "Garmin Connect used 18% of my phone's battery and I haven't opened the app in 24 hours. What is it doing in the background!?"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to buy their power meter for \"only\" $500",
-    "Needs a complete UI overhaul",
-    "NEED to mess with user settings during/after updates",
-    "need to tell it the exact hours you plan on sleeping that night and it's still completely inaccurate"
-   ],
-   "pitch": "A Health & Fitness app like Garmin Connect™, but: keep the features users loved in the old version; reliable local storage + easy backup/export; clean, simple interface that does one thing well."
+   "pitch": "A Health & Fitness app like healow, but: works without an account, or simple one-tap login; clean, simple interface that does one thing well; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "chairworkout.homeworkout.seniorsworkout.easy.loseweight",
@@ -801,29 +719,29 @@
    "developer": "BLUEBASE",
    "icon": "https://play-lh.googleusercontent.com/SI6qfczpt5n5DBg0uERPyHxgOHvmutDC2C2KiHHQw0f0dyfTOhdeHKZv0tearhRBkJprNAU8SzjTxOMLoWWGdg",
    "url": "https://play.google.com/store/apps/details?id=chairworkout.homeworkout.seniorsworkout.easy.loseweight&hl=en&gl=us",
-   "rating": 4.19,
+   "rating": 4.02,
    "installs": "500,000+",
    "free": true,
-   "reviewsSampled": 106,
-   "lowStarReviews": 13,
-   "opportunityScore": 36,
+   "reviewsSampled": 113,
+   "lowStarReviews": 18,
+   "opportunityScore": 44,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 5,
-     "share": 38,
+     "mentions": 8,
+     "share": 44,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "I just started using this app. I did 3 different exercises, n I'm feeling good!! Too many ads, its annoying, I Uninstalled it!!",
-      "too many predatory ads that never shut up fix this or I go up the food chain and get your company erased"
+      "I didn't even have a chance to use it because the ads kept popping in and covering the screen this is absolutely terrible it should be taken off Play store.",
+      "I just started using this app. I did 3 different exercises, n I'm feeling good!! Too many ads, its annoying, I Uninstalled it!!"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
      "mentions": 2,
-     "share": 15,
+     "share": 11,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
       "I just started using this app. I did 3 different exercises, n I'm feeling good!! Too many ads, its annoying, I Uninstalled it!!",
@@ -831,10 +749,20 @@
      ]
     },
     {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 2,
+     "share": 11,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "boring because no dance workout no music voice"
+     ]
+    },
+    {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
      "mentions": 1,
-     "share": 8,
+     "share": 6,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": []
     },
@@ -842,21 +770,92 @@
      "theme": "crashes",
      "label": "Crashes & bugs",
      "mentions": 1,
-     "share": 8,
+     "share": 6,
      "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": []
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 1,
-     "share": 8,
-     "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": []
     }
    ],
-   "featureRequests": [],
-   "pitch": "A Health & Fitness app like Chair Workout at Home, but: few or no ads (or a one-time \"remove ads\" purchase); clean, simple interface that does one thing well; generous free tier, fair one-time price instead of forced subscription."
+   "featureRequests": [
+    "need to be done for the day"
+   ],
+   "pitch": "A Health & Fitness app like Chair Workout at Home, but: few or no ads (or a one-time \"remove ads\" purchase); clean, simple interface that does one thing well; native-speaker audio for every letter, word and sentence."
+  },
+  {
+   "appId": "com.strava",
+   "title": "Strava: Run, Bike, Walk",
+   "developer": "Strava Inc.",
+   "icon": "https://play-lh.googleusercontent.com/J4LN2qH2PQkZ3sFQonz-HWYkd7M38BtEO4Grzh1Xn7L2J6NUILHPkhYvPjdhMZQzrdm4BarUj547wfthyMz_vWM",
+   "url": "https://play.google.com/store/apps/details?id=com.strava&hl=en&gl=us",
+   "rating": 4.61,
+   "installs": "100,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 125,
+   "opportunityScore": 43,
+   "painPoints": [
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 24,
+     "share": 19,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "I have been using Strava for 11 years and 40k miles. it's become unusable in last year's. Crashes constantly. The GPS is then runied. plus the constant ads and stupid Strava system giving Kudos. Moving to another platform. Had a skin full of Strava. bye bye.",
+      "Getting glitchy... over the past 2 weeks, it's \"recovered the session\" at least 3x. I haven't caught it in time to record my entire workout, so it's been very annoying. stability needs to improve!"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 21,
+     "share": 17,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Used to be a daily user. Now constant errors, GPS goes crazy on the map if you switch between other apps. A real shame.",
+      "I wish it were a mirror of the Android app. Runs started on my watch don't have regular audio updates so it's almost pointless. I love the Android phone app, btw."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 18,
+     "share": 14,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "I download the Strava app and linked it to my Google account. The app charge $79.99 plus taxes through my phone's Google account for annual subscription that I did not want.",
+      "Not only did they charge me without asking, but login with password doesn't work on mobile."
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 17,
+     "share": 14,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "For a few months now, I've been having login issues with this app, not always, but most of the time. Everything is up to date on my phone. Giving up. Uninstalling...",
+      "I download the Strava app and linked it to my Google account. The app charge $79.99 plus taxes through my phone's Google account for annual subscription that I did not want."
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 8,
+     "share": 6,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "Getting glitchy... over the past 2 weeks, it's \"recovered the session\" at least 3x. I haven't caught it in time to record my entire workout, so it's been very annoying. stability needs to improve!",
+      "New version of the app doesn't allow me to scroll down the menu to select my pair of shoes after my run to track my mileage. really annoying. it used to be a good app. I'm seriously considering looking for another app"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "needs to improve",
+    "need to uninstall",
+    "I wish it were a mirror of the Android app",
+    "need to offer premium features, but taking away previously accessible"
+   ],
+   "pitch": "A Health & Fitness app like Strava: Run, Bike, Walk, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; generous free tier, fair one-time price instead of forced subscription."
   },
   {
    "appId": "com.tracerofficial",
@@ -864,80 +863,236 @@
    "developer": "Gravity Ltd",
    "icon": "https://play-lh.googleusercontent.com/31YSDUvKDVaNAodv1jk6DTOHI2RMHWYlpX_SPMOcIC_Y0z--9xcDVeH5cOla9QTEn1KZ6KOyODb_TSCS0IkB",
    "url": "https://play.google.com/store/apps/details?id=com.tracerofficial&hl=en&gl=us",
-   "rating": 4.65,
+   "rating": 4.68,
    "installs": "5,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 117,
+   "lowStarReviews": 128,
    "opportunityScore": 32,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 36,
-     "share": 31,
+     "mentions": 41,
+     "share": 32,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "Do not bother. Just stopped loading. I had over $8 worth of points I was going to cash in at $10 and the app just stopped opening. I watched probably a hundred ads for nothing. I wish I'd read the reviews before spending time with it.",
-      "Riddled with ads. In order to claim points you need to watch ads 80% of the time."
+      "cool idea for an app but calm down on the ads and pop up questions. Just track my steps and we are good.",
+      "AI generated ads. That's a huge red flag. Uninstalled and reported."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 22,
+     "share": 17,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "got referred by a friend was promised 5 dollars for walking for 2 days but when I try to redeem it I was blocked and wasn't refunded my coins and was told I can't get nothing back total waste of time",
+      "not able to payout I have been using this app to track my steps and I have made enough to get 2 $1 gift card and I have not been able to cash out. it sucks because I believed this app was good, but until pay out came it doesn't"
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 14,
+     "share": 11,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "Runs a lot of ads for a scam \"Mr Beast\" app",
+      "stopped tracking my movements after a day. I was able to cash out literally one dollar so I gave alot of information for a dollar and then the app stopped working"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 16,
-     "share": 14,
+     "mentions": 12,
+     "share": 9,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "this app is a scam can't even cash out to my PayPal account",
-      "It was good but now it won't even open. Unable to open for 3 days straight. Sitting with 51,000+ points on my account. Missed out on 3 days worth of points. Recent update fixed this but I have still lost 3 days worth of points"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 10,
-     "share": 9,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "I swear this is the most annoying app. I had to turn off notifications due to it ignoring me personalizing them in the app. I kept getting notifications reminding me to do things that I already checked off in the app over and over again.",
-      "Good concept but ads are so annoying. Lost my motivation mid workout. The ad was way too long."
+      "soon as you do your first or second redemption they will suspend your account and not give you a reason and say you can't appeal that. crooks just stealing our information. if this has happened to you lets get enough people and file a complaint. total BS!!!!!",
+      "they block your account after you make your first $3 and won't let you transfer it"
      ]
     },
     {
      "theme": "performance",
      "label": "Slow / heavy / battery drain",
-     "mentions": 9,
-     "share": 8,
+     "mentions": 8,
+     "share": 6,
      "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
-      "Do not bother. Just stopped loading. I had over $8 worth of points I was going to cash in at $10 and the app just stopped opening. I watched probably a hundred ads for nothing. I wish I'd read the reviews before spending time with it.",
-      "there's no way to silence the app. and it takes forever to earn enough to do anything with. i unistalled it, there are better apps out there to earn money."
+      "not worth it draining your battery.",
+      "Having to open the app and claim points through multiple methods is frustrating. It also drains the battery, and the number of points awarded and the cost of redeeming them are unreasonable."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to keep my phone on me all the time to count steps, etc",
+    "need at least $3 to cash out",
+    "need to be logged before noon",
+    "would be nice to get straight away",
+    "need almost 400 more points, Im very disappointed in this app, Ive busted my butt for nothing, so im taking the app off my phone",
+    "needs to be taken down",
+    "needs to be clearer and organized, PLEASE",
+    "needs to be fixed"
+   ],
+   "pitch": "A Health & Fitness app like AHEALTH: Get Healthy Get Paid, but: few or no ads (or a one-time \"remove ads\" purchase); generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "com.ouraring.oura",
+   "title": "Oura",
+   "developer": "Oura Health Ltd",
+   "icon": "https://play-lh.googleusercontent.com/5mz7MxEkUtzJzPlPrSFx4pboosI8vXSCQEGCwwoGQth8Vu8Bwu-dmmbmQK669T81O5B6UcJ2Yu7O-ny1KeWE6A",
+   "url": "https://play.google.com/store/apps/details?id=com.ouraring.oura&hl=en&gl=us",
+   "rating": 4.72,
+   "installs": "1,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 159,
+   "opportunityScore": 30,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 51,
+     "share": 32,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "The ring stopped syncing pretty often in the past few weeks. The app doesn't warn or help diagnose it in any way. Very upsetting for a subscription based product.",
+      "ever since the update on September 17th my ring's battery life went from 8 days to 3 days (09.25.26) and now down to 24 hrs (updated 11.03.26) per charge. if this rapid battery drain persists I'll be changing to a different brand."
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 32,
+     "share": 20,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "after a year of use the ring cannot connect to my phone, the battery life is barely a day, very disappointed",
+      "Really doesn't like my luteal phase when. The constant messages about slowing down and having high stress isn't helpful in a phase of my cycle that's unavoidable."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 21,
+     "share": 13,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Update app for Oura 5 Android app.",
+      "The app performance has increased but now I don't get sleep data every so often. that's the main reason i use the ring. i tried everything Finn suggests and I will still see nights where the app will not update my sleep the following morning."
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 17,
+     "share": 11,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Oura no longer sells its largest size ring. If you have broad fingers find another brand. If you try using customer service, good luck working with their AI chatbot.",
+      "Was working fine but suddenly not tracking sleep properly or at all. Is this an app or ring software issue? Customer service slow or non existent."
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 9,
-     "share": 8,
+     "mentions": 16,
+     "share": 10,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "this app needs to work on its ad videos that keep freezing and won't give me the points for the ad",
-      "getting an error when I try to redeem"
+      "it was very difficult to get proper info to get ring working again. After it stopped working properly.",
+      "why this app crashes all the day?"
      ]
     }
    ],
    "featureRequests": [
-    "would be great to connect this app to the ring",
-    "I wish I'd read the reviews before spending time with it",
-    "needs to work on its ad videos that keep freezing and won't give me the points for the ad",
-    "need to watch ads 80% of the time",
-    "I wish I could give it 0 stars",
-    "need to send email to xoxodays",
-    "needs to be a place I can add steps because I don't always carry my phone on me and my smart watch isn't a Fitbit, Garmin, Samsung or Apple",
-    "I wish I could give zero Stars"
+    "need an app to use it",
+    "would be nice if i could change my sleep time because I work overnights",
+    "need to wear it in order to measure datas",
+    "should add some challenges this day but I feel down and no energy and vise versa",
+    "I wish the app alerted you when the battery is low",
+    "Need to look into alternatives again",
+    "needs a manual ‘I’m going to bed’ option",
+    "I wish it would feel more jelly like bubbly and dynamic"
    ],
-   "pitch": "A Health & Fitness app like AHEALTH: Get Healthy Get Paid, but: few or no ads (or a one-time \"remove ads\" purchase); works without an account, or simple one-tap login; clean, simple interface that does one thing well."
+   "pitch": "A Health & Fitness app like Oura, but: generous free tier, fair one-time price instead of forced subscription; lightweight, fast app that works on cheap phones; keep the features users loved in the old version."
+  },
+  {
+   "appId": "org.iggymedia.periodtracker",
+   "title": "Flo Ovulation & Period Tracker",
+   "developer": "Flo Health Inc.",
+   "icon": "https://play-lh.googleusercontent.com/OvzRuefx4NHjHu5YIcWsuIbmSL4Oam6-G7QsvWg4RBmkv4h5g76z98IJ-A1QFW5A0KdySfQ-gEkByDqSTU8DyXI",
+   "url": "https://play.google.com/store/apps/details?id=org.iggymedia.periodtracker&hl=en&gl=us",
+   "rating": 4.73,
+   "installs": "100,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 85,
+   "opportunityScore": 29,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 40,
+     "share": 47,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "Uninstalled after years of use because I'm so sick of the ads pushing you to pay for premium every time the app opens and multiple times when using. Switched to a different app.",
+      "ads. ads.ads. it will harass you to pay for this app. if you're looking to do a basic track on a calendar it's works after saying no thanks 5 times. Every time. no extras will work if you don't pay."
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 10,
+     "share": 12,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "Terrible UX/UI. Impossible to find a login button and hard to navigate.",
+      "stop taking my money! I canceled this app 2 months ago and its still taking $34.99 from my account. Stop! I dont use it, it hasnt even been on my phone for 2 months, stop charging me please!"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 8,
+     "share": 9,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "Terrible UX/UI. Impossible to find a login button and hard to navigate."
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 7,
+     "share": 8,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "Uninstalled after years of use because I'm so sick of the ads pushing you to pay for premium every time the app opens and multiple times when using. Switched to a different app.",
+      "ads. ads.ads. it will harass you to pay for this app. if you're looking to do a basic track on a calendar it's works after saying no thanks 5 times. Every time. no extras will work if you don't pay."
+     ]
+    },
+    {
+     "theme": "dataLoss",
+     "label": "Lost data / sync issues",
+     "mentions": 7,
+     "share": 8,
+     "fix": "Reliable local storage + easy backup/export",
+     "quotes": [
+      "I think it's unfortunate that the info does not sync across devices",
+      "Everything worked well until I changed a phone and was never able since log in properly with my email, so lost all the data. The customer support that came was automated, so not helpful."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to pay a subscription for every lil thing",
+    "need to track my cycle and this app keeps losing my Data so I tried paying for the app and that was also a waist of time",
+    "need to click through, in order to log in"
+   ],
+   "pitch": "A Health & Fitness app like Flo Ovulation & Period Tracker, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; clean, simple interface that does one thing well."
   },
   {
    "appId": "com.stepcounter.pedometer.steptracker.fitness.android",
@@ -949,8 +1104,8 @@
    "installs": "500,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 53,
-   "opportunityScore": 30,
+   "lowStarReviews": 51,
+   "opportunityScore": 29,
    "painPoints": [
     {
      "theme": "performance",
@@ -995,14 +1150,12 @@
      ]
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
      "mentions": 1,
      "share": 2,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "this app was keeping track of all my day's.. now it is skipping at least one day a week. I walk 5 days a week, weekly. doesn't need an update, so confusing."
-     ]
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": []
     }
    ],
    "featureRequests": [
@@ -1014,83 +1167,6 @@
    "pitch": "A Health & Fitness app like Step Tracker Launcher, but: lightweight, fast app that works on cheap phones; privacy-first: minimal permissions, no tracking, works offline; clean, simple interface that does one thing well."
   },
   {
-   "appId": "org.iggymedia.periodtracker",
-   "title": "Flo Ovulation & Period Tracker",
-   "developer": "Flo Health Inc.",
-   "icon": "https://play-lh.googleusercontent.com/OvzRuefx4NHjHu5YIcWsuIbmSL4Oam6-G7QsvWg4RBmkv4h5g76z98IJ-A1QFW5A0KdySfQ-gEkByDqSTU8DyXI",
-   "url": "https://play.google.com/store/apps/details?id=org.iggymedia.periodtracker&hl=en&gl=us",
-   "rating": 4.73,
-   "installs": "100,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 76,
-   "opportunityScore": 28,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 28,
-     "share": 37,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "they have very good programs to use for hel but you have to pay so this is not very useful as an app I dont recomad!",
-      "Having to pay for an app that tracks my period for free, but is gatekeeper to good information that could help anyone with their womanhood is crazy work. Cancel this app."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 15,
-     "share": 20,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "was cool until I got a new phone and the app keeps glitching and trying to make me log in through Google when I have a separate log in. after enough uninstalls and reinstalls and still no luck, just deleting. I'll try another tracker app.",
-      "i was charged at 499 pesos even though i didn't make a subscription. i just realized in my digital bank app that i lost my money. again, i didn't purchase any subscription to this app. also after the payment, i can't open my account too."
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 7,
-     "share": 9,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "was cool until I got a new phone and the app keeps glitching and trying to make me log in through Google when I have a separate log in. after enough uninstalls and reinstalls and still no luck, just deleting. I'll try another tracker app.",
-      "there's a bug in the system when login into a new phone I can't access my account"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "i was about to cancel but I got charged a day in advance. the support team does not respond. this is a scam.",
-      "horrible customer service no features unless you pay."
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "i was charged at 499 pesos even though i didn't make a subscription. i just realized in my digital bank app that i lost my money. again, i didn't purchase any subscription to this app. also after the payment, i can't open my account too.",
-      "For some reason, ive gone to log my period, I clock on the day it started, 13th, but it says 12th. The calendar is glitching saying it's a day behind.....fix this ? I like using this app, I don't want to have to find a knew one 😭🥴😖"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "why can't you just tell me what MY partner logged",
-    "needs to be fixed it won't let me sign into Google",
-    "would be better if there were an \"edit ovulation\" or something like how there is for periods if they're longer or sooner or shorter then expected",
-    "needs a subscription and I can't do the free trial and the subscription is shoved into my face at all times"
-   ],
-   "pitch": "A Health & Fitness app like Flo Ovulation & Period Tracker, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; rock-solid stability as the #1 selling point."
-  },
-  {
    "appId": "io.yuka.android",
    "title": "Yuka - Food & Cosmetic Scanner",
    "developer": "Yuka App",
@@ -1100,39 +1176,50 @@
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 54,
-   "opportunityScore": 23,
+   "lowStarReviews": 51,
+   "opportunityScore": 22,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
      "mentions": 8,
-     "share": 15,
+     "share": 16,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "What's with the Google account thing? There really isn't any need for email verification unless the user would like regular communication from the devs?",
-      "When I was first shown Yuka I thought it was great. Finding that it requires persistant Google login was a huge disappointment. It has been uninstalled."
+      "It won't let me sign in, used all three options, even un-installed the app and reinstalled it.",
+      "What's with the Google account thing? There really isn't any need for email verification unless the user would like regular communication from the devs?"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 5,
+     "share": 10,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "I am based in the UK and can't get premium membership because 'it is not yet available in your country'. When I try paying on yuka website, I can't pay in £, the only currency available is either USD/EUR.",
+      "everything costs money??? and you have to invite a freind for accses to literally everything and even when I tried it didnt work."
+     ]
+    },
+    {
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 5,
+     "share": 10,
+     "fix": "Content checked by native speakers",
+     "quotes": [
+      "nice idea. has inaccurate reporting of some ingredients.",
+      "Useful for scanning for chemical additives only. Apparently the app is programmed to think canola and other seed oils are good - wrong, monumentally wrong."
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
      "mentions": 4,
-     "share": 7,
+     "share": 8,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
       "App doesn't work unless you give them your email. 🤮"
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "everything costs money??? and you have to invite a freind for accses to literally everything and even when I tried it didnt work.",
-      "This app is trash, they rate food that has many bad chemicals 100 just because they get paid."
      ]
     },
     {
@@ -1144,23 +1231,13 @@
      "quotes": [
       "first product I scanned was \"unknown\" I immediately deleted the app"
      ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "drains battery, have to take extra effort to shut off"
-     ]
     }
    ],
    "featureRequests": [
     "need to give out an email to anyone I do not know",
     "need to register"
    ],
-   "pitch": "A Health & Fitness app like Yuka - Food & Cosmetic Scanner, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; generous free tier, fair one-time price instead of forced subscription."
+   "pitch": "A Health & Fitness app like Yuka - Food & Cosmetic Scanner, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; content checked by native speakers."
   },
   {
    "appId": "com.health.care.sleep.sound.pulse.heartbeat",
@@ -1168,29 +1245,29 @@
    "developer": "HealthCare Fitness calorie mental for Android App",
    "icon": "https://play-lh.googleusercontent.com/Unw-IVkf7nCcZC33TzzdV71kj0A4bBgcR2GA0V18jnS7qovXR4pyWO-DoDOvvQFs0ZHzO50rk37HFOsAzPi6hQ",
    "url": "https://play.google.com/store/apps/details?id=com.health.care.sleep.sound.pulse.heartbeat&hl=en&gl=us",
-   "rating": 4.71,
+   "rating": 4.72,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 54,
+   "lowStarReviews": 55,
    "opportunityScore": 20,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 18,
-     "share": 33,
+     "mentions": 19,
+     "share": 35,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "Couldn't even check out the app. I was bombarded with ads before I could even get it fully open. Waste of time!",
-      "bakwas application hai open hote he ads ads bs only ads"
+      "could never get into the app. one ad after another. this app should be banned from Google",
+      "two many ads it's very bad waste of time"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 9,
-     "share": 17,
+     "mentions": 8,
+     "share": 15,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
       "only personal data collected dont use this",
@@ -1200,18 +1277,19 @@
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 2,
-     "share": 4,
+     "mentions": 3,
+     "share": 5,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": []
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 2,
-     "share": 4,
+     "mentions": 3,
+     "share": 5,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
+      "could never get into the app. one ad after another. this app should be banned from Google",
       "this app scam & store your data personal security like finger as well face lock to withdraw your money through muel account be careful guy's it's a fake aap"
      ]
     },
@@ -1222,8 +1300,8 @@
      "share": 4,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "this app scam & store your data personal security like finger as well face lock to withdraw your money through muel account be careful guy's it's a fake aap",
-      "this app has too many ads !!! and to get the features you have to pay a monthly subscription fee! nothing is ever really free any more!"
+      "premium can't be purchased. uninstalling this useless app",
+      "this app scam & store your data personal security like finger as well face lock to withdraw your money through muel account be careful guy's it's a fake aap"
      ]
     }
    ],
@@ -1234,65 +1312,67 @@
    "appId": "stepcounter.pedometer.stepstracker",
    "title": "Step Counter - Pedometer",
    "developer": "Hitchhike Tech",
-   "icon": "https://play-lh.googleusercontent.com/Uu1pOWEEy69n3yeU5Yx-vd03n1gLg9ens7OJHE4K4vUPELPGaAjXQ0GOjV2F_RzDUe_CN8mm3A3uMRWMzgfshw",
+   "icon": "https://play-lh.googleusercontent.com/QSMMRY9o87PQWdN2bhfeYJw7Cll1x5gWHD8dUdfg9x7ZOfmuqnE9dbolVeoZJGDW51Y675G_OlmTUpXmIfoBqw",
    "url": "https://play.google.com/store/apps/details?id=stepcounter.pedometer.stepstracker&hl=en&gl=us",
    "rating": 4.79,
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 23,
-   "opportunityScore": 18,
+   "lowStarReviews": 30,
+   "opportunityScore": 19,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 9,
-     "share": 39,
+     "mentions": 10,
+     "share": 33,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "I thought I finally found a good step counter but it's just constant intrusive ads and I also don't want kcal. I want calories! I'd pass on this one.",
-      "before the app even finished opening it showed me an ad. get lost"
+      "annoying with ads and uninstalled within 30 minutes",
+      "pop up ads. way too many. had to uninstall. absolutely ridiculous"
      ]
     },
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
      "mentions": 1,
-     "share": 4,
+     "share": 3,
      "fix": "Reliable local storage + easy backup/export",
+     "quotes": []
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 1,
+     "share": 3,
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "before the app even finished opening it showed me an ad. get lost"
+      "annoying with ads and uninstalled within 30 minutes"
      ]
     },
     {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
      "mentions": 1,
-     "share": 4,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": []
-    },
-    {
-     "theme": "offline",
-     "label": "Needs internet / no offline mode",
-     "mentions": 1,
-     "share": 4,
-     "fix": "Full offline mode",
-     "quotes": []
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 1,
-     "share": 4,
-     "fix": "Rock-solid stability as the #1 selling point",
+     "share": 3,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "NOT WORKING!! not sure if its because I've got it on my rollater or what ? but no way to walk and hold onto my cellphone at the same time,** UPDATED we'll its not Working PERIOD !!"
+      "It's good, you don't gotta pay for it. And it does a lot more. Oh, just help you walk tells you how much you walk. Except for that, it makes mistakes very easily"
+     ]
+    },
+    {
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 1,
+     "share": 3,
+     "fix": "Content checked by native speakers",
+     "quotes": [
+      "It's good, you don't gotta pay for it. And it does a lot more. Oh, just help you walk tells you how much you walk. Except for that, it makes mistakes very easily"
      ]
     }
    ],
    "featureRequests": [],
-   "pitch": "A Health & Fitness app like Step Counter - Pedometer, but: few or no ads (or a one-time \"remove ads\" purchase); reliable local storage + easy backup/export; privacy-first: minimal permissions, no tracking, works offline."
+   "pitch": "A Health & Fitness app like Step Counter - Pedometer, but: few or no ads (or a one-time \"remove ads\" purchase); reliable local storage + easy backup/export; clean, simple interface that does one thing well."
   },
   {
    "appId": "com.finch.finch",
@@ -1304,65 +1384,59 @@
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 33,
-   "opportunityScore": 14,
+   "lowStarReviews": 29,
+   "opportunityScore": 13,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 12,
-     "share": 36,
+     "mentions": 8,
+     "share": 28,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "Not for me, it's too much like Duolingo with the daily engagement requirement, I don't want something this punitive if I don't open the app for a day. Awful experience that is far more focused on taking your money and time than helping with self care.",
-      "If this game charges you money and you try to get a refund it will do everything within its power to not give you your money back leading you to constant dead ends."
+      "A mental health app shouldn't pester you to purchase a subscription. I should never have to say no more than once. Any good the app does or is capable of is negated by the constant pestering to spend."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 4,
+     "share": 14,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "I get through the question are at the start and then I'm faced with a black screen. I have used Finch previously and liked it but now it doesn't work"
      ]
     },
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
-     "mentions": 5,
-     "share": 15,
+     "mentions": 4,
+     "share": 14,
      "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "Not happy at all right now. I signed in to find all my friends gone from my friends list. Thought I could fix it by uninstalling and reinstalling and now my 111 day streak is gone. Where did my friends go? This is not cool."
-     ]
+     "quotes": []
     },
     {
-     "theme": "notifications",
-     "label": "Spammy notifications",
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
      "mentions": 4,
-     "share": 12,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "i like the app. but i am sick of it pushing notification every minute or so. why is it asking what im thinking. why is it thinking about me. why is it asking me how was my day."
-     ]
+     "share": 14,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": []
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 4,
-     "share": 12,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "newest forced update is SUPER laggy"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
+     "theme": "support",
+     "label": "Bad customer support",
      "mentions": 3,
-     "share": 9,
-     "fix": "Clean, simple interface that does one thing well",
+     "share": 10,
+     "fix": "Fast, human support and a public roadmap",
      "quotes": []
     }
    ],
    "featureRequests": [
-    "need to get rid of them",
-    "need to be worked through",
-    "need to do everyday just need a tracker, it's perfect"
+    "I wish u could've added other calendars too",
+    "please add a verity onesie next thanks xx 💞"
    ],
-   "pitch": "A Health & Fitness app like Finch: Self-Care Pet, but: generous free tier, fair one-time price instead of forced subscription; reliable local storage + easy backup/export; quiet by default, fully controllable notifications."
+   "pitch": "A Health & Fitness app like Finch: Self-Care Pet, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; reliable local storage + easy backup/export."
   },
   {
    "appId": "com.healthBloodPressure.TrackerPro",
@@ -1370,18 +1444,18 @@
    "developer": "HealthCare meditation planner mindfulness Tools",
    "icon": "https://play-lh.googleusercontent.com/dKBQH2fs4Qw8olIRrkWKejFQwth282sRB2xqv0yEsBlW78O5AgdT9_ujEXi8FCshmjaGiHhU1QEprg7T06DlEc4",
    "url": "https://play.google.com/store/apps/details?id=com.healthBloodPressure.TrackerPro&hl=en&gl=us",
-   "rating": 4.71,
+   "rating": 4.75,
    "installs": "100,000+",
    "free": true,
-   "reviewsSampled": 50,
-   "lowStarReviews": 9,
-   "opportunityScore": 8,
+   "reviewsSampled": 59,
+   "lowStarReviews": 10,
+   "opportunityScore": 9,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
      "mentions": 2,
-     "share": 22,
+     "share": 20,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
       "The amount of ads is ridiculous! I open the app and automatically an ad pops up. Than they have ads on the screen that look like part of the app and it's just. A headache"
@@ -1391,7 +1465,7 @@
      "theme": "ux",
      "label": "Confusing / cluttered design",
      "mentions": 1,
-     "share": 11,
+     "share": 10,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": []
     },
@@ -1399,7 +1473,7 @@
      "theme": "crashes",
      "label": "Crashes & bugs",
      "mentions": 1,
-     "share": 11,
+     "share": 10,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
       "simply waste. not working app. only advertisement. recommended another app..."
@@ -1408,22 +1482,6 @@
    ],
    "featureRequests": [],
    "pitch": "A Health & Fitness app like Blood Pressure: BP Tracker, but: few or no ads (or a one-time \"remove ads\" purchase); clean, simple interface that does one thing well; rock-solid stability as the #1 selling point."
-  },
-  {
-   "appId": "me.rtrt.app.phila",
-   "title": "Philadelphia Marathon Weekend",
-   "developer": "RTRT.me",
-   "icon": "https://play-lh.googleusercontent.com/rc6QB-JhPI2Bb_MXhVdWEXx-pnSeElG2gE0H1oeSh6eNKl8qKzNVIAlJceowF6wZuh_0a0e1ekrKWsaGWrnV",
-   "url": "https://play.google.com/store/apps/details?id=me.rtrt.app.phila&hl=en&gl=us",
-   "rating": 4.76,
-   "installs": "10,000+",
-   "free": true,
-   "reviewsSampled": 23,
-   "lowStarReviews": 1,
-   "opportunityScore": 2,
-   "painPoints": [],
-   "featureRequests": [],
-   "pitch": "Not enough complaints found — users seem happy."
   }
  ]
 }

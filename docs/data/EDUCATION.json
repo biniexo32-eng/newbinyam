@@ -1,169 +1,7 @@
 {
  "category": "EDUCATION",
- "generatedAt": "2026-11-24T00:26:49.491Z",
+ "generatedAt": "2026-11-30T15:45:43.034Z",
  "apps": [
-  {
-   "appId": "com.ixl.ixlmath",
-   "title": "IXL",
-   "developer": "IXL Learning",
-   "icon": "https://play-lh.googleusercontent.com/1zlIcUG2q2lNT0-xakYWXmdE7SKQuKf5kai_ZpUGT72C30lruzQ6leAMqk4HgX_p1F4dsia_f_cbV86InGIhxg",
-   "url": "https://play.google.com/store/apps/details?id=com.ixl.ixlmath&hl=en&gl=us",
-   "rating": 3.89,
-   "installs": "5,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 205,
-   "opportunityScore": 104,
-   "painPoints": [
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 15,
-     "share": 7,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "The app keeps glitching. Math will not even load and when it does it will not let you type in answers.",
-      "Very glitchy app. It regularly crashes for no reason and sometimes it's impossible to submit answers."
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 12,
-     "share": 6,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "I'm paying all this money for learning app and I'm not even allowed to use the app... after the update",
-      "it's good overall but I hate how it makes you pay for the 3rd lesson and it gets more expensive so you can try it out but I do not recommend"
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 12,
-     "share": 6,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "I hate this app. I can't even sign in",
-      "this app doesn't work it let me put my username and my password"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 11,
-     "share": 5,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "Eddy is so annoying in math coach",
-      "to pay to learn and without IXL life would be way better 😌 and 0/10 and soooo bad 👎 and you only get a little bit of time to learn and it is so annoying"
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 7,
-     "share": 3,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "I'm paying all this money for learning app and I'm not even allowed to use the app... after the update",
-      "was the worst app ever the new update so much worse than it already if I could I would give it a 0 star"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "needs to delete itself",
-    "need to fix this, it won't help",
-    "I wish this stupid app would js stop",
-    "need to uninstall and install again bc it's loading and can't go to new ones",
-    "need to talk about it, DONT download it",
-    "needs to go up 10 points each time you get it right like the first time you get an answer right I hate this app it sucks",
-    "need a specific tip of account",
-    "need to stop at telling people to sign up"
-   ],
-   "pitch": "A Education app like IXL, but: rock-solid stability as the #1 selling point; generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login."
-  },
-  {
-   "appId": "com.getepic.Epic",
-   "title": "Epic: Kids' Books & Reading",
-   "developer": "Epic Kids Inc.",
-   "icon": "https://play-lh.googleusercontent.com/sk6Aa-h578gTTNLynITakkAh1g7yZDQ6CppwPCSWjvz7MXYsCeLZFl9BWqOJMKxR_rr_YnVlV071WmvLTyOj",
-   "url": "https://play.google.com/store/apps/details?id=com.getepic.Epic&hl=en&gl=us",
-   "rating": 3.88,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 163,
-   "opportunityScore": 96,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 91,
-     "share": 56,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "All of the epic you had to pay for besides my teacher, she's already had epic.All we had to do is choose our profile",
-      "THIS WAS THE WORST APP EVER!! when I wanted to read Big Nate: silent but deadly a stupid family trial comes up! and when I wanted to read another book it's still comes up for no stupid reason! please remove this family trial!"
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 21,
-     "share": 13,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "friends PLZZZZZ 🙏😡🙏😡🙏 can u add friends 2 this also i can't remember my class code can u make another way 2 log in ur class code the main topic ADDD FRIENDSSSS",
-      "BUG on My Tablet: I can't touch or select my profile account to switch to parents control or downloaded book. Fix this error ASAP"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 13,
-     "share": 8,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "Bug on my tablet, I cant select my profile acount!",
-      "BUG on My Tablet: I can't touch or select my profile account to switch to parents control or downloaded book. Fix this error ASAP"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 5,
-     "share": 3,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": [
-      "you have to freaking pay for it just to go in a freaking reading app it's a scam I literally had to pay for it and nope get epic please make it free😭✌️🥀",
-      "this is so bad I cant even enter without paying? it said read free but I need to pay! 😠 yall are scammer"
-     ]
-    },
-    {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 4,
-     "share": 2,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": [
-      "the moment I logged in there came the subscription pop up there was no × to make it dissappear I trusted it but it disappointed me .😡",
-      "I like how this can track the time of the books you read but there are random books that pop up on your screen and there are books that have which craft on them plus sum books are weird"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "I wish there's a trial option, without giving payment info",
-    "need to pay for a 7 day free trial when it's a \"free\" 7 day trial",
-    "why doesn't work for me 😔",
-    "need to pay to read at home fix it",
-    "PLEASE add an exit button for the monthly subscription jumpscare",
-    "need a subscription,and I have a September reading log that's due oct",
-    "I wish it was free cause at school",
-    "need to pay for a book to continue"
-   ],
-   "pitch": "A Education app like Epic: Kids' Books & Reading, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; rock-solid stability as the #1 selling point."
-  },
   {
    "appId": "com.mojang.minecraftedu",
    "title": "Minecraft Education",
@@ -174,40 +12,40 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 73,
-   "opportunityScore": 61,
+   "lowStarReviews": 69,
+   "opportunityScore": 60,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 20,
-     "share": 27,
+     "mentions": 19,
+     "share": 28,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "I couldnt sign in, and when i did it was really laggy and not like the original minecraft. DO NOT DOWNLOAD IT! (one of the worst mistakes ever, and it wastes your time.)",
-      "it is not good it crash and says sign in 100 times"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 5,
-     "share": 7,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "it is not good it crash and says sign in 100 times",
-      "login doesn't work and I don't know why."
+      "the i clcik sign in but then it loda a circly blue appers adn losda but it loads for ever i takes 9 hours",
+      "it always says sign in but I don't know how to sign in and this is my 15th time trying 😭"
      ]
     },
     {
      "theme": "performance",
      "label": "Slow / heavy / battery drain",
-     "mentions": 5,
-     "share": 7,
+     "mentions": 6,
+     "share": 9,
      "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
-      "does helped my kid learnt that the only limit is your creativity and he is a bit mentally slow so thank you",
-      "Runs very slow and refuses to let me sign in sometimes. Very fun to play when it works though."
+      "Fun but keeps loading.Reinstaling it........URGH it doesn' worrrkkkkkk",
+      "does helped my kid learnt that the only limit is your creativity and he is a bit mentally slow so thank you"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 4,
+     "share": 6,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "it is not good it crash and says sign in 100 times",
+      "login doesn't work and I don't know why."
      ]
     },
     {
@@ -217,8 +55,8 @@
      "share": 3,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "it says I'm not connected to WIFI but I am I restarted my computer and re-installed it 5 times it still wont work this was really annoying. and does not update like the normal game",
-      "It's a bit laggy sometimes and doesn't get the new updates when they release but it's a good nock-off version and something educational and fun to do at school. I wish it supported mods better but otherwise it's fine."
+      "I like it but the updates is late to do my minecraft game doesnt have the news update I hope it doesn't happen again pls",
+      "it says I'm not connected to WIFI but I am I restarted my computer and re-installed it 5 times it still wont work this was really annoying. and does not update like the normal game"
      ]
     },
     {
@@ -235,35 +73,41 @@
    ],
    "featureRequests": [
     "why can't I sign in this game",
-    "need a school account just a credit account",
-    "need to Sign in it's just Mine",
-    "I wish it supported mods better but otherwise it's fine"
+    "need a school account just a credit account"
    ],
-   "pitch": "A Education app like Minecraft Education, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; lightweight, fast app that works on cheap phones."
+   "pitch": "A Education app like Minecraft Education, but: works without an account, or simple one-tap login; lightweight, fast app that works on cheap phones; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "es.monkimun.lingokids",
-   "title": "Lingokids: Games & Shows",
+   "title": "Lingokids x Sonic Games",
    "developer": "Lingokids - Games, Shows & Songs for Kids",
-   "icon": "https://play-lh.googleusercontent.com/0o0McSNq7R1Mj2ybgLQ1Zbzbrh3m2n_AfqmQpHqX-DjIyrtbKieifGRowq5GOOXTeIOPo2_VNpjgzW59PVD1",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYSvKRC2XLd5h9JAvUw2g1H1feN-xZ3ERNjqdp3wpUzcS5SglfH1DVafsGJsps15L2_Q6cwA2cJAPnCrS3XTRz3fMuBQw",
    "url": "https://play.google.com/store/apps/details?id=es.monkimun.lingokids&hl=en&gl=us",
    "rating": 4.31,
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 85,
-   "opportunityScore": 54,
+   "lowStarReviews": 83,
+   "opportunityScore": 53,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
      "mentions": 29,
-     "share": 34,
+     "share": 35,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "to much money just for a year and learning games no way.sorry but I deleted the app",
-      "my money got deducted automatically even though I don't want to subscribe"
+      "This game really helped my little brother with basic stuff since he hasnt learned the basics as a 5 y/o, but why does everything have to be behind a paywall? this is unfair, education shouldnt even be behind a paywall.. 😐",
+      "to much money just for a year and learning games no way.sorry but I deleted the app"
      ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": []
     },
     {
      "theme": "dataLoss",
@@ -279,21 +123,13 @@
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 3,
-     "share": 4,
+     "mentions": 2,
+     "share": 2,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
       "This just charged me $15 for devices I dont even have it on anymore. To a card that wasn't even in the ACCOUNT until 2 days ago AND the phone my son was checking it out on has been lost for over a month.",
       "I hate this game I'm a kid trying to sign in"
      ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 2,
-     "share": 2,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": []
     },
     {
      "theme": "ux",
@@ -311,7 +147,163 @@
     "need to be like need subcribtion to have unlimited access",
     "need to provide card and details"
    ],
-   "pitch": "A Education app like Lingokids: Games & Shows, but: generous free tier, fair one-time price instead of forced subscription; reliable local storage + easy backup/export; works without an account, or simple one-tap login."
+   "pitch": "A Education app like Lingokids x Sonic Games, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; reliable local storage + easy backup/export."
+  },
+  {
+   "appId": "com.simonandschuster.pimsleur.unified.android",
+   "title": "Pimsleur | Language Learning",
+   "developer": "Simon & Schuster",
+   "icon": "https://play-lh.googleusercontent.com/rMRcSytUZOVDWjsK6Ri4-hfkdMeeGZ1uLmmlVXxnFWvDef6NxYOteV5cUtifPHJDhzCfIfK8yhafW_Twv1cecQ",
+   "url": "https://play.google.com/store/apps/details?id=com.simonandschuster.pimsleur.unified.android&hl=en&gl=us",
+   "rating": 4.07,
+   "installs": "1,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 75,
+   "opportunityScore": 51,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 28,
+     "share": 37,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "Ukrainian lessons are limited in number and basic. Subscribe for one month only as a newbie introduction to the language. Do not renew! A waste of money after Month 1 assuming you finish Level 1, which you will.",
+      "I cannot recommend this app. Imagine my surprise when, after canceling in 2024, I discovered that they are STILL billing me. They refuse to issue a refund. Beware."
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 17,
+     "share": 23,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "Maybe not for Tagalog... I started the free demo lesson and the AI couldn't even pronounce \"Tagalog\" right. uninstalled after the first 55 seconds.",
+      "If this is AI that's looking for correct pronunciation. Is there any possibility for AI to adjust their voice? Because going from a low registered voice to a higher inflection, does not feel that great"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 11,
+     "share": 15,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "wanting my details to open an account before I can even see what the app does is poor. I will only give my details to apps I know will work for me or at least let me try out without needing anything from me.",
+      "Google login is broken after the most recent update."
+     ]
+    },
+    {
+     "theme": "depth",
+     "label": "Too basic / not enough lessons",
+     "mentions": 5,
+     "share": 7,
+     "fix": "A full path from letters to real conversations",
+     "quotes": [
+      "Ukrainian lessons are limited in number and basic. Subscribe for one month only as a newbie introduction to the language. Do not renew! A waste of money after Month 1 assuming you finish Level 1, which you will.",
+      "It doesn't assess your English level; it's only for beginners"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 5,
+     "share": 7,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Seriously buggy on Android. Fails to \"complete\" lessons without force stop and clear cache. Used to be much smoother but recent updates seem to have broken it. Great program for learning languages, just wish it were better executed.",
+      "I don't know what you all did with the recent update but I can't access any besides the actual 30 minute lesson of the material when I'm inside a lesson."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need more interactions",
+    "Should have a button to continue &or a speed setting because not everybody thinks the same way or speed, or has learning disabilities",
+    "need to think it through before you speak",
+    "need to log in again",
+    "I wish I discovered this before I bought the lifetime access (I was trying to SAVE money)"
+   ],
+   "pitch": "A Education app like Pimsleur | Language Learning, but: generous free tier, fair one-time price instead of forced subscription; native-speaker audio for every letter, word and sentence; works without an account, or simple one-tap login."
+  },
+  {
+   "appId": "org.pbskids.video",
+   "title": "PBS KIDS Video",
+   "developer": "PBS KIDS",
+   "icon": "https://play-lh.googleusercontent.com/_3Y88Z1U9qWcPCH19tpTcFgbK2pBdxh2S0O1Qt4YfcUPfkWwW3bh9Xnp53JcCHFKtCbc6iY7x-3ObQzitmAkZQ",
+   "url": "https://play.google.com/store/apps/details?id=org.pbskids.video&hl=en&gl=us",
+   "rating": 4.34,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 86,
+   "opportunityScore": 47,
+   "painPoints": [
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 12,
+     "share": 14,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "it doesn't work on the devices that I tried to download it to",
+      "App no longer works. Error code over and over. I have a mad, non-verbal kiddo who misses PBS kids, lol. Please fix it. ........."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 6,
+     "share": 7,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "App isn't working after recent update",
+      "Used to love. Not working now. Error GA-100."
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "deben de poner más audio en español y tambien letra español en el PBS.",
+      "i could not type or play stuff i could not touch stuff aswell i could not hear"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "not very user friendly interface, can't download episodes but have the option.?",
+      "starts playing annoying video as soon as tou start the app"
+     ]
+    },
+    {
+     "theme": "offline",
+     "label": "Needs internet / no offline mode",
+     "mentions": 3,
+     "share": 3,
+     "fix": "Full offline mode",
+     "quotes": [
+      "App allows children to access the internet browser through the settings > donation. This is not child safe and I cannot disable to option.",
+      "now all of a sudden when i enter the app thier is a network issue"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "I wish the app has lock on it where the child doesn't press any buttons to exit the app and go I",
+    "need to auto play while I'm scrolling to find the show my kids want",
+    "PLEASE ADD THE FUNCTIONALITY TO DISABLE AUTO PLAY 😭",
+    "need to fix the wifi",
+    "Needs a search feature"
+   ],
+   "pitch": "A Education app like PBS KIDS Video, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; native-speaker audio for every letter, word and sentence."
   },
   {
    "appId": "com.polywise.lucid",
@@ -319,39 +311,39 @@
    "developer": "Polywise",
    "icon": "https://play-lh.googleusercontent.com/JeirJ5vgIDpiLGDI6e-jgo2dRWTlUDF3-WTmbmyRi6UGbkRVtSvKrdBUb0rQoUrZyK6VDEmqCJHlYAbWSGqOcjw",
    "url": "https://play.google.com/store/apps/details?id=com.polywise.lucid&hl=en&gl=us",
-   "rating": 4.49,
+   "rating": 4.5,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 180,
-   "opportunityScore": 47,
+   "lowStarReviews": 181,
+   "opportunityScore": 46,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 125,
-     "share": 69,
+     "mentions": 123,
+     "share": 68,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "you have to pay to use it, the app is free to download, but it is not free to use. I'm not paying for something that I can just go on youtube and look up for free. i may have to watch ads, but at least it's free.",
-      "I was charged on my google account for an anual subscription without any consent after installing this app. Do not Install! Still waiting to hear back about a refund!"
+      "charged my account way over my usage of the app. I want my refund",
+      "you have to pay to use it, the app is free to download, but it is not free to use. I'm not paying for something that I can just go on youtube and look up for free. i may have to watch ads, but at least it's free."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 12,
-     "share": 7,
+     "mentions": 14,
+     "share": 8,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "I was charged on my google account for an anual subscription without any consent after installing this app. Do not Install! Still waiting to hear back about a refund!",
-      "I tried for 3 hours on and off to login, delete the app, re-download it, update it, etc. I was able to do 1 lesson and no others would load. Super frustrating as now I can't even use my 7 day trial to see if I would keep the app."
+      "charged my account way over my usage of the app. I want my refund",
+      "Genuinely cannot get past the notification screen where it has you enable notifications, and even though they are on, it will not let me go past that to finish signing up for the app. wildly frustrating"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 12,
+     "mentions": 13,
      "share": 7,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
@@ -371,14 +363,14 @@
      ]
     },
     {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
+     "theme": "notifications",
+     "label": "Spammy notifications",
      "mentions": 6,
      "share": 3,
-     "fix": "Clean, simple interface that does one thing well",
+     "fix": "Quiet by default, fully controllable notifications",
      "quotes": [
-      "Great learning tool. Good content for anyone. I really didnt like the interface or lack of customization of how things were presented. im used to seeing pictures above words so you can relate what you are seeing to text.",
-      "Very Basic knowledge on here. well designed and looks good but not for those wanting to build on a decent knowledge base."
+      "Genuinely cannot get past the notification screen where it has you enable notifications, and even though they are on, it will not let me go past that to finish signing up for the app. wildly frustrating",
+      "Never received notification before 7 day free trial and was charged for the year. So trying to figure out how to receive my refund."
      ]
     }
    ],
@@ -394,79 +386,77 @@
    "pitch": "A Education app like Imprint: Learn Visually, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; privacy-first: minimal permissions, no tracking, works offline."
   },
   {
-   "appId": "org.pbskids.video",
-   "title": "PBS KIDS Video",
-   "developer": "PBS KIDS",
-   "icon": "https://play-lh.googleusercontent.com/_3Y88Z1U9qWcPCH19tpTcFgbK2pBdxh2S0O1Qt4YfcUPfkWwW3bh9Xnp53JcCHFKtCbc6iY7x-3ObQzitmAkZQ",
-   "url": "https://play.google.com/store/apps/details?id=org.pbskids.video&hl=en&gl=us",
-   "rating": 4.34,
-   "installs": "10,000,000+",
+   "appId": "com.ailanguageassistant.languagetutor.learnlanguages",
+   "title": "Lurnia AI Language Tutor",
+   "developer": "Astronex",
+   "icon": "https://play-lh.googleusercontent.com/JSOiEDsanzWqyXhX56MTuMJFpvysGDK1LMuuG5Tb7jNRhGT8xjIUL_KCXfoKAg6P6iRYK3gh8K6n4RmaJQhhTuo",
+   "url": "https://play.google.com/store/apps/details?id=com.ailanguageassistant.languagetutor.learnlanguages&hl=en&gl=us",
+   "rating": 4.46,
+   "installs": "1,000,000+",
    "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 80,
-   "opportunityScore": 46,
+   "reviewsSampled": 191,
+   "lowStarReviews": 92,
+   "opportunityScore": 44,
    "painPoints": [
     {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 11,
-     "share": 14,
-     "fix": "Rock-solid stability as the #1 selling point",
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 42,
+     "share": 46,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "App no longer works. Error code over and over. I have a mad, non-verbal kiddo who misses PBS kids, lol. Please fix it. .........",
-      "suddenly stopped working altogether"
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 5,
-     "share": 6,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "App isn't working after recent update",
-      "Used to love. Not working now. Error GA-100."
+      "Ads and limited language support.",
+      "This is an app full of ads, not an app for learning English. It's a complete waste of time. Shame on those who developed it!"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 5,
-     "share": 6,
+     "mentions": 3,
+     "share": 3,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "not very user friendly interface, can't download episodes but have the option.?",
-      "starts playing annoying video as soon as tou start the app"
-     ]
-    },
-    {
-     "theme": "offline",
-     "label": "Needs internet / no offline mode",
-     "mentions": 2,
-     "share": 3,
-     "fix": "Full offline mode",
-     "quotes": [
-      "now all of a sudden when i enter the app thier is a network issue",
-      "It would be a great app if actually worked. It keeps saying i need to fix the wifi. My wifi is always connected"
+      "There's so many ads, it is so annoying"
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 1,
-     "share": 1,
+     "mentions": 3,
+     "share": 3,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": []
+     "quotes": [
+      "So full of ads it's unusable. Same complaint from another user review here a month ago. Nothing was improved. Might as well make it pay to use as the ads are terrible.",
+      "impossible to use it's only a whok6bunch of adds and impossible to get rid of the subscription"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 2,
+     "share": 2,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "very bad too much ads and it is not working sorry for installing it do not install it because its time wasting",
+      "the worst app i could ever see. it doesn't work only ads are there.. I am not able to click any option"
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 2,
+     "share": 2,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "just advertisement ,looks a scam app"
+     ]
     }
    ],
    "featureRequests": [
-    "I wish the app has lock on it where the child doesn't press any buttons to exit the app and go I",
-    "need to auto play while I'm scrolling to find the show my kids want",
-    "PLEASE ADD THE FUNCTIONALITY TO DISABLE AUTO PLAY 😭",
-    "need to fix the wifi",
-    "Needs a search feature"
+    "need to watch around 5 minutes of adds before start the conversation",
+    "needs to be done"
    ],
-   "pitch": "A Education app like PBS KIDS Video, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; clean, simple interface that does one thing well."
+   "pitch": "A Education app like Lurnia AI Language Tutor, but: few or no ads (or a one-time \"remove ads\" purchase); clean, simple interface that does one thing well; generous free tier, fair one-time price instead of forced subscription."
   },
   {
    "appId": "aitutor.ailanguagelearn.ailearning",
@@ -474,33 +464,44 @@
    "developer": "Aquaworld Infotech",
    "icon": "https://play-lh.googleusercontent.com/R3EEk58yLKZwEX4aglqR-rdJsaPnawNFpb8I2zbafZZfIymV8G6M3vvmrr8-s3PWz9OPI_kqXYwoCWC6tQnXNw",
    "url": "https://play.google.com/store/apps/details?id=aitutor.ailanguagelearn.ailearning&hl=en&gl=us",
-   "rating": 4.56,
+   "rating": 4.61,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 133,
-   "opportunityScore": 42,
+   "lowStarReviews": 130,
+   "opportunityScore": 38,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 60,
-     "share": 45,
+     "mentions": 61,
+     "share": 47,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "so much ads, I couldn't even get in the app once I downloaded it. it just keeps popping out ads non stop. I can't even press the next button.",
-      "unplayable with ads... at least 10 ads before I could even get into the real chat. it was absolutely horrible. more ads than on a super cheap dumb game...so so so many ads"
+      "It doesn't work properly, it has only ads don't download it it is fully fake.",
+      "useless app, waste of time, and a lot of ads, trust me guys don't download it"
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 4,
-     "share": 3,
+     "mentions": 5,
+     "share": 4,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
       "fraud, 1st said free and after download asking the money",
       "Fake App, Making fool Ads more then practice Premium purchase charges 19k+ If you want to rate the app below 4* they will not forward your rating to play store it is better use duolingo"
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 4,
+     "share": 3,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "i had a very Horrible Experience, upon opening the App ads, I don't even get to use the App and the worst Part is that I am forced to listen to all of them, there is no option to Skip ads",
+      "too many adds not good for beginners. I also feel like they don't completely hear what you are saying. like I think sometimes my tone is wrong"
      ]
     },
     {
@@ -521,22 +522,12 @@
      "share": 2,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": []
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 2,
-     "share": 2,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "with every tap on my phone, an ad pops up which is extremely annoying."
-     ]
     }
    ],
    "featureRequests": [
     "need to watch ads for 2 hours"
    ],
-   "pitch": "A Education app like Langla: AI Language Tutor, but: few or no ads (or a one-time \"remove ads\" purchase); generous free tier, fair one-time price instead of forced subscription; lightweight, fast app that works on cheap phones."
+   "pitch": "A Education app like Langla: AI Language Tutor, but: few or no ads (or a one-time \"remove ads\" purchase); generous free tier, fair one-time price instead of forced subscription; native-speaker audio for every letter, word and sentence."
   },
   {
    "appId": "com.ellotechnology.learn",
@@ -547,9 +538,9 @@
    "rating": 4.07,
    "installs": "100,000+",
    "free": true,
-   "reviewsSampled": 141,
+   "reviewsSampled": 144,
    "lowStarReviews": 23,
-   "opportunityScore": 38,
+   "opportunityScore": 37,
    "painPoints": [
     {
      "theme": "account",
@@ -581,6 +572,26 @@
      "quotes": [
       "This app made me put all my child's details including her likes then and then tells me that it doesn't support her at this age. I feel this feels like information harvesting, why not just tell me that upfront! THIS IS SO WRONG AND PATHETIC"
      ]
+    },
+    {
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 1,
+     "share": 4,
+     "fix": "Content checked by native speakers",
+     "quotes": [
+      "This app made me put all my child's details including her likes then and then tells me that it doesn't support her at this age. I feel this feels like information harvesting, why not just tell me that upfront! THIS IS SO WRONG AND PATHETIC"
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 1,
+     "share": 4,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "audio is coming out as phone call audio so volume is very muted. please reclassify audio as media playback to open up the volume level. this is on a Samsung tablet running android 16."
+     ]
     }
    ],
    "featureRequests": [],
@@ -592,22 +603,22 @@
    "developer": "AI Buddy Inc.",
    "icon": "https://play-lh.googleusercontent.com/_IphkI0Jybo8xHP_L1RMSE9f4RvLVOGL-lxWPM3R168Vgf8gJjsYdY56Ih1Y0KFdbINWJpPSaqTjcsqZU8Hc",
    "url": "https://play.google.com/store/apps/details?id=ai.mybuddy.talkingflashcards_new&hl=en&gl=us",
-   "rating": 4.58,
+   "rating": 4.59,
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 70,
-   "opportunityScore": 35,
+   "lowStarReviews": 69,
+   "opportunityScore": 34,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 24,
-     "share": 34,
+     "mentions": 25,
+     "share": 36,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "it's really bad and it's one star. I pick one star because it's really bad and cost money 💰💰💰",
-      "Awful. It was affordable and now really expensive for what it is. It wont even let you chat for 10mins now on trial mode. very dissapointing."
+      "have to pay like WHYYYYYY I HATE IT",
+      "it's really bad and it's one star. I pick one star because it's really bad and cost money 💰💰💰"
      ]
     },
     {
@@ -662,146 +673,78 @@
    "pitch": "A Education app like Buddy.ai: Kids Learning Games, but: generous free tier, fair one-time price instead of forced subscription; fast, human support and a public roadmap; works without an account, or simple one-tap login."
   },
   {
-   "appId": "com.codeway.aitutor",
-   "title": "Learn English, Spanish: Learna",
-   "developer": "Codeway Technologies",
-   "icon": "https://play-lh.googleusercontent.com/XNk6uQwmWG9XJuLpYfPICi_blcfTIxkuWSEZDvr9PxbKRvym_oNMjaqf0mWYeOKT8GEcPZ1ijifQgP-lhcvh1hQ",
-   "url": "https://play.google.com/store/apps/details?id=com.codeway.aitutor&hl=en&gl=us",
-   "rating": 4.62,
+   "appId": "com.joytunes.simplypiano",
+   "title": "Simply Piano: Learn Piano Fast",
+   "developer": "Simply Ltd",
+   "icon": "https://play-lh.googleusercontent.com/rfs0SbXy-yC2IfkSOxpFS-rxP5_8_2zQpFq5WSE8rv37L3Xv2GFZ18BlTFJjy6xXJfKhBg92Z-rQm1ETNZC5tuk",
+   "url": "https://play.google.com/store/apps/details?id=com.joytunes.simplypiano&hl=en&gl=us",
+   "rating": 4.63,
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 73,
+   "lowStarReviews": 76,
    "opportunityScore": 33,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 18,
-     "share": 25,
+     "mentions": 32,
+     "share": 42,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "priced way too high. not worth it",
-      "This app has misleading advertisements and is not actually free. After only three exercises, you have to pay. An app that uses false advertising will probably provide an even worse experience after you pay."
+      "basics then premium. I wanna learn piano without paying anything. it's okay if few lessons are premium. but it's all premium. it was good at first tho.",
+      "Tried subscription using PayPal, but app was having none of this. I use PayPal for everything else, no problems. Now I'm researching other apps."
      ]
     },
     {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 5,
-     "share": 7,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Content checked by native speakers",
      "quotes": [
-      "Misleading;it's paid while ads show its free",
-      "I seen an ad for this app saying that it was completely free but after you start the course you're forced to get a free trial for a membership don't believe it it is not free."
+      "it did not teach me anything would not work and taught me the wrong keys",
+      "this app is cool, it helps and improve your mistake if it wasn't for this app I wouldn't know how to play the piano 👌🏻😊"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 2,
-     "share": 3,
+     "mentions": 3,
+     "share": 4,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Why you deduct Rs. 2800 from my bank account without permission. This is a wrong way and fraudulant method."
+      "You have to pay for it but I still played anyways but I do hate it because you have to pay for it and you can even make your own Like account because you have to pay for it but I'm still playing it."
      ]
     },
     {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 1,
-     "share": 1,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": []
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 1,
-     "share": 1,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": []
-    }
-   ],
-   "featureRequests": [
-    "would be great if the app added Russian",
-    "need to pay money So i hate this dumb game"
-   ],
-   "pitch": "A Education app like Learn English, Spanish: Learna, but: generous free tier, fair one-time price instead of forced subscription; few or no ads (or a one-time \"remove ads\" purchase); works without an account, or simple one-tap login."
-  },
-  {
-   "appId": "com.deepstash",
-   "title": "Deepstash: Smarter Every Day!",
-   "developer": "Smartheads",
-   "icon": "https://play-lh.googleusercontent.com/uUnPmZr57trcfcHtxJkrxpbwIUeUNnx0Xl28HzVFl9dbAZN7gxV__Ws862LxtOrB5W9EFYevT4d_mvTDpt_W",
-   "url": "https://play.google.com/store/apps/details?id=com.deepstash&hl=en&gl=us",
-   "rating": 4.67,
-   "installs": "5,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 120,
-   "opportunityScore": 32,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 71,
-     "share": 59,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "theme": "depth",
+     "label": "Too basic / not enough lessons",
+     "mentions": 3,
+     "share": 4,
+     "fix": "A full path from letters to real conversations",
      "quotes": [
-      "Deleted it immediately when I got to the free trial screen. I'm not interested in a \"TikTok replacement\" that welcomes me with a Free Trial / subscription model.",
-      "advert saying is on offer but the actual price is 5times more than advertised"
+      "It's so expensive. Just get some piano books and teach yourself at this point, I reccomend the Step by Step Piano Course (by Edna Mae Burnam) for beginners :)",
+      "this app is... horrible. for beginners it might be ok, but if you try to play in time with the music it will make you stop, it makes you play just off beat for when the line comes. Also why the hell is this so expensive. at this rate just get a teacher."
      ]
     },
     {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 15,
-     "share": 13,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "It is 99% AI, but prices are for a 1000 people team, commercials are garbage, no permanent/forever option to buy.",
-      "too many ads it became annoying"
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 9,
-     "share": 8,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "can't pass login screen, Google or Facebook, doesn't matter. it's just stuck!",
-      "can't view any content without creating an account"
-     ]
-    },
-    {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 7,
-     "share": 6,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "It all looks good, until..... You give them all of your information, THEN you find out that you have to pay for it. Gee, thanks. Now they'll bombard me with unwanted emails.",
-      "app is fine but I never used it then it was nearly impossible to cancel it get my refund within the 30-day window. scammy. UPDATE: a week later company is ignoring my emails requesting refund. As a result, I started a dispute with my credit card company."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 7,
-     "share": 6,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "the app is not bad, would give 4 stars, but the company is tricky, automatically prolonging subscriptions and taking money from users. customer service is ignorant, not replying",
-      "Customer service never replies."
+      "annoying have to pay £25 amonth",
+      "The app was fun and good to learn. However, the price is excessive, and most annoying I could not find any easy way of stopping the subscription like with any other similar services, which seems on purpose..."
      ]
     }
    ],
    "featureRequests": [
-    "I wish I could give a review based on the app content, on whether I liked it or not"
+    "would be great if it is Free",
+    "need to pay after the practice"
    ],
-   "pitch": "A Education app like Deepstash: Smarter Every Day!, but: generous free tier, fair one-time price instead of forced subscription; few or no ads (or a one-time \"remove ads\" purchase); works without an account, or simple one-tap login."
+   "pitch": "A Education app like Simply Piano: Learn Piano Fast, but: generous free tier, fair one-time price instead of forced subscription; content checked by native speakers; works without an account, or simple one-tap login."
   },
   {
    "appId": "com.aofl.abcmouse",
@@ -809,33 +752,33 @@
    "developer": "Age of Learning, Inc.",
    "icon": "https://play-lh.googleusercontent.com/EmIdsznf-pipDHZLifhSa0BAZJBoojVGea8_L-D2pzUAEl66uu4NPcr86BYAMUKgR1UifJ_eQI64zMK2KzUnFw",
    "url": "https://play.google.com/store/apps/details?id=com.aofl.abcmouse&hl=en&gl=us",
-   "rating": 4.56,
+   "rating": 4.55,
    "installs": "5,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 70,
-   "opportunityScore": 31,
+   "lowStarReviews": 73,
+   "opportunityScore": 32,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 35,
-     "share": 50,
+     "mentions": 36,
+     "share": 49,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "I am so frustrated. I've paid for this for 2 years on my laptop & can't figure out how to set the correct learning level. Please help!",
-      "kid can't play most games do to , premium games are more money.."
+      "pay to play. not great for kids. so sorry abc mouse. you are a manipulate corrupt company",
+      "Canceled subscription 10 months ago yet they still continued charging me for a useless assessment center that does nothing without the account which I canceled. Now they are only offering a one month refund. Scammers with little educational value"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 11,
+     "mentions": 12,
      "share": 16,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "The crashing of the app constantly is very aggravating. I've done all I know how, and it still crashes",
-      "App keeps crashing. so upsetting for my 3yo. only goes 3 minutes before a crash at most, sometimes as fast as 20 secs"
+      "what it is so slow and it crash out",
+      "The crashing of the app constantly is very aggravating. I've done all I know how, and it still crashes"
      ]
     },
     {
@@ -852,8 +795,8 @@
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 3,
-     "share": 4,
+     "mentions": 4,
+     "share": 5,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
       "so glitchy if this doesn't get fixed in going to ask for a refund. it used to be great when we could use classic this new one takes forever to load the videos are slow and it crashes constantly",
@@ -861,14 +804,14 @@
      ]
     },
     {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 3,
-     "share": 4,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
-      "this ads getting app of this app I hate abc mouse 😭😭😭😭😭 someone ban abc mouse",
-      "Why so many ads and clicks before you even get to the learning section? I hate this for me."
+      "what it is so slow and it crash out",
+      "the app is very slow and it immediately closes the app for no reason at all."
      ]
     }
    ],
@@ -879,190 +822,225 @@
    "pitch": "A Education app like ABCmouse: Kids Learning Games, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; fast, human support and a public roadmap."
   },
   {
-   "appId": "lingospeak.english.learnlanguage.speak",
-   "title": "EngLearn Speak: AI Tutor",
-   "developer": "DQL TechLab",
-   "icon": "https://play-lh.googleusercontent.com/IwagOQ5WQVwInojYyRu_jH5WR2lMPH7eMpwIs5QLjto2H99b7x46zCiV3GDiuVlnmnhfMtutSNZxRcrluVQuaQ",
-   "url": "https://play.google.com/store/apps/details?id=lingospeak.english.learnlanguage.speak&hl=en&gl=us",
-   "rating": 3.79,
-   "installs": "1,000,000+",
+   "appId": "com.codeway.aitutor",
+   "title": "Learn English, Spanish: Learna",
+   "developer": "Codeway Technologies",
+   "icon": "https://play-lh.googleusercontent.com/XNk6uQwmWG9XJuLpYfPICi_blcfTIxkuWSEZDvr9PxbKRvym_oNMjaqf0mWYeOKT8GEcPZ1ijifQgP-lhcvh1hQ",
+   "url": "https://play.google.com/store/apps/details?id=com.codeway.aitutor&hl=en&gl=us",
+   "rating": 4.62,
+   "installs": "50,000,000+",
    "free": true,
-   "reviewsSampled": 44,
-   "lowStarReviews": 15,
-   "opportunityScore": 31,
+   "reviewsSampled": 300,
+   "lowStarReviews": 68,
+   "opportunityScore": 32,
    "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 18,
+     "share": 26,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "supposed to be free but I'm seeing only a 7day free trial, I should've known it was too good to be true you guys deserve half a star for real, you didn't keep to your word like the ad said, wasted my time and resources",
+      "Total scam.They says the free trial is for 1 week.. but they paid the amount the next day i got the trial.dont ever get this app.."
+     ]
+    },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 9,
-     "share": 60,
+     "mentions": 4,
+     "share": 6,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "The worst app ever . Like it doesnt even let me in the app. Theres like a hundred's of ads popping up . I wish I could give half star",
-      "i couldnt even get past setting up. Ads keep getting in the way."
+      "The ads claimed you didn't need to pay, but the app says otherwise....",
+      "Misleading;it's paid while ads show its free"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 1,
-     "share": 7,
+     "mentions": 2,
+     "share": 3,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "what absolute rubbish, don't install it, they are scammers! u cant even get to the real app they will just put bunch of useless ads u cant even register i am so pissed rubbish"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "I wish I could give half star"
-   ],
-   "pitch": "A Education app like EngLearn Speak: AI Tutor, but: few or no ads (or a one-time \"remove ads\" purchase); privacy-first: minimal permissions, no tracking, works offline."
-  },
-  {
-   "appId": "com.picoai.languageapp.android",
-   "title": "Language Learning: Pingo AI",
-   "developer": "Pingo AI, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/I0vdd_Q9a1ERwNgn9egMmkzD8R7a4wpTJoq0m-MqaHzDSTGKY_QPIKiXnWk78ajiI5qoRIB8cDT7we7ZYQC9",
-   "url": "https://play.google.com/store/apps/details?id=com.picoai.languageapp.android&hl=en&gl=us",
-   "rating": 4.62,
-   "installs": "5,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 81,
-   "opportunityScore": 30,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 25,
-     "share": 31,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "I have to pay to even use the app, and at least have people pay for more advanced things not pay to learn in general, I think it would have helped me if I had money but I don't so I'd but thins isn't good for people with no money.(<3 duolango)",
-      "Looks good, but you have to pay?????? >:("
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "the problem with this app is it doesn't have learning structure, it's not designed for beginners it's for people that already know chinese but doesn't have speaking partner.",
-      "verbose, annoying, and doesn't hear me correctly"
+      "Total scam.They says the free trial is for 1 week.. but they paid the amount the next day i got the trial.dont ever get this app..",
+      "Scam - The 7-day free trial is a scam I have already deleted my account on day6 on yesterday 24 Nov before 7 days free trial is over.  But I've just been charged RM47.99 (less than 1 hour ago) today on 25 Nov."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
      "mentions": 2,
-     "share": 2,
+     "share": 3,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "As others, free trial 7 days but as soon as you open its sign your payment details over, for the full year! no other options. Also no confirmation if you have closed the account or they will hit you account in 7 days."
+      "Scam - The 7-day free trial is a scam I have already deleted my account on day6 on yesterday 24 Nov before 7 days free trial is over.  But I've just been charged RM47.99 (less than 1 hour ago) today on 25 Nov."
      ]
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
      "mentions": 2,
-     "share": 2,
-     "fix": "Keep the features users loved in the old version",
+     "share": 3,
+     "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
-      "This app used to be good. the AI now doesn't listen to you. you can get through conversations now without saying a word. you just get a scripted response regardless"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 1,
-     "share": 1,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "glitch a lot don't waste your time I'll give this app a solid 0/10"
+      "monney bro kicked tril mai fee nahi lag rahi hai"
      ]
     }
    ],
    "featureRequests": [
-    "why can't it talk and not type back",
-    "I wish there was alaskan native languages 😔",
-    "need to buy something like i hate it so much"
+    "need to pay, but the app says otherwise",
+    "would be great if the app added Russian"
    ],
-   "pitch": "A Education app like Language Learning: Pingo AI, but: generous free tier, fair one-time price instead of forced subscription; clean, simple interface that does one thing well; works without an account, or simple one-tap login."
+   "pitch": "A Education app like Learn English, Spanish: Learna, but: generous free tier, fair one-time price instead of forced subscription; few or no ads (or a one-time \"remove ads\" purchase); privacy-first: minimal permissions, no tracking, works offline."
   },
   {
-   "appId": "com.duolingo",
-   "title": "Duolingo: Learn Languages",
-   "developer": "Duolingo",
-   "icon": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg",
-   "url": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=us",
-   "rating": 4.75,
-   "installs": "1,000,000,000+",
+   "appId": "com.deepstash",
+   "title": "Deepstash: Smarter Every Day!",
+   "developer": "Smartheads",
+   "icon": "https://play-lh.googleusercontent.com/uUnPmZr57trcfcHtxJkrxpbwIUeUNnx0Xl28HzVFl9dbAZN7gxV__Ws862LxtOrB5W9EFYevT4d_mvTDpt_W",
+   "url": "https://play.google.com/store/apps/details?id=com.deepstash&hl=en&gl=us",
+   "rating": 4.67,
+   "installs": "5,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 48,
-   "opportunityScore": 27,
+   "lowStarReviews": 108,
+   "opportunityScore": 31,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 6,
-     "share": 13,
+     "mentions": 55,
+     "share": 51,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "la desinstalé y di de baja al premium porque se unieron a la campaña anti argentina en twitter, fomentando el racismo y la xenofobia hacia nuestro país. no puedo permitir que mi dinero vaya a financiar esas cosas. una vergüenza que ni siquiera se disculparon."
+      "1 star. Forces you into a pro version free trial just to start using the app.",
+      "subscription needed and only after you personalize your setup do you find out."
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 13,
+     "share": 12,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "I found it to be a scam. The information that they give you in the app is rather childish, not very interesting, and almost impossible to unsubscribe to get canceled from their subscription list. Their customer support is rather poor if not completely inept.",
+      "scam.... require \"Trial\" $67.00"
      ]
     },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 6,
-     "share": 13,
+     "mentions": 11,
+     "share": 10,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "The last update removed the option of recharging energy with ads. Overall a very good app and it's fine to practice a bit of foreign languages, but the impossibility of recharging energy without paying is a downgrade for casual learners",
-      "very persistent notifications, too many ads, and very hard words. I often forget the words that is taught to me. my teacher teaches better than duolingo. if you want to get it, beware of the notification."
+      "Does not have a feed format like major social media, despite the way it was portrayed in ads. You choose books to get excerpts from. I already pay for books that don't require a subscription. Very disappointed. I had high hopes.",
+      "Earlier the app was good to read the summarises and gist but now after every 2-3 minute reads you will have to watch an ad."
      ]
     },
     {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Reliable local storage + easy backup/export",
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 9,
+     "share": 8,
+     "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "OK SO THIS ACTUALLY REAL AND I DID DO MY LESSON SO I WAS PLAYIG A GAME AND THEN GOT A NOTIFICATION OF CALNDER AND EVERY DAY IT DO MY DOULING LESSON LIKE WHAT I GOT SO SCAY I DELETED IT BUT THEN I WHENT BACK TO THE GAME MY HOMESCREEN WAS DIFFERENT",
-      "this app has more than 100 bags like today I need to get 3x XP for tomorrow for last quest and it has been deleted by the super Duolingo ad"
+      "I found it to be a scam. The information that they give you in the app is rather childish, not very interesting, and almost impossible to unsubscribe to get canceled from their subscription list. Their customer support is rather poor if not completely inept.",
+      "Scam! You can't unsubscribe from subscriprion! Had to contact the bank!"
      ]
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Keep the features users loved in the old version",
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 8,
+     "share": 7,
+     "fix": "Native-speaker audio for every letter, word and sentence",
      "quotes": [
-      "The last update removed the option of recharging energy with ads. Overall a very good app and it's fine to practice a bit of foreign languages, but the impossibility of recharging energy without paying is a downgrade for casual learners",
-      "No Thai, but has a fictional made up language you can learn LOL... Update: 2 years later, and still no Thai 👎​"
-     ]
-    },
-    {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "so much spam. every time you complete a lesson you have to sit there for a minute while it spams all these points stuff at you which are unskippable. I just close it and reopen after every lesson now to get around it",
-      "very persistent notifications, too many ads, and very hard words. I often forget the words that is taught to me. my teacher teaches better than duolingo. if you want to get it, beware of the notification."
+      "Not sure why there are topics of science fiction, but no science. The narrator's voice comes across very condescending. I feel like I'm being talked to like I'm in fifth grade.",
+      "The app is really that great. But I have to press 'continue' every five minutes. I dislike this feature as I have to stop what I'm doing just to interact and continue listening."
      ]
     }
    ],
    "featureRequests": [
-    "need to get 3x XP for tomorrow for last quest and it has been deleted by the super Duolingo ad"
+    "I wish you could change between full books and small snippets of information",
+    "I wish you can pick how much you want to read out of the book"
    ],
-   "pitch": "A Education app like Duolingo: Learn Languages, but: generous free tier, fair one-time price instead of forced subscription; few or no ads (or a one-time \"remove ads\" purchase); reliable local storage + easy backup/export."
+   "pitch": "A Education app like Deepstash: Smarter Every Day!, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; few or no ads (or a one-time \"remove ads\" purchase)."
+  },
+  {
+   "appId": "no.mobitroll.kahoot.android",
+   "title": "Kahoot! Play & Create Quizzes",
+   "developer": "Kahoot!",
+   "icon": "https://play-lh.googleusercontent.com/eIlvMkUf_Sv4k4RVN2MAnxIzojgRbKNop8tgKpU31_LsIWBWr41ZkfGW6c3nABJLUlcWyCn7cfiplXBWQxRnBQ",
+   "url": "https://play.google.com/store/apps/details?id=no.mobitroll.kahoot.android&hl=en&gl=us",
+   "rating": 4.74,
+   "installs": "100,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 81,
+   "opportunityScore": 28,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 19,
+     "share": 23,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "why this app not supporting in Hindi , s Sanskrit language in the subscription are not the regional pricing",
+      "why are most features cashgrab?? honestly i think it was fun using this app but now its genuinely boring with these paywalls"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": []
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "once logged out impossible to login or reset password. just removed the app.",
+      "Cannot log in and there is no support"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Cannot log in and there is no support",
+      "why this app not supporting in Hindi , s Sanskrit language in the subscription are not the regional pricing"
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 2,
+     "share": 2,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": []
+    }
+   ],
+   "featureRequests": [
+    "need to subscribe to do almost everything",
+    "need a subscription to use it in class",
+    "need a paywall to unlock it",
+    "need to answer the question' My daughter no longer wishes to use this app and has asked me to remove it",
+    "need to pay for a certain amount for people to play",
+    "need a better app on the market"
+   ],
+   "pitch": "A Education app like Kahoot! Play & Create Quizzes, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; works without an account, or simple one-tap login."
   },
   {
    "appId": "com.hellosimply.simplydraw",
@@ -1074,27 +1052,41 @@
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 91,
+   "lowStarReviews": 90,
    "opportunityScore": 27,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 58,
-     "share": 64,
+     "mentions": 55,
+     "share": 61,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "just not that good i cant draw anything without having to pay it says its free but i cant do stuff because it makes me buy mebership",
-      "it's good but once you finish your fixh for your starter drawing you have to pay money : don't download if your rich maybe you can"
+      "bro the when I complete fish drawing in chapter one animal I click in panda draw and it is showing I need a trial to i",
+      "PayPal subscription failed and charged me multiple times. No way to cancel it except writing to support via email. No way to delete an account in the app if you don't go through the long intro steps."
+     ]
+    },
+    {
+     "theme": "dataLoss",
+     "label": "Lost data / sync issues",
+     "mentions": 4,
+     "share": 4,
+     "fix": "Reliable local storage + easy backup/export",
+     "quotes": [
+      "I deleted this app because there is a Paywall DIRECTLY after the totorial.",
+      "I don't like it because you have to pay so I deleted it because I don't have a card please update it so you don't have to pay"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 3,
-     "share": 3,
+     "mentions": 2,
+     "share": 2,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": []
+     "quotes": [
+      "I give it a one star becust it scammed me I needed to pay just to start a new level and my brother got it for free",
+      "This app us a scam he said this is free app and when I'm at the \"in to the wild\" I have to pay to play bro I'm broke and he even say it's free. Tt's not free bro. Please remove the buying subscription, so I can play this game and review it good next time."
+     ]
     },
     {
      "theme": "ads",
@@ -1103,39 +1095,169 @@
      "share": 2,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "has to pay and in the ads no need to pay but it lied"
+      "after I got done with the fish I try to do the panda after I got a pay page and I was like umm im a kid I dont have money so dont download it and dont fall for the ads"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 1,
+     "share": 1,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "PayPal subscription failed and charged me multiple times. No way to cancel it except writing to support via email. No way to delete an account in the app if you don't go through the long intro steps."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need a trial to i",
+    "need to pay to draw",
+    "need to pay for drawing 😭",
+    "need to pay in my parents won't allow me to pay so the only thing I get I got to draw is a fish",
+    "need to pay monthly or star of free trial to go to the next step of the experience horrible the actual app is good though all is the fish part",
+    "need to buy an subscription by money just to use the app basicly they want our money the reason this app has 1cr downlowds because it is free to downlowd",
+    "need to pay but I'm broke 😭",
+    "need to pay for how to drop"
+   ],
+   "pitch": "A Education app like Simply Draw: Learn to Draw, but: generous free tier, fair one-time price instead of forced subscription; reliable local storage + easy backup/export; privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "com.picoai.languageapp.android",
+   "title": "Language Learning: Pingo AI",
+   "developer": "Pingo AI, Inc.",
+   "icon": "https://play-lh.googleusercontent.com/I0vdd_Q9a1ERwNgn9egMmkzD8R7a4wpTJoq0m-MqaHzDSTGKY_QPIKiXnWk78ajiI5qoRIB8cDT7we7ZYQC9",
+   "url": "https://play.google.com/store/apps/details?id=com.picoai.languageapp.android&hl=en&gl=us",
+   "rating": 4.64,
+   "installs": "5,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 68,
+   "opportunityScore": 27,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 30,
+     "share": 44,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "why I can't pay for it, it has problem inside app",
+      "subscription paywall for the whole thing"
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 4,
+     "share": 6,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "just started but so far it seems interesting and interactive hope I'm able to change the voice though",
+      "why pay i rather use Google voice to help me speak Spanish thanks but no thanks"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 1,
-     "share": 1,
+     "mentions": 2,
+     "share": 3,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "It Is s the best app And it Lets You take Time and your Own Designs But When Free Trail Is Over You Have To Pay"
+      "the problem with this app is it doesn't have learning structure, it's not designed for beginners it's for people that already know chinese but doesn't have speaking partner."
+     ]
+    },
+    {
+     "theme": "depth",
+     "label": "Too basic / not enough lessons",
+     "mentions": 2,
+     "share": 3,
+     "fix": "A full path from letters to real conversations",
+     "quotes": [
+      "the problem with this app is it doesn't have learning structure, it's not designed for beginners it's for people that already know chinese but doesn't have speaking partner."
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 1,
+     "share": 1,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": []
+    }
+   ],
+   "featureRequests": [
+    "need to tell it to teach me like im a child learning german to get it to let me learn german in a usable way",
+    "would be better if it was free",
+    "I wish i could give this app 0 stars, they required me a subscription to pay to start my lesson",
+    "why can't it talk and not type back"
+   ],
+   "pitch": "A Education app like Language Learning: Pingo AI, but: generous free tier, fair one-time price instead of forced subscription; native-speaker audio for every letter, word and sentence; clean, simple interface that does one thing well."
+  },
+  {
+   "appId": "com.duolingo",
+   "title": "Duolingo: Learn Languages",
+   "developer": "Duolingo",
+   "icon": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg",
+   "url": "https://play.google.com/store/apps/details?id=com.duolingo&hl=en&gl=us",
+   "rating": 4.75,
+   "installs": "1,000,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 41,
+   "opportunityScore": 26,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 8,
+     "share": 20,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "I understand they must make money, but the Super Plan ads are extremely harassing and cringy to the end",
+      "I like playing the chess but you need energy to play the bot or buy a subscription so playing the bot should be free or only cost 1 energy thanks 👍"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 4,
+     "share": 10,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "my battery is 0 and dounilgo is not working and say buy it from real money im angry😡😡"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 2,
+     "share": 5,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "I just want to practice French for crying out loud but this app has turned into AI slop. It used to be a great app but that was years ago. What a shame."
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 1,
-     "share": 1,
+     "mentions": 2,
+     "share": 5,
      "fix": "Fast, human support and a public roadmap",
      "quotes": []
+    },
+    {
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 2,
+     "share": 5,
+     "fix": "Content checked by native speakers",
+     "quotes": [
+      "stupid I was saying the words correctly and i got it wrong"
+     ]
     }
    ],
-   "featureRequests": [
-    "need to pay for how to drop",
-    "need to pay only for drawing it's unfair",
-    "need to pay but it lied",
-    "I wish it was free I did the intro they told me to pay",
-    "needs to pay don't trust this app it always fake let's just do YouTube step by step drawing posts without using this",
-    "need to pay money one for the games 😞🙎🙎🙎🙎🙎🙎🙎",
-    "need to press the path thing and I have pay thing idk what to do so I deleted it 😭🤬",
-    "need to pay and it's not letting me go on my other acc 😭"
-   ],
-   "pitch": "A Education app like Simply Draw: Learn to Draw, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; few or no ads (or a one-time \"remove ads\" purchase)."
+   "featureRequests": [],
+   "pitch": "A Education app like Duolingo: Learn Languages, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; keep the features users loved in the old version."
   },
   {
    "appId": "teaching_com.reading_com",
@@ -1143,22 +1265,22 @@
    "developer": "Teaching.com",
    "icon": "https://play-lh.googleusercontent.com/OkR0zZ3w-U734hzA5HVBxc4HCevqDBBH3SRj5JmvG7Z4pZmWmLvmMgyI6p-6Gi_BQKW2PJBJJ3Z6-ptpJSGy",
    "url": "https://play.google.com/store/apps/details?id=teaching_com.reading_com&hl=en&gl=us",
-   "rating": 4.71,
+   "rating": 4.7,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 78,
-   "opportunityScore": 22,
+   "lowStarReviews": 81,
+   "opportunityScore": 23,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 24,
+     "mentions": 25,
      "share": 31,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "signed up for a free week trial and they charged me for the year!! ridiculous",
-      "makes you answer a billion questions, then tries to sell itself to you, then at the end tries to sign you up for a 7 day trial -AFTER ASKIMG FOR YOUR EMAIL. just be honest about your apo ffs."
+      "bought the program and now is asking to pay again. it doesn't recognize the email used to log in. reached out to support twice and no feedback",
+      "signed up for a free week trial and they charged me for the year!! ridiculous"
      ]
     },
     {
@@ -1173,33 +1295,36 @@
      ]
     },
     {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 7,
+     "share": 9,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "terrible app, useless, misrepresented, videos are awful, no audio support. waste of time and space"
+     ]
+    },
+    {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 4,
-     "share": 5,
+     "mentions": 5,
+     "share": 6,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
+      "bought the program and now is asking to pay again. it doesn't recognize the email used to log in. reached out to support twice and no feedback",
       "app got some updated lessons and open stopped opening. its stuck at white startup screen. i wouldn't uninstall and install it again because then app will lose my kid's progress"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 3,
-     "share": 4,
+     "mentions": 4,
+     "share": 5,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "terrible app, useless, misrepresented, videos are awful, no audio support. waste of time and space",
-      "No support. I have emailed 3 times."
+      "bought the program and now is asking to pay again. it doesn't recognize the email used to log in. reached out to support twice and no feedback",
+      "terrible app, useless, misrepresented, videos are awful, no audio support. waste of time and space"
      ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 3,
-     "share": 4,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": []
     }
    ],
    "featureRequests": [
@@ -1210,123 +1335,71 @@
     "needs to be more pare tal guidance for using app",
     "need to spen $70/yr"
    ],
-   "pitch": "A Education app like Learn to Read: Reading.com, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; keep the features users loved in the old version."
+   "pitch": "A Education app like Learn to Read: Reading.com, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; native-speaker audio for every letter, word and sentence."
   },
   {
-   "appId": "com.classdojo.android",
-   "title": "ClassDojo",
-   "developer": "ClassDojo",
-   "icon": "https://play-lh.googleusercontent.com/SpKDuWLr9hiZag2aUsm8JxkTGHMK-iK96qNc7NVpiit0KWPpkVmXP0dN8T8B-kzYI0jH1E-wjE6kT5lNOyaF",
-   "url": "https://play.google.com/store/apps/details?id=com.classdojo.android&hl=en&gl=us",
-   "rating": 4.83,
-   "installs": "50,000,000+",
+   "appId": "com.oboe.android",
+   "title": "Oboe",
+   "developer": "Oboe Labs Inc",
+   "icon": "https://play-lh.googleusercontent.com/8bzrp0m0L0kRNUD7AF000mqKczUszzLq0CXHblsR7HdSRQzRZYFtJIIvXcOYcCVDtM0o2CEZS4imsR-0vdxdXQ",
+   "url": "https://play.google.com/store/apps/details?id=com.oboe.android&hl=en&gl=us",
+   "rating": 4.78,
+   "installs": "50,000+",
    "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 73,
-   "opportunityScore": 21,
+   "reviewsSampled": 101,
+   "lowStarReviews": 22,
+   "opportunityScore": 14,
    "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 20,
-     "share": 27,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "This year is the worst it won't let you login you have to now pay for dimple messages",
-      "constant money grabbing spam, even with optional notifications turned off, the apps just beg for money through messages, which you cant filter"
-     ]
-    },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 8,
-     "share": 11,
+     "mentions": 6,
+     "share": 27,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "it was bad I cond not log in to it",
-      "This year is the worst it won't let you login you have to now pay for dimple messages"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 6,
-     "share": 8,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "Dear ClassDojo: when I always like play then when I go up it's just going down even if it's literally perfect and I would like penguins cats and more animals that can walk and in Ramadan design and eid design when they come",
-      "its ok but the new update is just trash. Whenever I scroll, it sorta glitches and messes up wherever i am. Adding tutors and design is also pretty bad. It was better before when it was simpler."
-     ]
-    },
-    {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 5,
-     "share": 7,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "going down to 1 star. now it has me logged in, i get emails telling me about my kid, but somehow i need to reconnect to the class and indicate who i am. this is a useless app. super buggy and glitchey. slow and unresponsive every time you use the app.",
-      "constant money grabbing spam, even with optional notifications turned off, the apps just beg for money through messages, which you cant filter"
+      "App forces you to login and give email info in order to do more than 10 a day not worth it. AVOID.",
+      "This isn't free at a all. 'Free\" but wants access to my phone number, email, and Google Account? whoever designed this doesn't have the proper command of English to create an app. Its more like an early Beta."
      ]
     },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 5,
-     "share": 7,
+     "mentions": 2,
+     "share": 9,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": []
-    }
-   ],
-   "featureRequests": [
-    "need to reconnect to the class and indicate who i am",
-    "need a bhavey thing",
-    "should have to pay for something out child is in",
-    "needs to have the feature of showing or informing us that the teacher has SEEN the messages we sent",
-    "needs to be better on uploading pictures",
-    "would be better if I or parents could Pay for it monthly or weekly not only a year not every one can afford that",
-    "needs a deleted system ONE STAR 😔",
-    "needs additional guidance on the day"
-   ],
-   "pitch": "A Education app like ClassDojo, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; clean, simple interface that does one thing well."
-  },
-  {
-   "appId": "de.knowunity.app",
-   "title": "Knowunity: AI Study & Homework",
-   "developer": "Knowunity",
-   "icon": "https://play-lh.googleusercontent.com/NeHR1NWpXxXgN3y9nLZUeJu3HFL3OAD3pHg56xDD39eGZ9egECK1AaGHz3162L--Fn2TA4vNC7y3k1sT_2ffKQ",
-   "url": "https://play.google.com/store/apps/details?id=de.knowunity.app&hl=en&gl=us",
-   "rating": 4.77,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 19,
-   "opportunityScore": 17,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 6,
-     "share": 32,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "the \"pay to get\" is really difficult for students we don't have money",
-      "too much payment, and as a student, I don't have money of my own"
+      "Forces you to sign in after just a small handful of puzzles. That's worse than ads!"
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 2,
+     "share": 9,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Graphical glitches hurting my eyes. I can't do this for more than a few minutes"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
      "mentions": 1,
      "share": 5,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "it actually bad I don't want other people to see my account"
-     ]
+     "fix": "Keep the features users loved in the old version",
+     "quotes": []
+    },
+    {
+     "theme": "offline",
+     "label": "Needs internet / no offline mode",
+     "mentions": 1,
+     "share": 5,
+     "fix": "Full offline mode",
+     "quotes": []
     }
    ],
    "featureRequests": [],
-   "pitch": "A Education app like Knowunity: AI Study & Homework, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login."
+   "pitch": "A Education app like Oboe, but: works without an account, or simple one-tap login; few or no ads (or a one-time \"remove ads\" purchase); rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.lingtutor.language.learn",
@@ -1334,12 +1407,12 @@
    "developer": "MTD TECHNOLOGY COMPANY LIMITED",
    "icon": "https://play-lh.googleusercontent.com/lKJguDLvUgxjabMvLH7CbKATBaL42co2O3ibvxxFht2PKYtQhKF00wnMv-Xj_lKlNuPpSIkTtBV_2YkC_wwA",
    "url": "https://play.google.com/store/apps/details?id=com.lingtutor.language.learn&hl=en&gl=us",
-   "rating": 3.92,
+   "rating": 4.1,
    "installs": "100,000+",
    "free": true,
    "reviewsSampled": 5,
    "lowStarReviews": 0,
-   "opportunityScore": 2,
+   "opportunityScore": 1,
    "painPoints": [],
    "featureRequests": [],
    "pitch": "Not enough complaints found — users seem happy."
