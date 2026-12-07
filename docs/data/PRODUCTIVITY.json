@@ -1,6 +1,6 @@
 {
  "category": "PRODUCTIVITY",
- "generatedAt": "2026-11-30T15:44:00.282Z",
+ "generatedAt": "2026-12-07T15:42:26.579Z",
  "apps": [
   {
    "appId": "com.xfinity.digitalhome",
@@ -8,80 +8,161 @@
    "developer": "Comcast",
    "icon": "https://play-lh.googleusercontent.com/SIah4Awg5p7-zQmnKmmlFsMO5UX4A3tGX4pDHmzO9osI3Ozq6JUA1TgLzqN7zt8YwcC4wdbqWmtzX-QGHTJQ",
    "url": "https://play.google.com/store/apps/details?id=com.xfinity.digitalhome&hl=en&gl=us",
-   "rating": 3.85,
+   "rating": 3.86,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 232,
-   "opportunityScore": 120,
+   "lowStarReviews": 231,
+   "opportunityScore": 119,
    "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 45,
-     "share": 19,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "MY HSI I TERRIBLE I PAY FOR A GIG. GETTING FIBER!!!!",
-      "I am always having problems with. my xfinity my internet is always slow my TV is always glitching pay over $300 a month for this service not worth it TV alway having limited movies and keep playing same thing over and over"
-     ]
-    },
     {
      "theme": "offline",
      "label": "Needs internet / no offline mode",
-     "mentions": 41,
-     "share": 18,
+     "mentions": 49,
+     "share": 21,
      "fix": "Full offline mode",
      "quotes": [
-      "I am always having problems with. my xfinity my internet is always slow my TV is always glitching pay over $300 a month for this service not worth it TV alway having limited movies and keep playing same thing over and over",
-      "always glitching and when you least expect you see yourself down and disconnected from wifi/network"
+      "every time it rains I lose my internet service this is getting quite upsetting if I'm late paying my bill you'll cut me off the no consideration for the time is out",
+      "terrible app, terrible internet quality."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 47,
+     "share": 20,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "take money from whatever you paid from also can't get to shopping cart",
+      "no human contact. no service. can't connect by computer. you are all very very very very very willing to charge me full price for a service that doesn't work can you explain why I should be so thrilled with a service that sucks I'm just curious"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 39,
-     "share": 17,
+     "mentions": 37,
+     "share": 16,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "This app crashes all the time, and its really buggy. The lack of any in-person customer support is absolutely trash",
-      "I am always having problems with. my xfinity my internet is always slow my TV is always glitching pay over $300 a month for this service not worth it TV alway having limited movies and keep playing same thing over and over"
+      "no human contact. no service. can't connect by computer. you are all very very very very very willing to charge me full price for a service that doesn't work can you explain why I should be so thrilled with a service that sucks I'm just curious",
+      "Its crashing over and over i can't even pay my bill. And the doorbell isn't working properly."
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 35,
-     "share": 15,
+     "mentions": 33,
+     "share": 14,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "ABSOLUTELY THE WORST CUSTOMER SERVICE AND AN APP NOT COMPATIBLE WITH EVERY PHONE. ALSO, PRINT IN ID VERIFICATION IS SO SMAL IT'S NOT POSSIBLE TO READ! And... THE APP NEEDS AN UPDATE, BUT THE UPDATE ISN'T THERE!",
-      "app sucks since update. all of favorite channels aren't there. show up on roku but not on mobile. liked it better before update"
+      "constantly have to update every time I try to go into it",
+      "not reliable. and the account info doesn't stay updated. and is easily hacked into."
      ]
     },
     {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 27,
-     "share": 12,
-     "fix": "Fast, human support and a public roadmap",
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 20,
+     "share": 9,
+     "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "ABSOLUTELY THE WORST CUSTOMER SERVICE AND AN APP NOT COMPATIBLE WITH EVERY PHONE. ALSO, PRINT IN ID VERIFICATION IS SO SMAL IT'S NOT POSSIBLE TO READ! And... THE APP NEEDS AN UPDATE, BUT THE UPDATE ISN'T THERE!",
-      "no customer service. had to go into store for assistance"
+      "The main reason I got this app is so I can make payments online without quickly and easy anywhere however I have yet to be able to use this app to make a payment because it just locks me in a loop of verification. Don't waste your time.",
+      "not reliable. and the account info doesn't stay updated. and is easily hacked into."
      ]
     }
    ],
    "featureRequests": [
-    "NEEDS AN UPDATE, BUT THE UPDATE ISN'T THERE",
-    "I wish when u call Xfinity the reps would have more knowledge, there very nice , but more knowledge would really help resolve issues quicker",
-    "need to know about how they treat customers",
-    "need to do better Xfinity",
-    "need to include getting rid of the AI assistant that constantly tries to give inaccurate, incorrect, and often very poorly thought out answers",
-    "need after loosin old phone due to theft",
-    "need to be able to change the order of my cameras",
-    "need to uninstall app completely then install again just to get current status of your account or to wait 24 hours for it to update or catch up"
+    "need to update the app it wouldn't open 😡",
+    "should have access to benefits, but I have to be logged in as owner to have access",
+    "need to 2fa just to pay a bill",
+    "need an app to update my modem",
+    "needs to be streamlined and the support staff needs to be trained way, way better",
+    "need to be taken down",
+    "Needs to make service a more easier to set up and be accessible faster Wi-Fi speed for no change",
+    "NEEDS AN UPDATE, BUT THE UPDATE ISN'T THERE"
    ],
-   "pitch": "A Productivity app like Xfinity, but: generous free tier, fair one-time price instead of forced subscription; full offline mode; rock-solid stability as the #1 selling point."
+   "pitch": "A Productivity app like Xfinity, but: full offline mode; generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point."
+  },
+  {
+   "appId": "com.okta.android.auth",
+   "title": "Okta Verify",
+   "developer": "Okta Inc.",
+   "icon": "https://play-lh.googleusercontent.com/t1uQDLhvRlH2W31wglaIkyRujsngFFW6YGUTGDQhUmgIiqjKyF5IA6E8Y1J6Yw_HqScT5hwiJhO-F5MnyeNdaw",
+   "url": "https://play.google.com/store/apps/details?id=com.okta.android.auth&hl=en&gl=us",
+   "rating": 4,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 225,
+   "opportunityScore": 105,
+   "painPoints": [
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 54,
+     "share": 24,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "Doesn't work. I can't even create an account. I hate it.",
+      "This is such an annoying app. Got a new phone and it won't even let me log in, just takes me to the same screen over and over again. Not practical even before it kicked me out of the app. Very frustrating to use and I would not recommend."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 31,
+     "share": 14,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Doesn't work, the code always expires and you run around the same loop without getting anywhere.",
+      "Doesn't work. I can't even create an account. I hate it."
+     ]
+    },
+    {
+     "theme": "notifications",
+     "label": "Spammy notifications",
+     "mentions": 15,
+     "share": 7,
+     "fix": "Quiet by default, fully controllable notifications",
+     "quotes": [
+      "when I approve to push notification it always decline I don't know why. I have been facing this issue very long time",
+      "this has to be one of the dumbest apps ever. how am I supposed to use a notification inside of okta verify, to sign in to my account with okta verify?"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 14,
+     "share": 6,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "garbage application, very annoying",
+      "This is such an annoying app. Got a new phone and it won't even let me log in, just takes me to the same screen over and over again. Not practical even before it kicked me out of the app. Very frustrating to use and I would not recommend."
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 9,
+     "share": 4,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "lakas maka consumption ng battery",
+      "complicated to get to work when loading. this isnt the option i would go with for security to avoid frustrations with customers."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "WHY cant i do this on my laptop",
+    "need to install an app just to connect to a website",
+    "why isn't push phone not an option and the single option available is email",
+    "need to sign in to my MHS Genesis account",
+    "need to do their job instead of making retired veterans lives miserable",
+    "I wish it was more like Authy or the Google one that work WITHOUT signal so I could actually do my job",
+    "need to verify my sign in I cannot type any of the numbers, or anything on the screen",
+    "needs to be dispose of"
+   ],
+   "pitch": "A Productivity app like Okta Verify, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; quiet by default, fully controllable notifications."
   },
   {
    "appId": "com.hp.printercontrol",
@@ -93,36 +174,36 @@
    "installs": "100,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 198,
-   "opportunityScore": 95,
+   "lowStarReviews": 194,
+   "opportunityScore": 94,
    "painPoints": [
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 23,
-     "share": 12,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "App freezes on loading instead of printing pictures. Absolutely awful app",
-      "half of time it's not working. takes ages to load, long waiting times when it's working, but what to expect from HP. you used to be cool HP, what happened?"
-     ]
-    },
     {
      "theme": "offline",
      "label": "Needs internet / no offline mode",
-     "mentions": 21,
+     "mentions": 22,
      "share": 11,
      "fix": "Full offline mode",
      "quotes": [
-      "Absolutely horrendous. Its 2026, how come connecting to a wifi is still a challenging task? Your application sends me on an unresolvable loop with no option to exit.",
-      "always have connection issues and very slow"
+      "horrible time getting my HP 4100 printer connected to my internet.",
+      "Due to little choice on the market I've been stuck with the HP for printers for many years. but whether it was connected via cable or wireless there are always connection issues"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 22,
+     "share": 11,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Doesn't work. The app never loads and makes it an absolute pain to use.",
+      "doesn't work, don't waste your time with HP"
      ]
     },
     {
      "theme": "performance",
      "label": "Slow / heavy / battery drain",
-     "mentions": 17,
-     "share": 9,
+     "mentions": 13,
+     "share": 7,
      "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
       "App loads too slow. It's trashy. What takes a few minutes of printing takes me an hour.",
@@ -130,38 +211,35 @@
      ]
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 13,
-     "share": 7,
-     "fix": "Keep the features users loved in the old version",
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 10,
+     "share": 5,
+     "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Worst HP update. Better HP Smart",
-      "half of time it's not working. takes ages to load, long waiting times when it's working, but what to expect from HP. you used to be cool HP, what happened?"
+      "I find this app a terrible install on My HP Desktop. Will not load my printer and can't sign out of my account on that app.",
+      "I am unable to print password protected PDF (aadhaar) from my android phone from HP app then what is the use of purchaseing a printer for home that make no sence if this topic hit social media their my be sales of HP printer may come down"
      ]
     },
     {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
+     "theme": "updates",
+     "label": "New update made it worse",
      "mentions": 10,
      "share": 5,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "greedy & gross. had to move to a subscription to print.",
-      "atrocious adware with constant popups asking you for money. Unfortunately you have to use it"
+      "what terrible company. mandatory updates brick my printer so I have to buy another. never from HP. ever again. good luck with your business model",
+      "Worst HP update. Better HP Smart"
      ]
     }
    ],
    "featureRequests": [
+    "need to download an app to \"Scan to Email\" from my own printer",
     "need an app for a printer, and I shouldn't be bombarded with advertisements when using said app to use my printer",
     "NEED an app to operate a printer",
-    "I wish I could give the app a rating of 0",
-    "need to uninstall the app and redo everything but this shouldn't be how this app operates at all and I'm frustrated by this",
-    "should allow users to freely resize and stretch pictures when printing photos",
-    "need to get advertised too for your printers and your ink constantly",
-    "need to get these bugs fixed"
+    "I wish I could give the app a rating of 0"
    ],
-   "pitch": "A Productivity app like HP, but: rock-solid stability as the #1 selling point; full offline mode; lightweight, fast app that works on cheap phones."
+   "pitch": "A Productivity app like HP, but: full offline mode; rock-solid stability as the #1 selling point; lightweight, fast app that works on cheap phones."
   },
   {
    "appId": "com.google.android.apps.subscriptions.red",
@@ -173,69 +251,70 @@
    "installs": "1,000,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 103,
-   "opportunityScore": 81,
+   "lowStarReviews": 128,
+   "opportunityScore": 89,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 37,
-     "share": 36,
+     "mentions": 51,
+     "share": 40,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "Paid for AI pro. Antigravity showed me having it, didn't let me use it. Ended up refunding and going back to ChatGPT pro.",
-      "honestly speaking why is it that my free student subscription was refunded, for what reason...that is all that l want to know"
+      "I will not have my account held to ransom because you think its a good idea i should pay a monthly subscription get back in your bunker and stay there you bums",
+      "too expensive for the little it provides."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 16,
-     "share": 16,
+     "mentions": 19,
+     "share": 15,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "google i hope your not minipulating the publics accounts so ghe burn thru their storage. ill get a seat in front of congress wstch",
-      "I made payment on 25/11/2026 why is my account on hold cannot access more storage"
+      "I will not have my account held to ransom because you think its a good idea i should pay a monthly subscription get back in your bunker and stay there you bums",
+      "didn't give permission to take out of my checking account!!"
      ]
     },
     {
      "theme": "performance",
      "label": "Slow / heavy / battery drain",
-     "mentions": 13,
+     "mentions": 16,
      "share": 13,
      "fix": "Lightweight, fast app that works on cheap phones",
      "quotes": [
-      "google i hope your not minipulating the publics accounts so ghe burn thru their storage. ill get a seat in front of congress wstch",
-      "I made payment on 25/11/2026 why is my account on hold cannot access more storage"
+      "I am not entirely sure what I am getting with this as my phone is still telling me that i have not got enough storage to back up my photos...That was the only reason I got this subscription.",
+      "Extremely frustrated. I feel scammed. I’m desperately unhappy with the way I’m billed for terrible product and impossible to contact Google to get information on how to manage storage. Google is milking me shamelessly"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 7,
-     "share": 7,
+     "mentions": 12,
+     "share": 9,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "While its a alright cloud service, privacy issues, along with this just being an advertisement by default on pixel phones makes me not love this.",
-      "Currency exchange rate scam trying to get a plan"
+      "didn't give permission to take out of my checking account!!",
+      "I never signed up for this service but got a charge on my credit card. No notification prior to the charge and no way to ask anyone about it! This is a SCAM!!"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 5,
-     "share": 5,
+     "mentions": 10,
+     "share": 8,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Absolute garbage customer service... waisted 3 hrs of my day and got nowhere, just sent in circles."
+      "Subscriptions are a hot mess. If you are on AI Pro you cannot upgrade or purchase YouTube Premium separately - you are forced on the lite tier. Support told me to create a new account and have a separate subscription 😞",
+      "Extremely frustrated. I feel scammed. I’m desperately unhappy with the way I’m billed for terrible product and impossible to contact Google to get information on how to manage storage. Google is milking me shamelessly"
      ]
     }
    ],
    "featureRequests": [
-    "need any additional information",
+    "need to delete certain ones is a blooming nightmare",
+    "would be awesome",
     "need more storage,just a waiste of 19",
-    "Please add bKash for Bangladesh",
-    "need to clear away files but won't let me trash the ones we both know need to go"
+    "Please add bKash for Bangladesh"
    ],
    "pitch": "A Productivity app like Google One, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; lightweight, fast app that works on cheap phones."
   },
@@ -245,44 +324,55 @@
    "developer": "Utility Apps Home",
    "icon": "https://play-lh.googleusercontent.com/H-wlWWzGUh4WwunfCJ_ZQuI6AnY6wThH5i_7pUuuxamwG9EJf9QQ8TT_LR_11yWJEuyT_rchwvfy73HmZ_L0Aw",
    "url": "https://play.google.com/store/apps/details?id=com.eet.settings.launcher&hl=en&gl=us",
-   "rating": 4.21,
+   "rating": 4.11,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 190,
-   "opportunityScore": 67,
+   "lowStarReviews": 187,
+   "opportunityScore": 73,
    "painPoints": [
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 12,
-     "share": 6,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "BAD I can't even get local weather. way to complicated",
-      "I never use the PDF viewer. Why did I have to install it?? Also, I turn off Notifications, since it is annoying!"
-     ]
-    },
-    {
-     "theme": "ads",
-     "label": "Too many ads",
      "mentions": 9,
      "share": 5,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "I clicked on an ad that looked too much like an actual Google product... im here changing all my info now",
-      "it is horrible, it stiinks, can't stand all the ads. I don't care for any of this stuff new on my phone."
+      "To uninstall, scroll down from top of phone to access settings > go to Apps > Default Apps > Home App. you'll want to change to One UI Home or Pixel Launcher",
+      "Garbage app. Used false tags to show up when searching for unrelated apps. Replaced my whole UI and filled my phone with ads."
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 5,
-     "share": 3,
+     "mentions": 8,
+     "share": 4,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "if I could give this 0 stars I would. somehow got onto my phone without permission, changed everything on my phon, and riddled my phone with ads. what a piece of garbage.",
-      "This is a despicable invasion of my privacy! How DARE take over my phone without permissions. Any place I can leave a bad review I WILL!!! I thought I would have to reset my phone to factory settings!!"
+      "this is just adware meant to scam you",
+      "This is the worst garbage I ever had to put up with. And even now, I feel like I've fallen for some sort of \"rip-off\" scam."
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 5,
+     "share": 3,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "Malware. No idea how this garbage got on my phone, but it tried to take over my email and some other things. The ads are the least of the problems. Straightup malware. I wonder how many people get passwords and accounts stolen.",
+      "Garbage app. Used false tags to show up when searching for unrelated apps. Replaced my whole UI and filled my phone with ads."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 5,
+     "share": 3,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "It's easier for me to rate this lousy service, then it is to pay my rent !",
+      "told me to enter my card info to register but it is 100% free but charged my card $28 and now I have to try to dispute it"
      ]
     },
     {
@@ -292,27 +382,54 @@
      "share": 2,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "updated app 'changed\" my personal home page -plus- moved areas within one's own setting> making it a stressful event to locate 😞",
-      "I don't upstand this update to me it is very confusing no one to help me I want go back to the old way"
+      "sucks! is probably used to illegally get in your data. won't let me uninstall.",
+      "took over every app on phone, just to update my documents reader app"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to be removed",
+    "I wish they would give instruction to fully uninstall and restore back to before this was installed"
+   ],
+   "pitch": "A Productivity app like Settings Home, but: clean, simple interface that does one thing well; privacy-first: minimal permissions, no tracking, works offline; few or no ads (or a one-time \"remove ads\" purchase)."
+  },
+  {
+   "appId": "iq.gov.ur.mubadarat",
+   "title": "مبادرة وطن",
+   "developer": "Prime Minister Office",
+   "icon": "https://play-lh.googleusercontent.com/3OkAm6YoTf77IV1c8es1oANLpP8mWZVjBddYutrH7zRUAeRNXQP-D1eq7HGlMfksuGPVEPeWFJzsAfMsf_eweQ",
+   "url": "https://play.google.com/store/apps/details?id=iq.gov.ur.mubadarat&hl=en&gl=us",
+   "rating": 3.44,
+   "installs": "1,000,000+",
+   "free": true,
+   "reviewsSampled": 56,
+   "lowStarReviews": 39,
+   "opportunityScore": 71,
+   "painPoints": [
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 3,
+     "share": 8,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "حلوا مشكلة no supported application for this nfc tag",
+      "not supported applications nfc tags عند الوصول الى قراءة ال nfc مع العلم شغال فية مشكلة ارجو اصلاحها"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 4,
-     "share": 2,
+     "mentions": 2,
+     "share": 5,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "This app replaced my display pages w/some stuff I never use; now I'm looking for a way to back track to my original displays. I discovered Chrome app doesn't work w/ 'extensions' & am totally annoyed.",
-      "It doesn't work. I can't open it."
+      "a lot of errors in nfc reading step"
      ]
     }
    ],
-   "featureRequests": [
-    "need to uninstall this trash",
-    "need to uninstall this app it replace all my apps and It's very confusing"
-   ],
-   "pitch": "A Productivity app like Settings Home, but: clean, simple interface that does one thing well; few or no ads (or a one-time \"remove ads\" purchase); privacy-first: minimal permissions, no tracking, works offline."
+   "featureRequests": [],
+   "pitch": "A Productivity app like مبادرة وطن, but: fast, human support and a public roadmap; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.wake.box.ryan",
@@ -320,12 +437,12 @@
    "developer": "BLYTHEWOOD NY LLC",
    "icon": "https://play-lh.googleusercontent.com/yMHZppNDXIR5pYy_6uZN55QkE8aOhgAhc624wiIgXMwvXIVZ4Wh3NzHh6o11hETTPfe5PYwTCRvU8AwFD69ey_8",
    "url": "https://play.google.com/store/apps/details?id=com.wake.box.ryan&hl=en&gl=us",
-   "rating": 4.11,
+   "rating": 4.01,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 132,
-   "opportunityScore": 61,
+   "lowStarReviews": 135,
+   "opportunityScore": 68,
    "painPoints": [
     {
      "theme": "privacy",
@@ -341,7 +458,7 @@
     {
      "theme": "notifications",
      "label": "Spammy notifications",
-     "mentions": 14,
+     "mentions": 15,
      "share": 11,
      "fix": "Quiet by default, fully controllable notifications",
      "quotes": [
@@ -352,8 +469,8 @@
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 10,
-     "share": 8,
+     "mentions": 9,
+     "share": 7,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
       "I got an ad I could even close.",
@@ -400,133 +517,71 @@
    "installs": "500,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 119,
-   "opportunityScore": 54,
+   "lowStarReviews": 100,
+   "opportunityScore": 50,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 29,
-     "share": 24,
+     "mentions": 23,
+     "share": 23,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "Worst app doesn't work waste of money.",
-      "very glitchy, sometimes crashes, many features require paid account accessing"
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 10,
-     "share": 8,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "latest update with Ai features is very bad the app was simple and fast and no files lost like now",
-      "the last update has problems with the sincronization off changes with Google drive. Please fix it again"
+      "it's only used for premium membership members🥲",
+      "no longer just opens pdfs. keeps asking for free trials, ai and other stuff i don't need."
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 9,
+     "mentions": 8,
      "share": 8,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "it would make my phone freeze up and I would have to reboot my phone this happened the number of times I finally deleted the app",
-      "Worst app doesn't work waste of money."
+      "Refuses to start keeps crashing",
+      "DOK ERROR BANYAK KALI PASAIPA???? BUANG MASA AKU JE NAK KENA 3 KALI ISI!!! DAHLA ADA 5 PAGES KENA ISI SERABUT!!!!"
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 6,
-     "share": 5,
-     "fix": "Works without an account, or simple one-tap login",
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 8,
+     "share": 8,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "very glitchy, sometimes crashes, many features require paid account accessing",
-      "It's pathetic. First you have to register into the account with so many steps and then you finally know for just making one pdf they need 2k. what a waste of time"
+      "app is garbage. everytime a pop up appears has a trick button and opens up tiktok. annoying as phuk!",
+      "Spamming ads. Terrible. Do not recommend."
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
      "mentions": 6,
-     "share": 5,
+     "share": 6,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "Too complicated and too many adds.",
-      "The only reason to not move back to adobe is that annoying tag \"contains ads\" please remove the tag, ads are really unwanted and and only reason for me to not opt it"
+      "app is garbage. everytime a pop up appears has a trick button and opens up tiktok. annoying as phuk!",
+      "It's so annoying when suddenly the app says \"this document can't be saved\" and everything deleted, and you have to work again from zero"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 4,
+     "share": 4,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "This sounds and looks difficult to get a form on adobe. I have no idea where all these buttons are. Then I need to rename the form then make a password. I co fused.",
+      "very glitchy, sometimes crashes, many features require paid account accessing"
      ]
     }
    ],
    "featureRequests": [
-    "need to cancel my plan but there is no cancel button",
-    "need to be constantly running",
-    "need AI nonsense",
-    "need a subscription to do anything"
+    "need to rename the form then make a password",
+    "should have clear options with other settings to print item",
+    "needs to be fixed"
    ],
-   "pitch": "A Productivity app like Acrobat Reader: PDF Converter, but: generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version; rock-solid stability as the #1 selling point."
-  },
-  {
-   "appId": "com.google.android.apps.bard",
-   "title": "Google Gemini",
-   "developer": "Google LLC",
-   "icon": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
-   "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=us",
-   "rating": 4.56,
-   "installs": "1,000,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 49,
-   "opportunityScore": 38,
-   "painPoints": [
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 2,
-     "share": 4,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "app is not opening and just crashing as soon as i open, please fix OPPO A5x 5G"
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "Why am I unable to update this app?"
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": []
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": []
-    },
-    {
-     "theme": "audio",
-     "label": "No audio / bad pronunciation",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Native-speaker audio for every letter, word and sentence",
-     "quotes": []
-    }
-   ],
-   "featureRequests": [],
-   "pitch": "A Productivity app like Google Gemini, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; generous free tier, fair one-time price instead of forced subscription."
+   "pitch": "A Productivity app like Acrobat Reader: PDF Converter, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; few or no ads (or a one-time \"remove ads\" purchase)."
   },
   {
    "appId": "com.notes.todolist.notebook.checklist.notepad.android",
@@ -534,214 +589,143 @@
    "developer": "AtomApplications",
    "icon": "https://play-lh.googleusercontent.com/dfxXWUDA8IAkeQFbekN6gih5moykiV1Zf3lUUv4_a6yTQGBfp4x6JK2WGC7pNlbdI-mUrNoC0IfFBxpohMryqRo",
    "url": "https://play.google.com/store/apps/details?id=com.notes.todolist.notebook.checklist.notepad.android&hl=en&gl=us",
-   "rating": 4.4,
+   "rating": 4.38,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 76,
-   "opportunityScore": 36,
+   "lowStarReviews": 90,
+   "opportunityScore": 39,
    "painPoints": [
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 10,
-     "share": 13,
+     "mentions": 11,
+     "share": 12,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "love that i can keep track of my random ideas in one place. let's you organize your notes. some minor bugs. also ads. as well as when you open your phone it makes you pick the notes app to launch the web",
-      "too many ads which interrupt usage. Thus unable to use the app."
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "virus, changed the UI of my phone completely, made it to where I couldn't delete the app or revert my UI, deleted my playstore too, I was able to fix my phone thank God but THIS APP IS FAKE",
-      "Wants me to make it's program my default launcher. This always ends badly with me never being able to control my phone the way I want to until I delete the invasive app. No thank you. Deleted."
+      "sells ads all the time everywhere",
+      "love that i can keep track of my random ideas in one place. let's you organize your notes. some minor bugs. also ads. as well as when you open your phone it makes you pick the notes app to launch the web"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 4,
-     "share": 5,
+     "mentions": 6,
+     "share": 7,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "virus, changed the UI of my phone completely, made it to where I couldn't delete the app or revert my UI, deleted my playstore too, I was able to fix my phone thank God but THIS APP IS FAKE",
-      "didn't appreciate the forced removal of one ui with its own flavor of how it wants my android to look, gone!"
+      "could not get it to work very confusing app put0 one note in and came back it was gone where I don't know i wouldn't waste your time",
+      "it rarely opens out properly which is really annoying. it acts like it's opening says loading and then nothing happens I can do this several times and nothing happens. so I'm going to uninstall it. use the notes that came with my Samsung."
      ]
     },
     {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "theme": "dataLoss",
+     "label": "Lost data / sync issues",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Reliable local storage + easy backup/export",
      "quotes": [
-      "why does a notes app need to be my home app and have permissions to notifications?",
-      "It changesmd the layout of my phone without permission, changed my icons and moved them around."
+      "could not get it to work very confusing app put0 one note in and came back it was gone where I don't know i wouldn't waste your time",
+      "virus, changed the UI of my phone completely, made it to where I couldn't delete the app or revert my UI, deleted my playstore too, I was able to fix my phone thank God but THIS APP IS FAKE"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 4,
-     "share": 5,
+     "mentions": 5,
+     "share": 6,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
       "bad experiencd inappropriate ads phone glitches",
       "do NOT install this app!! if I could I would rate this app with a big fat 0% it changed my home screen.. and crashed my other apps!! 😡😡😡😡 this app should be removed from play store!!"
      ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 4,
+     "share": 4,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "why does a notes app need to be my home app and have permissions to notifications?",
+      "It changesmd the layout of my phone without permission, changed my icons and moved them around."
+     ]
     }
    ],
    "featureRequests": [
+    "need a little bit of improvement ( did not tell me a way to change it back to normal ) please try to fix it fastest You can",
     "need to be my home app and have permissions to notifications",
     "why can't you just do something RIGHT for a change",
     "needs to be retained to begin with",
     "need a notepad, not something that wants to take over my device"
    ],
-   "pitch": "A Productivity app like Notes, Notepad, To Do Launcher, but: few or no ads (or a one-time \"remove ads\" purchase); reliable local storage + easy backup/export; clean, simple interface that does one thing well."
+   "pitch": "A Productivity app like Notes, Notepad, To Do Launcher, but: few or no ads (or a one-time \"remove ads\" purchase); clean, simple interface that does one thing well; reliable local storage + easy backup/export."
   },
   {
-   "appId": "com.anthropic.claude",
-   "title": "Claude by Anthropic",
-   "developer": "Anthropic PBC",
-   "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
-   "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
-   "rating": 4.56,
-   "installs": "50,000,000+",
+   "appId": "com.google.android.apps.bard",
+   "title": "Google Gemini",
+   "developer": "Google LLC",
+   "icon": "https://play-lh.googleusercontent.com/C64IqPWyFoCZzXVxXVl0Y6mliiNlG_sZJsqul-SBvk9ZL0wJHlU0Eho2wvsBHhho0FT5XQtH55RVGerIwXF_MA",
+   "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en&gl=us",
+   "rating": 4.58,
+   "installs": "1,000,000,000+",
    "free": true,
    "reviewsSampled": 300,
    "lowStarReviews": 56,
-   "opportunityScore": 34,
+   "opportunityScore": 38,
    "painPoints": [
     {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 9,
-     "share": 16,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 3,
+     "share": 5,
+     "fix": "Content checked by native speakers",
      "quotes": [
-      "garbage. huge restrictions. no free trial. but works well and probably the best AI service so far",
-      "At least one query a day should be made free. Asks for subscription every time."
+      "it makes many mistakes while generating an image",
+      "worst possible AI tool ever exist.. don't even think a bit to provide a wrong answer and just spending crores over advertisement. spend it in proper ways as you need A LOT OF IMPROVEMENT."
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 9,
-     "share": 16,
-     "fix": "Works without an account, or simple one-tap login",
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Native-speaker audio for every letter, word and sentence",
      "quotes": [
-      "cannot login in app open browser option aata hai.",
-      "The app lliterally, an unusual activity spam you get banned for no reason, and then they demand age verification—it’s incredibly frustrating"
+      "Constantly listens and responds without even being prompted. Deactivate this immediately!"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 3,
-     "share": 5,
+     "mentions": 2,
+     "share": 4,
      "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": []
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "Cute attempt, but as an assistant on your phone it lacks severely by simply not working hands free, everything it does, works just as well from the website."
+      "intrusive and unwanted, and more annoying than Clippy - at least you could remove Clippy!"
      ]
     },
     {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 2,
-     "share": 4,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "The app lliterally, an unusual activity spam you get banned for no reason, and then they demand age verification—it’s incredibly frustrating"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 2,
-     "share": 4,
-     "fix": "Fast, human support and a public roadmap",
+     "theme": "depth",
+     "label": "Too basic / not enough lessons",
+     "mentions": 1,
+     "share": 2,
+     "fix": "A full path from letters to real conversations",
      "quotes": []
     }
    ],
    "featureRequests": [
-    "need to share my national ID and full face until my subscription was already charged"
+    "need A LOT OF IMPROVEMENT"
    ],
-   "pitch": "A Productivity app like Claude by Anthropic, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; rock-solid stability as the #1 selling point."
-  },
-  {
-   "appId": "com.facebook.stella",
-   "title": "Meta AI",
-   "developer": "Meta Platforms, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/o3R5N2Pz3oLVfMCbDWhAWA1WNUxewxwhRgLJUCHVR3QQA57oWXt6Yw5lYN-Huj0ZYxLZ3_7ZwcnvmbfDiv4q",
-   "url": "https://play.google.com/store/apps/details?id=com.facebook.stella&hl=en&gl=us",
-   "rating": 4.6,
-   "installs": "100,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 63,
-   "opportunityScore": 34,
-   "painPoints": [
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 2,
-     "share": 3,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "meta ai is scamer i don't wanna in my all social account meta ai scam my personal details after it taking my account and without any reason desebled my account I suggest it's totally worng"
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 2,
-     "share": 3,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "I think the worst llm... can't even hold memory of one chat 🤣🤣🤣"
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 2,
-     "share": 3,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "i rate 1 star, i wasted my credits for an ai video creator that doesnt following instructions in making a video. i pay it right but their ai doesnt make it right. it keeps on making error and making mismatch facial image."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "too many issues with with charging glasses. one gets fixed and other one comes up immediately and the support is terrible"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": [
-      "meta ai is scamer i don't wanna in my all social account meta ai scam my personal details after it taking my account and without any reason desebled my account I suggest it's totally worng"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "I wish i could still observe My former chat in the app 24 hours at least"
-   ],
-   "pitch": "A Productivity app like Meta AI, but: works without an account, or simple one-tap login; lightweight, fast app that works on cheap phones; generous free tier, fair one-time price instead of forced subscription."
+   "pitch": "A Productivity app like Google Gemini, but: content checked by native speakers; native-speaker audio for every letter, word and sentence; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.google.android.apps.docs.editors.docs",
@@ -753,215 +737,220 @@
    "installs": "1,000,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 57,
-   "opportunityScore": 30,
+   "lowStarReviews": 67,
+   "opportunityScore": 32,
    "painPoints": [
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 5,
-     "share": 9,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "Doesn't work offline. Tried to create a doc while offline, and it wouldn't allow me. That's a deal breaker. I just want to save files locally.",
-      "doesn't work as well as I thought it was"
-     ]
-    },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 2,
-     "share": 4,
+     "mentions": 4,
+     "share": 6,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "This app has given me so much trouble with not letting me into my own work. The newest update made the undo button very annoying to use as well so this review loses a star."
+      "It tells me it is using an unsupported browser and I need to update it but I have the current version.",
+      "Now it is struggling to maintain the updates. Sometimes my edited is getting vanished, sometimes it is going down, sometimes it is going up."
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 2,
-     "share": 4,
+     "mentions": 4,
+     "share": 6,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "This app has given me so much trouble with not letting me into my own work. The newest update made the undo button very annoying to use as well so this review loses a star."
+      "Too annoying for having to uninstall and reinstall the app just to fix the problem that won't let me edit a file I own, despite being the owner and sign in on the right account.",
+      "it keeps bugging on android. The app malfunctions and then it shuts down. I can't even edit my documents on my phone. it's really annoying"
      ]
     },
-    {
-     "theme": "offline",
-     "label": "Needs internet / no offline mode",
-     "mentions": 2,
-     "share": 4,
-     "fix": "Full offline mode",
-     "quotes": [
-      "Doesn't work offline. Tried to create a doc while offline, and it wouldn't allow me. That's a deal breaker. I just want to save files locally.",
-      "unable to open notes at this time. (made available offline) workaround making a copy and then deleted one that won't work reply to Google: I check my cell data- full bars, reset it, and cleared app cache to no avail"
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "scrolling so slow for years now, yet no fix Edit: clearing cache/data does not work. The last version I with good scroll is v1.24.172."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to be subscribed to enjoy such basic features",
-    "Please add a simple toggle in the settings to disable or hide the fast-scroll slider",
-    "would be great if there are features from the desktop app",
-    "need to copy/paste the whole thing in order to continue writing"
-   ],
-   "pitch": "A Productivity app like Google Docs, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; clean, simple interface that does one thing well."
-  },
-  {
-   "appId": "com.microsoft.office.excel",
-   "title": "Microsoft Excel: Spreadsheets",
-   "developer": "Microsoft Corporation",
-   "icon": "https://play-lh.googleusercontent.com/yycGmvRqYttLxLsu_2mMo17jb5KVfrSSj0W67w5nN6QcOn30HIxQ7DBwdNVtbTRTFCQNd5vNyd-bgeGfmiSS",
-   "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en&gl=us",
-   "rating": 4.78,
-   "installs": "1,000,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 58,
-   "opportunityScore": 26,
-   "painPoints": [
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 7,
-     "share": 12,
+     "mentions": 4,
+     "share": 6,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "Ever since the last update I have to sign out and sign back in every time I open a spreadsheet. error says Can't Upload. Extremely frustrating. I store and open my spreadsheets from MS One Drive on a Samsung galaxy z fold 5 running android version 17.",
-      "This app is very important to me in my device so if it is not working it's a very big problem. please reconsider it"
+      "very glitchy will freeze files your working on if not connected to wifi",
+      "Crashes CONSTANTLY! I have a Google pixel phone using Google Docs, but it regularly won't open docs or crashes every time I open it until I reinstall it. such a garbage company!"
      ]
     },
     {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 5,
-     "share": 9,
-     "fix": "Keep the features users loved in the old version",
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 2,
+     "share": 3,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "Ever since the last update I have to sign out and sign back in every time I open a spreadsheet. error says Can't Upload. Extremely frustrating. I store and open my spreadsheets from MS One Drive on a Samsung galaxy z fold 5 running android version 17.",
-      "Go with Google ecosystem. yup...another update just bricked my device. This isnt the 1rst time."
+      "scrapes your work to use for their ai without consent. constantly pushes and forces ai features. switching to ellipsus! i'd give zero stars if i could. google is all basically spyware too."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 4,
-     "share": 7,
+     "mentions": 2,
+     "share": 3,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "I want to sign in with my hotmail, but it keeps sending a code to my yahoo, so i cant access it 😭😭😭😭",
-      "waste its take to much time to create a account"
+      "Too annoying for having to uninstall and reinstall the app just to fix the problem that won't let me edit a file I own, despite being the owner and sign in on the right account."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "Please add this function",
+    "Please add character size 13 and, if possible, 13",
+    "I wish you add century gothic in fonts and let me adjust the pictures",
+    "need to update it but I have the current version",
+    "needs to be fixed asap"
+   ],
+   "pitch": "A Productivity app like Google Docs, but: keep the features users loved in the old version; clean, simple interface that does one thing well; rock-solid stability as the #1 selling point."
+  },
+  {
+   "appId": "com.facebook.stella",
+   "title": "Meta AI",
+   "developer": "Meta Platforms, Inc.",
+   "icon": "https://play-lh.googleusercontent.com/o3R5N2Pz3oLVfMCbDWhAWA1WNUxewxwhRgLJUCHVR3QQA57oWXt6Yw5lYN-Huj0ZYxLZ3_7ZwcnvmbfDiv4q",
+   "url": "https://play.google.com/store/apps/details?id=com.facebook.stella&hl=en&gl=us",
+   "rating": 4.6,
+   "installs": "100,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 48,
+   "opportunityScore": 32,
+   "painPoints": [
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "very slow and diplomatic to understand",
+      "new update keep crashing the meta ai app. please fix. my battery life has gone down since I updated my glasses as well"
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "it is not good I said it to speak in English, but it didn't listen to me ! I want to be rated it in ➖ ♾️. I asked a lot of times to change its command but , he said no 😡",
+      "can't generate lowrider images of the santísima muerte sounds racist"
      ]
     },
     {
      "theme": "dataLoss",
      "label": "Lost data / sync issues",
-     "mentions": 4,
-     "share": 7,
+     "mentions": 3,
+     "share": 6,
      "fix": "Reliable local storage + easy backup/export",
      "quotes": [
-      "Syncing fails. Constantly tells me to sign in. I sign in again and syncing eventually stops. Uninstalling and reinstalling fixes nothing.",
-      "low Performance, only stoppage syncing and not opening."
+      "i lost 5 accounts so far i will not use meta app Instagram Facebook from now on you lost a devoted user",
+      "great but all my voices are gone"
      ]
     },
     {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Clean, simple interface that does one thing well",
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "This is a terrible app. I even suspect it was intentionally designed this way to force users to buy a certain product. If I had a choice, I would never use this app."
+      "new update keep crashing the meta ai app. please fix. my battery life has gone down since I updated my glasses as well"
+     ]
+    },
+    {
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 1,
+     "share": 2,
+     "fix": "Content checked by native speakers",
+     "quotes": [
+      "it usually works, but the other day, it did something wrong with the talk back. it was speaking in an alien language."
      ]
     }
    ],
-   "featureRequests": [],
-   "pitch": "A Productivity app like Microsoft Excel: Spreadsheets, but: rock-solid stability as the #1 selling point; keep the features users loved in the old version; works without an account, or simple one-tap login."
+   "featureRequests": [
+    "needs an edit option where you can hold your message and edit it",
+    "need to give my birthday for raw app and not WhatsApp and why ad on this but not Whatapp one",
+    "need to improve in terms of face capturing"
+   ],
+   "pitch": "A Productivity app like Meta AI, but: lightweight, fast app that works on cheap phones; native-speaker audio for every letter, word and sentence; reliable local storage + easy backup/export."
   },
   {
-   "appId": "com.microsoft.office.word",
-   "title": "Microsoft Word: Edit Documents",
-   "developer": "Microsoft Corporation",
-   "icon": "https://play-lh.googleusercontent.com/UPPHK323_gvNZWTnmq_lgp_qrSXwdXI8aYNfqNF27MtuujT2YAytdueWIKncRh5YfNB_rfpCBfImzo95iYC1Fw",
-   "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.word&hl=en&gl=us",
-   "rating": 4.79,
-   "installs": "1,000,000,000+",
+   "appId": "com.anthropic.claude",
+   "title": "Claude by Anthropic",
+   "developer": "Anthropic PBC",
+   "icon": "https://play-lh.googleusercontent.com/YeFCFSW5LkBVdsEAL_fjzxDxTbhKz31j1uZUfDbSaCeM0t4Bi3SqyHTWzWsUsZnbwjofXhYajitG_gr2_B2xil8",
+   "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude&hl=en&gl=us",
+   "rating": 4.59,
+   "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 59,
-   "opportunityScore": 25,
+   "lowStarReviews": 46,
+   "opportunityScore": 31,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 9,
-     "share": 15,
+     "mentions": 8,
+     "share": 17,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Your app stinks. Doesn't let me sign in for some reason.",
-      "it's very terrible for Microsoft to ask you to signin to access a mobile app and make it almost impossible to signin."
+      "Extremely disappointed with the service. I paid 33,500 Naira for a subscription, only to be immediately locked out of my account. Despite going through successful verification, I still cannot access the service I paid for. Zero stars for this experience.",
+      "it's a good app but it's funny how its age rate is 12+ but in reality the app doesn't allow users under 18 to use the app and locks your account afterwards lol"
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
      "mentions": 7,
-     "share": 12,
+     "share": 15,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "I request for refund, but they refused lol.",
-      "I just wish I could go back to buying office when I wanted and I could use it for years without getting a new one. In other words, I'm tired of all these subscription based models"
+      "Extremely disappointed with the service. I paid 33,500 Naira for a subscription, only to be immediately locked out of my account. Despite going through successful verification, I still cannot access the service I paid for. Zero stars for this experience.",
+      "I have been using the paid version of Claude in my native language, Bangla, for the past 6 months, but since this morning I am unable to use it. What is the point of using the paid version if I cannot use my preferred language?"
      ]
     },
     {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 6,
-     "share": 10,
-     "fix": "Rock-solid stability as the #1 selling point",
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 5,
+     "share": 11,
+     "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "it doesn't work... always loading.. flash and load flash and load. not worth it",
-      "Trash code doesn't work signing up so many sweat uninstall"
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 4,
-     "share": 7,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "it doesn't work... always loading.. flash and load flash and load. not worth it",
-      "its data dependant sometimes gives you issues even saving on local storage . and opening files on device sometimes requires Internet. making it frustrating"
+      "The latest update destroyed the beautiful Claude UI, please fix.",
+      "Claude projects is unusuable as of the Dec 2026 update. refuses to look at previous chats for context. refuses most requests. fix it."
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 3,
-     "share": 5,
+     "mentions": 4,
+     "share": 9,
      "fix": "Fast, human support and a public roadmap",
+     "quotes": []
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 3,
+     "share": 7,
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "no longer support for Samsung tablet a6. greedysoft",
-      "poor customer services. doesn't provide the step by step to its user to whom having a problem to its subscription"
+      "The latest update destroyed the beautiful Claude UI, please fix.",
+      "its good and accurate. but sometimes their thinks a simple case in complicated ways. and sometimes if you try work using the agentics, their destroy their own .md."
      ]
     }
    ],
    "featureRequests": [
-    "need to share it",
-    "need to pass this activity by tomorrow but I genuinely cannot finish it because everything just keeps on glitching for idk what reason lol"
+    "Please add Persian (Farsi) as a supported interface language in the Claude app, including menus, buttons, and all settings screens",
+    "need more usage for free plans",
+    "need to study with Claude and create documents",
+    "needs to provide a human response and a way to complete verification",
+    "should have Claude for students under 18"
    ],
-   "pitch": "A Productivity app like Microsoft Word: Edit Documents, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point."
+   "pitch": "A Productivity app like Claude by Anthropic, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version."
   },
   {
    "appId": "com.duckduckgo.mobile.android",
@@ -973,146 +962,219 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 40,
-   "opportunityScore": 25,
+   "lowStarReviews": 56,
+   "opportunityScore": 27,
    "painPoints": [
-    {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 6,
-     "share": 15,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": [
-      "It would be nice if I could have a whole phone screen of what i'm reading, instead of a two inch box because they got their pop up above it.",
-      "horrible doesn't stop ads at all"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 6,
-     "share": 15,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "crahing since update 2 days ago. trying not to lose chats and it is a nightmare. should be better options to recover OUR own data. open new tab isnt bypassing the error, either did force stop, clear cache, restarting phone. everything is up to date.",
-      "Keeps crashing. Have to start 2-3 times to land on home page."
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 4,
-     "share": 10,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": []
-    },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 3,
-     "share": 8,
+     "mentions": 7,
+     "share": 13,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "after update, won't load web pages. non-stop problems. 'name not resolved', 'server not found' messages",
-      "crahing since update 2 days ago. trying not to lose chats and it is a nightmare. should be better options to recover OUR own data. open new tab isnt bypassing the error, either did force stop, clear cache, restarting phone. everything is up to date."
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 3,
-     "share": 8,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "no tab view like chrome, EXTREMELY slow, copying anything in the app doesn't copy it.",
-      "Buggy search engine it stop loading websites, video keyboard don't want out and searches stopped working sometimes too. Need go back page or history page if wanted go back the website. Also need confirmed button for clear all delete all tabs"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "would be nice if I could have a whole phone screen of what i'm reading, instead of a two inch box because they got their pop up above it",
-    "need an option to bypass and proceed not block access as it's only a health products site not insecure",
-    "need a notebook to write step-by-step notes"
-   ],
-   "pitch": "A Productivity app like DuckDuckGo, optional Duck.ai, but: few or no ads (or a one-time \"remove ads\" purchase); rock-solid stability as the #1 selling point; reliable local storage + easy backup/export."
-  },
-  {
-   "appId": "ai.x.grok.bot",
-   "title": "Grok Bot",
-   "developer": "SpaceX Super Intelligence",
-   "icon": "https://play-lh.googleusercontent.com/yQblC3CCrdtX-XRHUKXsKwEGGFOPTwBWkKr-XeBZiouALcVDdh6liKbxNstwllkyUUpb_0EkzkYtDI1mVx8Q",
-   "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot&hl=en&gl=us",
-   "rating": 4.72,
-   "installs": "1,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 94,
-   "opportunityScore": 24,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 41,
-     "share": 44,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "First screen in Grok Bot - Sign in. Second screen - a Paywall. And there's no going through. You cannot even try the product unless you pay.",
-      "It's good until you hit the pay wall then it costs more than the value it provides."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 17,
-     "share": 18,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "First screen in Grok Bot - Sign in. Second screen - a Paywall. And there's no going through. You cannot even try the product unless you pay.",
-      "This is garbage. I couldn’t even sign in."
+      "App stopped working completely after the most recent update version 5.306.0",
+      "Just updated, now all my AI chats are limited to just a couple of questions/responses and it blocks me from asking more. The previous version did not do this. Seems to happen in all the AI models..."
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 5,
-     "share": 5,
+     "mentions": 6,
+     "share": 11,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "z fold 8 not working, blank screen can't get around the app.",
-      "Does not properly sign in, and doesn't work."
+      "Ads everywhere and so many cookies that can't be deleted.......not working at all anymore",
+      "App stopped working completely after the most recent update version 5.306.0"
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 5,
+     "share": 9,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "why don't you add Ads and Banners More Powerfull 🤔🤔🤔...................,..................................... These shows on every website !!! not only Youtube but All websites 🔥🔥🔥",
+      "Ads everywhere and so many cookies that can't be deleted.......not working at all anymore"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
      "mentions": 4,
-     "share": 4,
+     "share": 7,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "thief. 4× more usage for 30 dollars that lasts about 20 minutes if you are trying to create something very creative. I'm not buying this. ain't no way. the other prices is scams to. this needs developing. your ai is trash",
-      "absolutely scam. They only try and force you on to a premium membership."
+      "Marginally less slow than Firefox Focus on my old phone. Good for privacy. EDIT: after one enters a query in the widget, one must . . reenter the query within the app. Dear me!",
+      "Overall, a browser that delivers the privacy that is promised. The devs do, however, sometimes seem intent on bloating it with lame gimmickry in a vain effort to chase the fad of the moment."
      ]
     },
     {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 3,
-     "share": 3,
-     "fix": "Fast, human support and a public roadmap",
+     "theme": "accuracy",
+     "label": "Wrong translations / mistakes",
+     "mentions": 4,
+     "share": 7,
+     "fix": "Content checked by native speakers",
      "quotes": [
-      "The lack of customer service and supportfm for this product is disappointing. Don't expect either with this product. I've been waiting over a month for them to unblock my email that happened because of bot's stupidity."
+      "why is there no fire when you delete a tab is there something wrong with the App"
      ]
     }
    ],
    "featureRequests": [
-    "need to offer a 7 day trial",
-    "needs another subscription besides my x subscription just to explore what it is",
-    "need to subscribe immediately",
-    "should have more free usage to see what you're going to be paying for",
-    "needs to be raised some atleast",
-    "need a free app with all the bells and whistles"
+    "need to shove AI down my throat",
+    "I wish there was a better way to transport a tab a large distance, mines teleport to where they were before if you move them a long distance",
+    "need another search app"
    ],
-   "pitch": "A Productivity app like Grok Bot, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; rock-solid stability as the #1 selling point."
+   "pitch": "A Productivity app like DuckDuckGo, optional Duck.ai, but: keep the features users loved in the old version; rock-solid stability as the #1 selling point; few or no ads (or a one-time \"remove ads\" purchase)."
+  },
+  {
+   "appId": "com.microsoft.office.word",
+   "title": "Microsoft Word: Edit Documents",
+   "developer": "Microsoft Corporation",
+   "icon": "https://play-lh.googleusercontent.com/UPPHK323_gvNZWTnmq_lgp_qrSXwdXI8aYNfqNF27MtuujT2YAytdueWIKncRh5YfNB_rfpCBfImzo95iYC1Fw",
+   "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.word&hl=en&gl=us",
+   "rating": 4.79,
+   "installs": "1,000,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 68,
+   "opportunityScore": 26,
+   "painPoints": [
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 10,
+     "share": 15,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "Just want to open a document, I don't want to have to, make and account, agree to a privacy shredding 50 page terms and conditions, just to open a file.",
+      "couldn't be used without sign in"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 7,
+     "share": 10,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "When I open the app on my phone it just keeps closing. I don't know what is happening. I can't edit my documents or build my portfolios because of this.",
+      "very bad app doesn't work shoes that I don't have this app"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 7,
+     "share": 10,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "paywall. at this point in society, word should be free.",
+      "I am currently a first-year student. Due to unexpected circumstances, my supposedly allowance was deducted due to the subscription. I am hoping to request a refund and receive a feedback."
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "Just want to open a document, I don't want to have to, make and account, agree to a privacy shredding 50 page terms and conditions, just to open a file.",
+      "requires sign in and forces permission to access all data"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 3,
+     "share": 4,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "Whatever you have done to this app which had a friendly UI... Every time you have to login and literally fails to most times.."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to save a copy first",
+    "need to give the app access to absolutely everything on your phone, log in and you can't even use the website anymore",
+    "needs to get better for mobile",
+    "need to *pay* for a bloody AI assistant that I will *never use*, otherwise I am SOL"
+   ],
+   "pitch": "A Productivity app like Microsoft Word: Edit Documents, but: works without an account, or simple one-tap login; rock-solid stability as the #1 selling point; generous free tier, fair one-time price instead of forced subscription."
+  },
+  {
+   "appId": "com.microsoft.office.excel",
+   "title": "Microsoft Excel: Spreadsheets",
+   "developer": "Microsoft Corporation",
+   "icon": "https://play-lh.googleusercontent.com/yycGmvRqYttLxLsu_2mMo17jb5KVfrSSj0W67w5nN6QcOn30HIxQ7DBwdNVtbTRTFCQNd5vNyd-bgeGfmiSS",
+   "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en&gl=us",
+   "rating": 4.78,
+   "installs": "1,000,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 51,
+   "opportunityScore": 25,
+   "painPoints": [
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "Won't open a csv file. Message about MS 365 Experience being applied. Then ,tells me privacy settings are being changed. This sucks!",
+      "Why does the app need permission to access, read, edit, and delete every file on my phone? This is a spread sheet app, be so for real."
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "HORRIBLE - like everything microsoft now... All their apps now are slower, way more laggy, far less responsive - just like everything that's being taken over by ai, it works worse now then it did even 6 months ago!!!"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "it can be difficult to navigate"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "The app is not working at all today.",
+      "complete waste application. it is a garbage app. this aap is not working at all. and make hang the device completely"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 2,
+     "share": 4,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "Scam and cannot unsubscribe. I don't even recall authorizing the subscription",
+      "You need to pay in order to edit"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need a simple spreadsheet for my Dr appointment physical therapy parking fee I taking way to long",
+    "need to pay in order to edit"
+   ],
+   "pitch": "A Productivity app like Microsoft Excel: Spreadsheets, but: privacy-first: minimal permissions, no tracking, works offline; lightweight, fast app that works on cheap phones; clean, simple interface that does one thing well."
   },
   {
    "appId": "com.openai.chatgpt",
@@ -1120,33 +1182,48 @@
    "developer": "OpenAI",
    "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4",
    "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt&hl=en&gl=us",
-   "rating": 4.78,
+   "rating": 4.79,
    "installs": "1,000,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 37,
+   "lowStarReviews": 38,
    "opportunityScore": 23,
    "painPoints": [
     {
-     "theme": "updates",
-     "label": "New update made it worse",
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
      "mentions": 2,
      "share": 5,
-     "fix": "Keep the features users loved in the old version",
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "stays stuck on the loading screen only after the new update"
+      "new ui for app is trash. like the old one was nice clean and easy to navigate. this one is pure stupid. fire your trash project manager and get go back to focusing on functionality."
      ]
     },
     {
-     "theme": "accuracy",
-     "label": "Wrong translations / mistakes",
-     "mentions": 2,
-     "share": 5,
-     "fix": "Content checked by native speakers",
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 1,
+     "share": 3,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "always do mistake in recreating a picture",
-      "stupid ahh chatgpt keeps mistaking like bro I told you 1 million times not to do that mistake"
+      "project chat not hide, it's appear in general chat section, it's a privacy issue."
      ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 1,
+     "share": 3,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": []
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 1,
+     "share": 3,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": []
     },
     {
      "theme": "pricing",
@@ -1154,92 +1231,88 @@
      "mentions": 1,
      "share": 3,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "waste of time. to creat 1 image asking 100 questions. I am cancelling my subscription and will tell my all friend to do same"
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 1,
-     "share": 3,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "stays stuck on the loading screen only after the new update"
-     ]
+     "quotes": []
     }
    ],
-   "featureRequests": [
-    "Needs to be more faster, enhanced and accurate"
-   ],
-   "pitch": "A Productivity app like ChatGPT, but: keep the features users loved in the old version; content checked by native speakers; generous free tier, fair one-time price instead of forced subscription."
+   "featureRequests": [],
+   "pitch": "A Productivity app like ChatGPT, but: clean, simple interface that does one thing well; privacy-first: minimal permissions, no tracking, works offline; native-speaker audio for every letter, word and sentence."
   },
   {
-   "appId": "com.github.android",
-   "title": "GitHub",
-   "developer": "GitHub",
-   "icon": "https://play-lh.googleusercontent.com/nxpwi4UD84GNJuJ42S9U0f3lGDsHu8VkIDPCccFmJL6kyNVb1O3pTY1rl1YZICLBk6EcWIaX6n9prCbdUoQEOw",
-   "url": "https://play.google.com/store/apps/details?id=com.github.android&hl=en&gl=us",
-   "rating": 4.78,
-   "installs": "10,000,000+",
+   "appId": "ai.x.grok.bot",
+   "title": "Grok Bot",
+   "developer": "SpaceX Super Intelligence",
+   "icon": "https://play-lh.googleusercontent.com/yQblC3CCrdtX-XRHUKXsKwEGGFOPTwBWkKr-XeBZiouALcVDdh6liKbxNstwllkyUUpb_0EkzkYtDI1mVx8Q",
+   "url": "https://play.google.com/store/apps/details?id=ai.x.grok.bot&hl=en&gl=us",
+   "rating": 4.74,
+   "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 62,
-   "opportunityScore": 21,
+   "lowStarReviews": 87,
+   "opportunityScore": 22,
    "painPoints": [
     {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 5,
-     "share": 8,
-     "fix": "Clean, simple interface that does one thing well",
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 39,
+     "share": 45,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "what the point of mobile app ifn you can't even download repos, ui is a horrible and not functional, large size buttons its not a sofial media, and it also take in links as default app which should be disabled if you can't download stuff through the app",
-      "difficult to navigate for Novice"
-     ]
-    },
-    {
-     "theme": "depth",
-     "label": "Too basic / not enough lessons",
-     "mentions": 3,
-     "share": 5,
-     "fix": "A full path from letters to real conversations",
-     "quotes": [
-      "Very annoying (quirky, limited) UI; installed/tried several times over years, always falling back to the web UI eventually. A sad missed opportunity."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": []
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "KEEPS LOADING AND FORCED CLOSING AFTER OPENING.",
-      "Some repo do heavy lag even on my phone and almost got hang."
+      "avoid space ai products. subscription amount paid in full. invoice recieved but subscription not active. no support for over a month",
+      "It was superb while it was free, then they logged me out and then needed to pay £30 a month. I could see it coming though!"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 2,
-     "share": 3,
+     "mentions": 9,
+     "share": 10,
      "fix": "Works without an account, or simple one-tap login",
-     "quotes": []
+     "quotes": [
+      "makes you jump through hoops to login, stopped working in X yet pretends to be ready for your question, and when you do login, there's a paywall dead end.",
+      "login successfully but app only on loading"
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 7,
+     "share": 8,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "Instead of saving time, it was a nightmare experience. The UI is not intuitive and I have to say that it is much slower than other bots on the market.",
+      "login successfully but app only on loading"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "avoid space ai products. subscription amount paid in full. invoice recieved but subscription not active. no support for over a month",
+      "unable to unsubscribe and it is 130 a month. customer service doesn't seem to exist. I don't use the product enough."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "I used it very little before the free usage was up so I tried to upgrade with 3 different methods because I kept getting error messages",
+      "makes you jump through hoops to login, stopped working in X yet pretends to be ready for your question, and when you do login, there's a paywall dead end."
+     ]
     }
    ],
    "featureRequests": [
-    "need to update the sign in and make it better/easier to log in"
+    "needs to be fixed 50 times before it gets a small thing right",
+    "needs to listen instead of argue is that saying it won't do something it needs to do it since it has the ability to do it",
+    "need to offer a 7 day trial",
+    "needs another subscription besides my x subscription just to explore what it is"
    ],
-   "pitch": "A Productivity app like GitHub, but: clean, simple interface that does one thing well; a full path from letters to real conversations; fast, human support and a public roadmap."
+   "pitch": "A Productivity app like Grok Bot, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; lightweight, fast app that works on cheap phones."
   },
   {
    "appId": "com.facebook.aura",
@@ -1247,32 +1320,43 @@
    "developer": "Meta Platforms, Inc.",
    "icon": "https://play-lh.googleusercontent.com/qDQUfohqN-eZh_a_YuWYlTsBPwjgrayoh2-Nf9o49kzN5Yjwk4yTyNUIFRI3o3PYks5lVAgEPrEPvFRYqxLP",
    "url": "https://play.google.com/store/apps/details?id=com.facebook.aura&hl=en&gl=us",
-   "rating": 4.81,
+   "rating": 4.82,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 33,
+   "lowStarReviews": 36,
    "opportunityScore": 17,
    "painPoints": [
     {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
      "mentions": 4,
-     "share": 12,
-     "fix": "Lightweight, fast app that works on cheap phones",
+     "share": 11,
+     "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "Works à little slow. But overall good.",
-      "It could be great but it drains the battery on my Pixel Watch 4 so I have to keep it uninstalled until I really need it in a specific day."
+      "Im 74.and forgetful. Im 74 and forgetful. I find these things very confusing",
+      "to hard to use, I just want to listen to live radio"
      ]
     },
     {
-     "theme": "accuracy",
-     "label": "Wrong translations / mistakes",
+     "theme": "ads",
+     "label": "Too many ads",
      "mentions": 3,
-     "share": 9,
-     "fix": "Content checked by native speakers",
+     "share": 8,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "gets confused too many times and provides inaccurate information"
+      "it doesn't work for me, please stop showing ads",
+      "Extremely repetitive, and in app purchase games also made complaints filed reports. Nothing's happened. And their ads are extremely long, which is ridiculous. The app itself is great"
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 2,
+     "share": 6,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "there is no explanation. just address and prices. for popularity restaurant it's okay 👌"
      ]
     },
     {
@@ -1282,32 +1366,22 @@
      "share": 6,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "too many risks of having your heart broken"
+      "it doesn't work for me, please stop showing ads"
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
+     "theme": "support",
+     "label": "Bad customer support",
      "mentions": 2,
      "share": 6,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "Meta created Muse as an agentic AI but constantly blocks its access to its own site, FB Marketplace, with password changes, CAPTCHA, and phone verifications. What a genius move! before negotiating access with Amazon, maybe negotiate with FB first?"
-     ]
-    },
-    {
-     "theme": "notifications",
-     "label": "Spammy notifications",
-     "mentions": 2,
-     "share": 6,
-     "fix": "Quiet by default, fully controllable notifications",
-     "quotes": [
-      "running my monday reminder on saturday"
-     ]
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": []
     }
    ],
-   "featureRequests": [],
-   "pitch": "A Productivity app like Muse from Meta, but: lightweight, fast app that works on cheap phones; content checked by native speakers; rock-solid stability as the #1 selling point."
+   "featureRequests": [
+    "needs a search bar"
+   ],
+   "pitch": "A Productivity app like Muse from Meta, but: clean, simple interface that does one thing well; few or no ads (or a one-time \"remove ads\" purchase); generous free tier, fair one-time price instead of forced subscription."
   },
   {
    "appId": "ai.x.grok",
@@ -1319,85 +1393,66 @@
    "installs": "100,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 55,
-   "opportunityScore": 16,
+   "lowStarReviews": 59,
+   "opportunityScore": 17,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 16,
-     "share": 29,
+     "mentions": 13,
+     "share": 22,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "Very good app. Only one issue. Why are the USD prices cheaper than GBP? Super for example is 100USD online and 100GBP for UK.",
-      "Grok used to be good. It could have been the greatest. Unfortunately it has become consistently worse throughout 2026. I'm cancelling by subscription."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 5,
-     "share": 9,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "Grok used to be good. It could have been the greatest. Unfortunately it has become consistently worse throughout 2026. I'm cancelling by subscription.",
-      "please bring back the old grok imagine. its just terrible now not worth paying for. ive resorted to Gemini but i miss grok imagine the old layout for animating pics"
-     ]
-    },
-    {
-     "theme": "depth",
-     "label": "Too basic / not enough lessons",
-     "mentions": 4,
-     "share": 7,
-     "fix": "A full path from letters to real conversations",
-     "quotes": [
-      "The limited allowance doesn't allow literally anything remotely useful.",
-      "Not worth installing anymore. xAI marks Grok Imagine as \"Limited\" on the free plan with no published daily/weekly count. Can't even generate one picture. \"Image limit reached\" even when no image has been generated for days. Goinf to de install grok today."
-     ]
-    },
-    {
-     "theme": "accuracy",
-     "label": "Wrong translations / mistakes",
-     "mentions": 3,
-     "share": 5,
-     "fix": "Content checked by native speakers",
-     "quotes": [
-      "No memory of previous events. Any time I try and ask a question from something previously mentioned in the past the reply is incorrect and just randomly made up by dumb old Grok.",
-      "I accidentally put the wrong age and now I can't even use the app"
+      "avoid space ai products. subscription amount paid in full. invoice recieved but subscription not active. no support for over a month",
+      "I waited a full 24 hours to send more messages, but after just two, I ran out again—and a premium subscription costs an arm and a leg."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 3,
-     "share": 5,
+     "mentions": 5,
+     "share": 8,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "so money hungry, ive made an account, at first it went well, until it started saying \"message limit reached\" it had been three months and it still won't let me message, still the app's good it just gotta do better"
+      "grok account linking feature doesn't work.",
+      "can't even login to my account on my phone. tried reinstalling, clearing cache and all but still unable"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 4,
+     "share": 7,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "software ko sahi karo ai tu karge baat karta behavior sahi kare user ke sth software update karo eska ai bahut bad behavior kar rha hai baat karni tamzz nhi hai",
+      "Latest interface update is garbage, merging the uses into a single chat is obvious that they just want to drain our usage more effectively. Unsubscribing for life"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 3,
+     "share": 5,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Grok is politically biased and supports bombing school children in Iran.",
+      "avoid space ai products. subscription amount paid in full. invoice recieved but subscription not active. no support for over a month"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 3,
+     "share": 5,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "Latest interface update is garbage, merging the uses into a single chat is obvious that they just want to drain our usage more effectively. Unsubscribing for life"
      ]
     }
    ],
-   "featureRequests": [
-    "needs to go it's messing up my creativity and stressing me out",
-    "need to wait for whole day"
-   ],
-   "pitch": "A Productivity app like Grok, but: generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version; a full path from letters to real conversations."
-  },
-  {
-   "appId": "com.junkcleaner.filemanager",
-   "title": "Junk Clean & File Manager",
-   "developer": "Hars Beauty Apps",
-   "icon": "https://play-lh.googleusercontent.com/MOMbkRlEu49hvp2POVuZtRr6G__NcLf68EDxaYoFEWZz9V7g1TYeOdRhnMGOGc_i1Rr--e1QXMC6Cstu3UblGg",
-   "url": "https://play.google.com/store/apps/details?id=com.junkcleaner.filemanager&hl=en&gl=us",
-   "rating": 4.06,
-   "installs": "100,000+",
-   "free": true,
-   "reviewsSampled": 17,
-   "lowStarReviews": 7,
-   "opportunityScore": 9,
-   "painPoints": [],
    "featureRequests": [],
-   "pitch": "Not enough complaints found — users seem happy."
+   "pitch": "A Productivity app like Grok, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; keep the features users loved in the old version."
   }
  ]
 }

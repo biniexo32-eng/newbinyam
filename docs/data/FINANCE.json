@@ -1,6 +1,6 @@
 {
  "category": "FINANCE",
- "generatedAt": "2026-11-30T15:46:39.086Z",
+ "generatedAt": "2026-12-07T15:45:09.097Z",
  "apps": [
   {
    "appId": "com.venmo",
@@ -12,74 +12,74 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 208,
-   "opportunityScore": 113,
+   "lowStarReviews": 227,
+   "opportunityScore": 119,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 81,
-     "share": 39,
+     "mentions": 83,
+     "share": 37,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "I am being charged for Google charges that I did not authorize and now there is a hold on my Venmo card.",
-      "Really pissed at this company denies disputes with proof attached, company is willing to refund with a bank statement but yall wont give me one .. and keeping money foe holda that should e been released for a while now. NOT ETHICAL"
+      "FYI it's $6.50 to transfer money OUT of your venmo and into your primary bank account. otherwise, no issues.",
+      "several times spammers have gotten ahold of money in my venmo card. right now I cannot find any way on the site to dispute the latest theft on my card. says I made a purchase on Dec 5th and I didn't. but it's $50 gone forever."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 80,
-     "share": 38,
+     "mentions": 73,
+     "share": 32,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "The past month or so, the app has been freezing intermittently and not working, just going to a black screen where I have to try three or four different times to get past the initial biometrics login.",
-      "I filed a.dispute and it was denied. I did not make those two.puchases. Please.close my Venmo account"
+      "FYI it's $6.50 to transfer money OUT of your venmo and into your primary bank account. otherwise, no issues.",
+      "never signed up for this before but having problems for the first time signing up"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 41,
-     "share": 20,
+     "mentions": 58,
+     "share": 26,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Venmo works fine when you don't need support. It is HORRENDOUS when you do need support. They axed all support except for a chatbot, and this chatbot is extremely unhelpful. This is late 2026. There is no excuse for a terrible chatbot.",
-      "terrible, I'm trying to get to customer service and can't. I have a new phone number and venmo has my old one, that they want to send a code to. so I can't get the code."
+      "horrible customer service. DO NOT Download. do not use. they will take your money. nobody will help you. they have foreign customer service who cant speak English. this is a scam app DO NOT Download!!!!!!!",
+      "bad customer support and locking accounts for no reason"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 19,
-     "share": 9,
+     "mentions": 29,
+     "share": 13,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "The past month or so, the app has been freezing intermittently and not working, just going to a black screen where I have to try three or four different times to get past the initial biometrics login.",
-      "terrible, doesnt work half the time. tells you somethings flagged by your bank then when you call your bank they have no idea what you are talking about. half the settings it wants you too use are impossible to find. not user friendly at all"
+      "It works as intended but I hate the way gifs work now. It never pulls up a gif relevant to what I'm typing out. It's not a huge deal, but why fix something that wasn't broken?",
+      "horrible app no matter what I try it will keep saying error dont recommend"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 9,
-     "share": 4,
+     "mentions": 21,
+     "share": 9,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "venmo is very hard to navigate and find answers for questions. I need a new card,can't find where to request one. I need to filter auto payments, can't find it.",
-      "New redesign is awful. It takes more clicks to send money, and there is an in-app sound effect that is impossible to turn off. Truly hostile design choices. I would give 0 stars if I could."
+      "app wont load for 2 days! Idk if its a bug but its Annoying",
+      "no customer service, no option to complete signup, too many ads, slows down phone, bad customer service, bad app, unappealing design, ads get in the way of experience, no way to contact support, support hangs up, bad app."
      ]
     }
    ],
    "featureRequests": [
-    "need a new card,can't find where to request one",
-    "need to pay rent if not I'll be kicked out",
-    "needs to be added ASAP",
-    "PLEASE ADD WAY TO TURN OFF NOISE",
-    "need to understand cards gets old where you have to get a new card from being expired, use your common since will you",
-    "need to have an option to turn off ads, they are ridiculous and I won't buy or shop 3/4 of the junk on the ads",
-    "NEED TO PAY MY RENT FOR 2 MONTHS ASAP",
-    "would be better if you could actually spend the money without having to have a card or bank account attached to the app"
+    "need to over haul and fix tha broken a×× system app and interface and and all money related functions now",
+    "need at least one payment method active",
+    "I wish I could give them less stars than one",
+    "Need To Fix Those Issues And Fast",
+    "I wish there were some sort of cash advance options for long term customers",
+    "need to reconnect to my bank",
+    "need to feed my kid and now my money is all jacked up right b4 xmas",
+    "need a new card,can't find where to request one"
    ],
    "pitch": "A Finance app like Venmo, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
   },
@@ -93,51 +93,40 @@
    "installs": "500,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 198,
-   "opportunityScore": 103,
+   "lowStarReviews": 202,
+   "opportunityScore": 104,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 78,
-     "share": 39,
+     "mentions": 74,
+     "share": 37,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Bad experience, No way to contact support... No way to log in the account if you don't have the phone number you have put when you opened the account. It's not normal to not be able to log in the accout or app because you lost your phone number... Sorry",
-      "WHY PAYPAL????I DIDN'T DO ANYTHING WRONG THEN MY ACCOUNT GOT LIMITED???? WHYYYY????I REALLY NEED MY MONEY FOR EDUCATIONAL PURPOSES 🥺🥺🥺"
+      "when it works it fine but PayPal requires me to talk to an agent to do ANYTHING on my account and I have to fight the AI to do that. it would be 1 star it does work after a real person helps me",
+      "lot of bugs and error, cant send verification code despite perfect device and connection, wont accept id phone number said it too long."
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 48,
-     "share": 24,
+     "mentions": 51,
+     "share": 25,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "WHY PAYPAL????I DIDN'T DO ANYTHING WRONG THEN MY ACCOUNT GOT LIMITED???? WHYYYY????I REALLY NEED MY MONEY FOR EDUCATIONAL PURPOSES 🥺🥺🥺",
-      "Apparently someone is trying to buy things with My stolen pay pal card that has no money on it the last I checked it had only 2.00 dollars Please discontinue My bank card"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 27,
-     "share": 14,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "a total mess ! you can't register in any way according to their mind! almost everything tells me it's an error!",
-      "my account of PayPal not working at all know for a week don't know what to do some can help me out"
+      "How do you get games that pay deposited into a PayPal account?",
+      "horrible, they will ban u forever for no reason even if you did nothing, i asked the message center but they cant even tell me what i did do wrong to make them ban me. they also love to withheld your money. dont waste your time and energy here"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 23,
-     "share": 12,
+     "mentions": 18,
+     "share": 9,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "after this update the app doesn't work anymore, it is just stuck the first page saying lets start with your email or number without allowing to input anything. I had to use the website",
-      "app is refusing to load. Nov 27th. checked for updates needed and it doesn't have any. fix it."
+      "The new app update is HORRIBLE!!!. It is ridiculously cluttered and I CANNOT FIND ANYTHING!! Please bring back the previous app...... it's now so difficult to use. It's stressful and confusing..... bring back the old app and it'll be 5 stars.",
+      "last updat is getting on my nervse i can t loging the app shows and disappear within less than one seconde i hope you fix this bug . and before this update i couldn t take a pic in the app profile ..."
      ]
     },
     {
@@ -147,21 +136,33 @@
      "share": 8,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Bad experience, No way to contact support... No way to log in the account if you don't have the phone number you have put when you opened the account. It's not normal to not be able to log in the accout or app because you lost your phone number... Sorry",
-      "This App is a complete Scam. Very careful buying they will deny your refunds even when when the seller violated ebays policies. Their customer service is complete garbage ran 100% in India good luck getting someone to help you"
+      "what is this man. I'm having a login issue when I tried to contact you, you are asking me to login, even the same in when I picked having a login problem. I'm picking the login issue then how can you ask me to login to chat with you",
+      "doesn't seem to be honest with customer service."
+     ]
+    },
+    {
+     "theme": "notifications",
+     "label": "Spammy notifications",
+     "mentions": 16,
+     "share": 8,
+     "fix": "Quiet by default, fully controllable notifications",
+     "quotes": [
+      "I have had a PayPal account for many years. never used it. then I did and when I reached the credit limit, mo notifications, just started taking it from bank, without authorization.",
+      "Still irredeemably awful and constantly worsened by being filled with spam. Use Google Pay instead."
      ]
     }
    ],
    "featureRequests": [
-    "need to fix this issue",
-    "needs to be going to the bank account",
-    "why can't I find what the 1298 is paying for is it something that happens all the time how do I find out what it is and how do I cancel it",
-    "Why can't i just find offers",
-    "need to update my app, my app is updated",
-    "need more features on PayPal",
-    "need to install Web app when I can use my browser"
+    "needs to be much fairer and do a better job stopping false chargeback scammers",
+    "needs to be done in firefox or chrome to function properly, not sure how much use the actual standalone app is",
+    "need to reset my password every time too just because the app didn't get me back in my account, it's so frustrating",
+    "need to just give up with PayPal, so many \"security\" problems, it's not worth it",
+    "needs to at least be an option to roll back the version",
+    "need to speak to customer service and the stupid chatbot wont let me",
+    "should add other verification ways then not only SMS",
+    "please add a way to cancel accidental ACH transactions before they go through"
    ],
-   "pitch": "A Finance app like PayPal - Pay, Send, Save, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point."
+   "pitch": "A Finance app like PayPal - Pay, Send, Save, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version."
   },
   {
    "appId": "com.google.android.apps.walletnfcrel",
@@ -169,160 +170,234 @@
    "developer": "Google LLC",
    "icon": "https://play-lh.googleusercontent.com/zd5pb7c2r_TXGBPSQyNN_Kq_WzsjhEqX8sdyl0CkEAjshnbscd71SmLPh1L_xVCcckP2LOC2ZpB1n23Q8NuRvA",
    "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.walletnfcrel&hl=en&gl=us",
-   "rating": 4.31,
+   "rating": 4.3,
    "installs": "1,000,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 156,
-   "opportunityScore": 82,
+   "lowStarReviews": 148,
+   "opportunityScore": 80,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
      "mentions": 34,
-     "share": 22,
+     "share": 23,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "literally didnt work when I tried it at a convenience store, so I just stood there looking like an idiot while I tried to pay with it😐. and because I didnt have my wallet on me I ended up just having to put my milk back 😢",
-      "Tap to pay just doesn't work for me when trying to use my navigo pass, even tho my bank card works via NFC ."
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 32,
-     "share": 21,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "after last update nothing can be added to wallet. error message keeps being displayed",
-      "They addressed the biggest issue, not asking for fingerprint before tapping. Thank you Google wallet team. now, the app is having some read errors at terminals andupon opening it's still finishing the last tap."
+      "this is inconsistent with Google pay. some payment cards are missing which are in wallet are not shone in Google pay",
+      "When I use the Google Wallet for Tap-to-pay, it says I can't. but it says I can. but when I touch something, It still says I can't use it. WHY?"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 30,
-     "share": 19,
+     "mentions": 25,
+     "share": 17,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "The last update is a disaster. No possibility to select and even to see payment card. Now even difficult to understand what is default card",
-      "after last update nothing can be added to wallet. error message keeps being displayed"
+      "Can't use any card. It's useless. I've been using 2 of my cards for the last 2 years, and now suddenly any of them doesn't work anymore Why? what sort of update is this?? Now I can't go buy food anymore, as one of them is only a virtual card.",
+      "stopped working after the latest update can not get help anywhere just left being useless"
      ]
     },
     {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 15,
-     "share": 10,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "Updating and adding your payment methods takes too long to take effect and show on your account.",
-      "stay on your accounts and your personal info."
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 10,
-     "share": 6,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "I liked the app but with the vertical cards it is annoying to select cards. Also because of the vertical option I cannot easily see the difference between the nicknames of cards which is important for cards that have the same look",
-      "I have 3 cards with identical design different by name, card and logo. NONE OF THESE ARE VISIBLE, WITH THE NEW LAYOUT BY AN APPARENT GENIUS. I HAVE NO WAY TO TELL THE CARDS APART."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "Why can't I use the saved loyalty cards",
-    "need to support payment option for qr codes",
-    "need to add money to it by today so that I can take the bus",
-    "need to restart it every time",
-    "Why doesn't it ask as soon as the wallet is open if the authentication is needed",
-    "need to change the default card, I have to find from scratch where to do it",
-    "need to complete a task immediately",
-    "need to add a Scan button at the top right corner to pay those Businesses who use Barcode"
-   ],
-   "pitch": "A Finance app like Google Wallet, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; keep the features users loved in the old version."
-  },
-  {
-   "appId": "de.empfohlen",
-   "title": "Testerup: Test & Earn Rewards",
-   "developer": "aestimium GmbH",
-   "icon": "https://play-lh.googleusercontent.com/DWF5quyxE-FjgPODNEIhfpvc3eIvxZK0SI7_vjDzo1kgosPN27IJ4uqufdfG2MkOqiDTHSn0x9XBs80Rh0KFxDU",
-   "url": "https://play.google.com/store/apps/details?id=de.empfohlen&hl=en&gl=us",
-   "rating": 4.23,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 193,
-   "opportunityScore": 78,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 60,
-     "share": 31,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "tales way too long to earn minimal money",
-      "Fist issue is the minimum withdraw amount is $70. Unless you have plenty of money to make several in app purchases for it's games or to play deposit money in there games and can spend hours playing this app is a total scam and worthless"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 31,
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 23,
      "share": 16,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "Fist issue is the minimum withdraw amount is $70. Unless you have plenty of money to make several in app purchases for it's games or to play deposit money in there games and can spend hours playing this app is a total scam and worthless",
-      "The ad is a lie and scam the way it sounds I thought it would pay me playing games on consoles not phones"
+      "worked fine until recently now it crashes every time I want to access my loyalty cards.",
+      "Can't use any card. It's useless. I've been using 2 of my cards for the last 2 years, and now suddenly any of them doesn't work anymore Why? what sort of update is this?? Now I can't go buy food anymore, as one of them is only a virtual card."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 22,
-     "share": 11,
+     "mentions": 13,
+     "share": 9,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "issues with face verification on payout for paypal and venmo...",
-      "Account got deleted before i could cash out this is a scam dont install"
+      "it makes no sense there's no option to disable fingerprint authentication. my contactless payment always fails the first time because it requires verification. needing to restart the payment process",
+      "it kept deducting money from my account without my permission"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 17,
-     "share": 9,
+     "mentions": 8,
+     "share": 5,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Multiple games fail to credit when goals reached. Support tickets go unanswered",
-      "the application is frozen on a milestone I achieved days ago and is not updating on a timely manner...I don't know where to find customer support ...can you help 😔"
+      "it makes no sense there's no option to disable fingerprint authentication. my contactless payment always fails the first time because it requires verification. needing to restart the payment process",
+      "Its completely broken. the customer support number provided is a useless Ai that guides you to a web page that doesn't exist."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to change efpos card no (impossible) acc locked",
+    "need to quit the app before I can properly share",
+    "need to update this every week",
+    "need to support payment option for qr codes",
+    "need to add money to it by today so that I can take the bus"
+   ],
+   "pitch": "A Finance app like Google Wallet, but: generous free tier, fair one-time price instead of forced subscription; keep the features users loved in the old version; rock-solid stability as the #1 selling point."
+  },
+  {
+   "appId": "com.moneylion",
+   "title": "MoneyLion: Cash Advance App",
+   "developer": "MoneyLion Inc.",
+   "icon": "https://play-lh.googleusercontent.com/tynKK2Kddzv0YopggmKfUGSRIv2XVIIhc8rwKR-PeSgRte54M2TNCiTJenr-VqMTULT8hzH4OO0ps7A6eSpbpQ",
+   "url": "https://play.google.com/store/apps/details?id=com.moneylion&hl=en&gl=us",
+   "rating": 4.43,
+   "installs": "5,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 173,
+   "opportunityScore": 55,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 63,
+     "share": 36,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "didnt want to participate in credit building loan option .. called to have it stopped before it started.. they said they would take care of it.. here i am 3 months later still getting charge $43.13 every month for something that i was assured would be fixed.",
+      "signed up, paid the fee, said I was approved for advance, select everything, diesnt go through, then says I'm not approved. after I was told I was approved. customer service is hard to contactand doesn't reply"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 49,
+     "share": 28,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "impossible to delete my account",
+      "FRAUDULENT. I TRIED BORROWING AND THEY HAVE STOLEN MY IDENTITY. MY BANK CALLED ME AS SOON AS THEY STARTED TRYING TO TAKE MONEY FROM MY ACCOUNT!!!!!"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 35,
+     "share": 20,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Worst customer service I have ever had the displeasure of needing to deal with.",
+      "horrible support says nothing not even getting messages"
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 18,
+     "share": 10,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "it is another scam app, that pushes you to 3rd party sites that spam email you, upon rejection...",
+      "absolutely a giant scam. they will not allow you to cancel your membership even though you've repaid your cash advance and signed me up for a credit builder loan I did not want"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
      "mentions": 14,
-     "share": 7,
+     "share": 8,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "i dont why it takes a long time for payout if it takes so long to get it to the payout amounts its ridiculous and minimum is 70 then to cash out in paypal it charges a 3.50 it used to be an amazing app but now thats just stupid",
-      "It doesn't work anymore. No update. The app does not recognize me after more than a months time, so its going to be difficult to get help. All progress is lost. Waste of time."
+      "this update js genuinely frustrating why do you guys always have to move everything around with the ui, it just makes it difficult to find stuff tbh",
+      "I liked the app at first. Been using it for a few years now, but my app has updated and since then I've been experiencing issues. I don't care for the new layout on the banking."
      ]
     }
    ],
    "featureRequests": [
-    "need to earn £35 to withdraw money im stuck at £12 with now other way to earn more",
-    "need to hold up your end and pay",
-    "need a minimum of $5-25 to cash out",
-    "need more people to respond to us on here and in your messages to submit issues",
-    "need to get to $70 to be able to withdraw",
-    "should have enough to cash out by now but been stuck on 26",
-    "I wish I didn't have to give it even one star"
+    "I wish I avoided this company from the start",
+    "I wish this would get fixed",
+    "need a cash advance app, use Earnin, they were wonderful and offered me way more than this MONEY LAUNDERING APP THAT STEALS FROM VETERANS",
+    "need to take a long look in the mirror and ask yourself if you're still human after treating your fellow human beings like this"
    ],
-   "pitch": "A Finance app like Testerup: Test & Earn Rewards, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; works without an account, or simple one-tap login."
+   "pitch": "A Finance app like MoneyLion: Cash Advance App, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+  },
+  {
+   "appId": "com.fis.ebt.nch",
+   "title": "ebtEDGE NEW: EBT SNAP Balance",
+   "developer": "Fidelity Information Services LLC",
+   "icon": "https://play-lh.googleusercontent.com/OdUSYE_uO4Ciz1Rb1a-NLHY11woFNPE5Kgi2ttg4dWRU03Oqk3F9QArkNBTdn1UwC0xgjLi7P99nHU1wK3Cadmw",
+   "url": "https://play.google.com/store/apps/details?id=com.fis.ebt.nch&hl=en&gl=us",
+   "rating": 4.21,
+   "installs": "500,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 118,
+   "opportunityScore": 51,
+   "painPoints": [
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 37,
+     "share": 31,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "setting up an account is beyond abysmal why do I need to set up a security question when I have biometric security enabled makes no sense",
+      "IT required private information just to see your EBT account balance."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 29,
+     "share": 25,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "works a lot better after a few updates",
+      "I don't like the new app. prefer the old version better."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 12,
+     "share": 10,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "It takes too long to login and to access the freeze option. The freeze option should be on the home page. Add an option to receive instant notifications of transactions and balances through text messages.",
+      "Broken. Does not work. Should be removed from Google Play Store."
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 10,
+     "share": 8,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "after I downloaded this app I started getting pop up ads full and half page ones. I deleted it ad's stopped.",
+      "this app is garbage 🗑 too many ads and constantly asking to be updated 🙄"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 7,
+     "share": 6,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "**EDIT. I deleted this worthless app! **ANNOYING!!! You haft to change your password EVERYTIME you sign in no matter how many times you save it! Plus the fingerprint NEVER works!!!",
+      "app doesn't work with my phone, id upload a screenshot and show why, the 'create an account' button is below where you can tap with your phone if you have your phones UI on the bottom of your screen."
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to set up a security question when I have biometric security enabled makes no sense",
+    "need a security code and it won't let me go any further",
+    "I wish the app didn't feel like an excuse to show me ads that aren't really helpful",
+    "Add an option to receive instant notifications of transactions and balances through text messages",
+    "needs a dark mode",
+    "need to check my balance",
+    "I wish I wasn't forced to get rid of the last ebt app to download this app"
+   ],
+   "pitch": "A Finance app like ebtEDGE NEW: EBT SNAP Balance, but: works without an account, or simple one-tap login; keep the features users loved in the old version; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.konylabs.capitalone",
@@ -334,118 +409,121 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 114,
-   "opportunityScore": 46,
+   "lowStarReviews": 137,
+   "opportunityScore": 50,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 23,
-     "share": 20,
+     "mentions": 33,
+     "share": 24,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "To me someone else in my account where I can't get in to check. I'm putting the right password and user name. No One should operate or know my banking account and password but me. Why my Account background is black when I open it?",
-      "I'm coming over from a discover savings account where I was able to transfer funds quickly and had the ability to use zelle with the account. So far Capital One has been slower for transfers and no zelle capabilities."
+      "They steal your money. Applied for a secured card pay money down all of the sudden they cannot verify the account filing a law suite now.",
+      "The app doesn't even load on GrapheneOS, a more secure Android operating system. Take your accounts to a bank that actually cares about cyber security."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 26,
+     "share": 19,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "They steal your money. Applied for a secured card pay money down all of the sudden they cannot verify the account filing a law suite now.",
+      "I rate this app a 1.*actually at zero*. These c**ksuc**rs charge you late fees every month. even if you're paying multiple payments per month as you can. unfortunately this is my oldest credit card and will have to be closed.bpleas DON'T use these losers."
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 22,
-     "share": 19,
+     "mentions": 19,
+     "share": 14,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "The UI and making payments is some of the worst and most obnoxious setup I've ever dealt with. So many pop ups, poor integration methods, and wasteful menus just to do simple things.",
-      "confusing to navigate and generally not user-friendly"
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 13,
-     "share": 11,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "straight up lies to me about flights I booked through them. don't book flights with them, you can't really change them (even flexible ones) without paying extra money and sitting on the phone for hours.",
-      "this app is a confusing mess of screens and ads. I just want to see what the last few charges on my card were. Discover was so much better."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 12,
-     "share": 11,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "as of late I have been getting many notifications from my phone saying that this app has stopped working or is not responding even when I'm not using it. please release an update for this issue as soon as possible, this has been going on for weeks.",
-      "i used to like it, but something happen that I need a pin all the time to get into the account it does my face or finger first then it tell me they will be sending a text with a code.... why if I verified with my finger or face"
+      "needs constant approval by always wanting a app rating. annoying",
+      "The app won't let me log in with biometrics. When I try, it comes back with an error message, and then saying \"We're working on it\"... but it never gets fixed so I have to lookup and use my password every time I want to log onto the app... annoying."
      ]
     },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 11,
+     "mentions": 14,
      "share": 10,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
      "quotes": [
-      "The UI and making payments is some of the worst and most obnoxious setup I've ever dealt with. So many pop ups, poor integration methods, and wasteful menus just to do simple things.",
-      "Horrible. Terrible UI/UX, have to verify with text code all the time. Ads everywhere, hidden info, bad layout. I miss the Discover app. This app feels like some scam ad popup more than a bank app."
+      "Works like most major modern banking apps. Which is just ok. The lack of dark mode is a clear missed opportunity. Also, constant pop-up reminders and suggestions get annoying.",
+      "too many ads to see useful information. that used to be on the discover app"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 12,
+     "share": 9,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "I miss the days when the fingerprint feature actually worked without the constant \"We hit a snag\" errors. That's quite the snag you got there considering it happens on all my devices.",
+      "The app won't let me log in with biometrics. When I try, it comes back with an error message, and then saying \"We're working on it\"... but it never gets fixed so I have to lookup and use my password every time I want to log onto the app... annoying."
      ]
     }
    ],
    "featureRequests": [
-    "need to enter a code every time I log on when the code is sent to the device I'm on",
-    "needs to be fixed",
-    "need a pin all the time to get into the account it does my face or finger first then it tell me they will be sending a text with a code",
-    "should have taken the Discover App and all of the easiness of Discover's App and brought over to the Capital One App",
-    "needs to be dismissed and go back to school"
+    "need to know is do I have a bill due",
+    "I wish they never merged",
+    "Please add a running balance feature",
+    "needs to allow non-Google OS functionality",
+    "I wish Capital One had absorbed and supported Discover's app, as that had a much clearer and cleaner interface (i",
+    "needs a verification code",
+    "would be nice to see that you have a new unpaid bill on the home screen after you login",
+    "Need to fix it or provide an alternate verification method"
    ],
-   "pitch": "A Finance app like Capital One Mobile, but: works without an account, or simple one-tap login; clean, simple interface that does one thing well; generous free tier, fair one-time price instead of forced subscription."
+   "pitch": "A Finance app like Capital One Mobile, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; clean, simple interface that does one thing well."
   },
   {
    "appId": "com.freecash.app2",
    "title": "Freecash: Get Rewarded",
    "developer": "Freecash",
-   "icon": "https://play-lh.googleusercontent.com/MqMKh5WAFtznYbtdHRKpihRnD8buqRvt2FS7mZkIHy0Yetxp4knXhruByOkjluyW8_-E7-6XqRVdQnwgzaBXfg",
+   "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb1xt6ZJWiIycGNDI1EihRN1Qi79U8qSFqyXGJ3w5pFDle0S4QX88eAUKfHy-MCKr-_jDe193B7UlnBgYym7l08nT95-hI",
    "url": "https://play.google.com/store/apps/details?id=com.freecash.app2&hl=en&gl=us",
    "rating": 4.55,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 119,
+   "lowStarReviews": 121,
    "opportunityScore": 41,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 49,
-     "share": 41,
+     "mentions": 48,
+     "share": 40,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "the money I have earned on this app has been pending for a bit too long ....months.....unless this gets fixed I'm probably not gonna use this app anymore",
-      "Pointless app, the only way to actually move up with the games you're playing is to continue to spend money on the games, then they register some of that money back to you.So you're spending more money than what you're making off of it , it's purely a scam."
+      "Doesn't pay until you get to a certain level...Just wasn't pleased. left Valdosta $10 on the table when I uninstalled.",
+      "It's asking me to upload a selfie and ID just to cashout. Which I don't wanna do. I don't feel safe doing that just for a few dollar. I played other app with games and earn money and never ask for my identity to cashout."
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 32,
-     "share": 27,
+     "mentions": 30,
+     "share": 25,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "Pointless app, the only way to actually move up with the games you're playing is to continue to spend money on the games, then they register some of that money back to you.So you're spending more money than what you're making off of it , it's purely a scam.",
-      "total scam as soon as you get to the payout they suspend your account for no reason. avoid this app!! use mistplay it pays."
+      "Tried this out got the 10$ cant cash out till your at 20$+ but then it didn't register any of the games I downloaded through it. nothing more then a scam that buys bots to leave positive feedback.",
+      "this app is a pure scam they banned my account when I tried to cashout after wasting hours meeting there minimum after I verified my identity #scamalert through and through I bet they are going to see all my information as well scum central here"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 28,
-     "share": 24,
+     "mentions": 22,
+     "share": 18,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "after making 700 dollars and waiting to cash they suspended my account and said they cant help me after I spent money on the games sent them proof and there like oh well our decision remains final don't waste your time with this app",
-      "You spent hours on these games and that thing barely even moves a couple of cents, not worth it. It's a waste of time. deleted the account, all that time, all that playing and you only end up with forty measly cents."
+      "this app is a pure scam they banned my account when I tried to cashout after wasting hours meeting there minimum after I verified my identity #scamalert through and through I bet they are going to see all my information as well scum central here",
+      "where in the hell is the 20 dollars for signing up. we never got it and probably won't ever get it. disappointed my spouse from day 1. BEST APP WE TRUED IS JUST PLAY APP"
      ]
     },
     {
@@ -455,107 +533,26 @@
      "share": 13,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Technically, you can get paid. But, the payout structure isn't great. Also, A LOT of offers and rewards don't track properly and support will NOT do anything about it. Doesn't matter if you spend money or not you will get ripped off.",
-      "nothing but a scam ... spent $50 to only to be denied payouts ... cant withdrawl funds for 7 days . wasted a week and $50 ... going to play mistplay ... it pays out ....no help from customer service . not happy at all...."
+      "it been week still waiting for the cash it was 25 I wrote to the company no response I thin k it a fake game",
+      "it says that you can withdraw $5 2 PayPal and it's not letting me withdraw it's a scam I will not be contacting you because you guys even said that I got a $10 bonus for signing up, no bonus either. You're scamming people."
      ]
     },
     {
      "theme": "ads",
      "label": "Too many ads",
-     "mentions": 11,
-     "share": 9,
+     "mentions": 6,
+     "share": 5,
      "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": [
-      "stupid app trash ads always getting in my way of what I'm playing and I wish they'd stop",
-      "Game has too many commercials and HAS NEVER IN THE 4 TIMES I DOWNLOADED IT PAID OUT HUGE WASTE OF TIME"
-     ]
+     "quotes": []
     }
    ],
    "featureRequests": [
-    "need to meet a minimum of $20",
-    "I wish they'd stop",
-    "need to play for hours and hour everyday just in order to be able to withdraw the initial \"bonus\" they give you",
-    "needs to be pushed forward",
-    "needs to investigate this company and ban them from the store",
-    "needs to be serious work done to make this product more user friendly"
+    "needs to be looked into",
+    "should have really paid me for but overall pretty good",
+    "need to fix the problem",
+    "need to spend a crazy amount of money"
    ],
    "pitch": "A Finance app like Freecash: Get Rewarded, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; works without an account, or simple one-tap login."
-  },
-  {
-   "appId": "com.phonevalley.progressive",
-   "title": "Progressive",
-   "developer": "Progressive Insurance",
-   "icon": "https://play-lh.googleusercontent.com/D8FzIGZsEKgEqeTwopON-RWn8oX1ySNjUdfiUQqIXN_Q6O4yorD7s7NezQZ1drLImBhvm9cb3fKR_45Q7RP6",
-   "url": "https://play.google.com/store/apps/details?id=com.phonevalley.progressive&hl=en&gl=us",
-   "rating": 4.62,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 105,
-   "opportunityScore": 35,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 20,
-     "share": 19,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "this insurance agency is best known for being shady, deceitful, underhanded, lying, pieces of trash. Do not trust them. They will demand money from you after providing you with no service. They will try and charge you for their own mistakes.",
-      "Progressive refuses to honor their side of my policy after I used Roadside assistance for a covered accident and paid the deductible including a rental vehicle. Even though I have met the terms of use. Use them if you want to waste money."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 10,
-     "share": 10,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "gets as far as reviewing account and no further upon attempting to log in.",
-      "I don't like the 2 step verification"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 9,
-     "share": 9,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "used the app before but now I went back to progressive and every time I try to install it freezes my phone and restarts. I have checked storage and have plenty of room. don't know what the problem is.",
-      "the app sucks. I'm on the verge of cancelation and it won't let me log in. the new bug fix ain't fixed. I give up. I couldn't even log in."
-     ]
-    },
-    {
-     "theme": "performance",
-     "label": "Slow / heavy / battery drain",
-     "mentions": 6,
-     "share": 6,
-     "fix": "Lightweight, fast app that works on cheap phones",
-     "quotes": [
-      "used the app before but now I went back to progressive and every time I try to install it freezes my phone and restarts. I have checked storage and have plenty of room. don't know what the problem is.",
-      "I don't like that I cant use save battery mode. I have to go into the app and update if im driving or not. Not sure if Im getting a discount or if this is a scam to raise rates!"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 4,
-     "share": 4,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "The app is garbage. 99% of the time you have to call customer service to get anything done."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to make a payment to keep my insurance in force and they you have a computer call me to badger me about it when I haven't missed a payment ever",
-    "need to do anything that is at all complex, it will just take you to the browser",
-    "Why can't I get my app to load so I can login",
-    "need to frequently stop the app just to maintain battery life"
-   ],
-   "pitch": "A Finance app like Progressive, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; rock-solid stability as the #1 selling point."
   },
   {
    "appId": "com.chase.sig.android",
@@ -567,76 +564,150 @@
    "installs": "50,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 142,
+   "lowStarReviews": 141,
    "opportunityScore": 33,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 41,
-     "share": 29,
+     "mentions": 35,
+     "share": 25,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Can't log in on ANY browser or the app. I only got this card because of Amazon. Fix your issues.",
-      "The app takes over a minute just to open. I also got locked out of my account for absolutely no reason."
+      "App is slow and I always have issues signing in",
+      "I am unable to log in on my laptop, it forces me to use the app"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 25,
-     "share": 18,
+     "mentions": 19,
+     "share": 13,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "It's latest forced update made it incompatible with my phone so now I just physically cant use the app at all",
-      "will not let me use unless I \"update my Google play store\" like ok everything is updated..."
+      "●Why can't we search transactions by keywords... ●Literally the ONE option (Manage payments and transfers) I want to open gives me a \"temporarily unable to access Chase\"... ●EDIT 12/3/26: Looks like we got the keyword search update.",
+      "In the last week or so the app freezes often and gets stuck on loading pages. It happens on multiple different sections, home and Business accounts. I keep looking for an update to fix it but..."
      ]
     },
     {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 17,
-     "share": 12,
-     "fix": "Rock-solid stability as the #1 selling point",
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 15,
+     "share": 11,
+     "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "it freezes when i click from business to switch to personal everytime for over a month!",
-      "The app has a bug if you use two accounts like personal and business and then try to switch from business to personal it just keeps trying to load and says loading but never changes over and you have to kill the app and reload it."
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 8,
-     "share": 6,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "Why does this exist? if I have to call y'all for everything and it takes 30 min to answer. also super annoying to use. learn from Amex!",
-      "A new bug when switching tabs between business and personal throws an infinite loading loop, forcing me to quit and re-enter the app, which is very annoying."
+      "horrible customer service online but when I go into the bank in person very nice people",
+      "Android 12 not supported? I'll just use the browser."
      ]
     },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 8,
-     "share": 6,
+     "mentions": 15,
+     "share": 11,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "it's impossible to stop charges going through. even if you lock your card all kinds of charges go through. you cannot even stop items with the app. you have to call customer service and have them walk you through the steps. they want even let you just do it.",
-      "parasitic interest rates, awful company don't trust em with money you'll have a Credit Card you can't get out from under."
+      "put bill pay back the way it was, why do you make things so complicated, it was very simple before now you only show credit cards and not my other bill payees",
+      "app just ok. where can I see declined charges"
+     ]
+    },
+    {
+     "theme": "ux",
+     "label": "Confusing / cluttered design",
+     "mentions": 10,
+     "share": 7,
+     "fix": "Clean, simple interface that does one thing well",
+     "quotes": [
+      "put bill pay back the way it was, why do you make things so complicated, it was very simple before now you only show credit cards and not my other bill payees",
+      "unskippable ads in the app are annoying. will be closing accounts soon to use an app that doesn't force advertisements"
      ]
     }
    ],
    "featureRequests": [
-    "need a pin to sign in",
-    "needs to be notified",
-    "need to update Google Play Store",
-    "need an app to verify my identity",
-    "needs to be updated",
-    "needs to verify my age",
-    "needs to verify my age or update my Google play ( which everything is updated)",
-    "need to be a world class sniper for a good capture"
+    "Why can't we search transactions by keywords",
+    "need any help it's virtually impossible to get through to anyone or to get something resolved",
+    "need to force stop it, searched for update no update avaliable, Updare months later",
+    "Would be nice if instructions were included",
+    "need to update even though it's already up to date",
+    "need to login via mobile device\" Try to login via mobile device; screen is completely covered by a message that can't be removed",
+    "need a pin to sign in"
    ],
-   "pitch": "A Finance app like Chase Mobile, but: works without an account, or simple one-tap login; keep the features users loved in the old version; rock-solid stability as the #1 selling point."
+   "pitch": "A Finance app like Chase Mobile, but: works without an account, or simple one-tap login; keep the features users loved in the old version; fast, human support and a public roadmap."
+  },
+  {
+   "appId": "com.phonevalley.progressive",
+   "title": "Progressive",
+   "developer": "Progressive Insurance",
+   "icon": "https://play-lh.googleusercontent.com/D8FzIGZsEKgEqeTwopON-RWn8oX1ySNjUdfiUQqIXN_Q6O4yorD7s7NezQZ1drLImBhvm9cb3fKR_45Q7RP6",
+   "url": "https://play.google.com/store/apps/details?id=com.phonevalley.progressive&hl=en&gl=us",
+   "rating": 4.63,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 89,
+   "opportunityScore": 32,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 14,
+     "share": 16,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "you guys are ripoff when people have no tickets and everything still raising the prices and we're excellent drivers",
+      "drivewise records your trips and charges you more even if your not driving or even in your vehicle"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 7,
+     "share": 8,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "Glitchy and wont remember you no matter how many times you prompt it...Also wont allow keyboard to drop out of the way to move forward",
+      "App is difficult to navigate. Crashes constantly. Progressive Auto insurance as a whole is absolutely atrocious. Misleading quotes, insurance rate continues to climb every month"
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "used the app before but now I went back to progressive and every time I try to install it freezes my phone and restarts. I have checked storage and have plenty of room. don't know what the problem is.",
+      "I don't like that I cant use save battery mode. I have to go into the app and update if im driving or not. Not sure if Im getting a discount or if this is a scam to raise rates!"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "gets as far as reviewing account and no further upon attempting to log in.",
+      "I don't like the 2 step verification"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 3,
+     "share": 3,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "I don't like that I cant use save battery mode. I have to go into the app and update if im driving or not. Not sure if Im getting a discount or if this is a scam to raise rates!"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to be a computer operator to set this up",
+    "need to make a payment to keep my insurance in force and they you have a computer call me to badger me about it when I haven't missed a payment ever",
+    "need to do anything that is at all complex, it will just take you to the browser"
+   ],
+   "pitch": "A Finance app like Progressive, but: generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point; lightweight, fast app that works on cheap phones."
   },
   {
    "appId": "com.squareup.cash",
@@ -648,145 +719,72 @@
    "installs": "100,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 73,
-   "opportunityScore": 29,
+   "lowStarReviews": 77,
+   "opportunityScore": 30,
    "painPoints": [
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 24,
-     "share": 33,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "accounting has sometimes been confusing and quite not up to date",
-      "Terrible App. I hardly used it except to give and receive cash from one friend and they banned me from ever using this app again. Horrible App"
-     ]
-    },
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 22,
-     "share": 30,
+     "mentions": 24,
+     "share": 31,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "cashapp stole a lot of money from me and can't ever get my funds from them nothing but a big mistake it's my money and sent all my info yet your company probably delayed my funds that now you cant find it in your system and or network not fair",
-      "I will be taking cash app to court for not giving me my refund from doordash"
+      "refunds never get processed correctly",
+      "Seems to be very difficult to retrieve your money. Unnecessarily so."
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 21,
+     "share": 27,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "Cash app really sucks the big one. I have been kicked out of my account and can't get back in without verifying my identity which I have done more than 2 years ago. screw Cash app for real.",
+      "due to issues several months ago I cancelled my account, I'm still. getting emails about my account which I have 0 info about. what's going on please make it stop this has not been good .for me"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
      "mentions": 13,
-     "share": 18,
+     "share": 17,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Cash App will not help you if you get scammed! Customer service was not helpful, which makes me feel like this app isn't a safe option dealing with your finances",
-      "fees & customer service shortcomings"
+      "horrible customer service. they take forever just to review your pending payments.",
+      "Tried to verify my account said it was wrong locked me out for over 3 days and all support will do is say sorry we can't actually do anything to help you. When I called all they said was I can wait or deal with it."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 6,
+     "share": 8,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "your new update keeps it from taking money back that was borrowed",
+      "Used to be good till the ai flagged my cashapp for alleged theft and permanently decided it was right 20 minutes after the disabling of my cashapp. Cashapp support also couldnt even tell me why it was flagged cuz they didnt even know"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 10,
-     "share": 14,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": [
-      "Will not let me logout of old devices that's a major privacy risk fix that please! Overall was working ok",
-      "Cash App will not help you if you get scammed! Customer service was not helpful, which makes me feel like this app isn't a safe option dealing with your finances"
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
      "mentions": 4,
      "share": 5,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "they got rid of a lot of good features. online card is gone. They no longer let you deposit cash. the the app is disorganized, buggy and all around trash"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to be able to add tax",
-    "it should have some privacy",
-    "need to have a cash app account for a program I am joining and I can't get another one set up",
-    "I wish when something happens that is out if your control they would make it easier to get your money back"
-   ],
-   "pitch": "A Finance app like Cash App, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; fast, human support and a public roadmap."
-  },
-  {
-   "appId": "com.kinetic.payme.app",
-   "title": "PayMe - Claim Your Money",
-   "developer": "Prove It",
-   "icon": "https://play-lh.googleusercontent.com/EKwCtoiJyRJbn6AIgIEvOuNmWAEBcvgk52rhm2C3wvpX0iI8nibTBXmYAMXLiYcuz46SNVK_CZTA6DCDZ3WInDQ",
-   "url": "https://play.google.com/store/apps/details?id=com.kinetic.payme.app&hl=en&gl=us",
-   "rating": 4.56,
-   "installs": "500,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 82,
-   "opportunityScore": 28,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 24,
-     "share": 29,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "charging way too many days going to make it like 10 days 5 days the movies made it too many days for people away to the money fix it",
-      "haven't been paid on nothing so far still waiting but we'll see!!!"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 14,
-     "share": 17,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "I downloaded this app because of an ad referring to Colgate, which I had a bad experience with expecting to see an option to apply for a settlement offer that never was mentioned. Scam...",
-      "this app is nothing short of a scam. charging a monthly fee to do something that people can do on their own for free. the app does nothing but connect people to legal services. it's nothing but a middle man."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 7,
-     "share": 9,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "they are stealing info from your accounts",
-      "it's interesting how i can sign up or make an account."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 7,
-     "share": 9,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "Thank you for 1 star reviews don't feel bad contact a lawyer or wait for the class action lawsuit s",
-      "This app not only has horrible support but they do not delete your data nor can you delete your account"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 6,
-     "share": 7,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "Fake app doesn't work at all please beware",
-      "Just loads to a white screen and sits there forever... Nothing I can do. Doesn't work."
+      "scam artist stealing all my money to extra charges try and send 100 bucks and they take the fee from the 100 so I have to send even more which they also take a fee from so when I send 100 I lost 4 bucks then I send 10 and lost another 4 bucks.",
+      "deactivated my account making a dispute on a scam website said they were fraudulent accusations yet still no product"
      ]
     }
    ],
    "featureRequests": [
-    "needs to be debugged"
+    "need more security protocols",
+    "needs to be an option to completely disable Afterpay",
+    "need to fix my account",
+    "need a credit score from a payment processing app that \"won't\" affect my real score"
    ],
-   "pitch": "A Finance app like PayMe - Claim Your Money, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; works without an account, or simple one-tap login."
+   "pitch": "A Finance app like Cash App, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
   },
   {
    "appId": "com.kalshi.mobile",
@@ -794,303 +792,75 @@
    "developer": "KalshiEX LLC",
    "icon": "https://play-lh.googleusercontent.com/xqqztHYjICcovxgfuUeVvD-nrTrJS3xHisZXn7fycgdfm-D7RYxwFeu0jGBjp1rUm_X57YryaotZD-IBLuQdqjg",
    "url": "https://play.google.com/store/apps/details?id=com.kalshi.mobile&hl=en&gl=us",
-   "rating": 4.71,
+   "rating": 4.72,
    "installs": "5,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 87,
+   "lowStarReviews": 91,
    "opportunityScore": 26,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 36,
-     "share": 41,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "I can lose my money in my underwear, on the couch. I no longer have to go to the sports book in person",
-      "huge rip off I bet on the weather to be 64° or higher in Miami and at 4am is was above but because the did it 5 minutes earlier then 4 am I lose my cause u don't wanna pay what a sorry app crowncards is better"
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 12,
-     "share": 14,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "the most garbage app ever, don't download it, it wouldn't even accept my street address, it's giving me false information, won't let me create an account for anything, so garbage, do not download",
-      "I don't know what happens to my account, but someone can help me (Your account remains restricted)"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 11,
-     "share": 13,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": [
-      "This app is a strait scam. I have screen recorded video of me obviously winning, but the app will say I lost and refuse to pay out!! it has been multiple times this has happened! be careful",
-      "Complete scam. I am owed $140 that they refuse to pay. They site their legal disclosure that has absolutely nothing to do with it. Even when you win, they somehow come up with an excuse to how you lost. It's time to sue these people!"
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 6,
-     "share": 7,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "This app is a strait scam. I have screen recorded video of me obviously winning, but the app will say I lost and refuse to pay out!! it has been multiple times this has happened! be careful",
-      "Complete scam. I am owed $140 that they refuse to pay. They site their legal disclosure that has absolutely nothing to do with it. Even when you win, they somehow come up with an excuse to how you lost. It's time to sue these people!"
-     ]
-    },
-    {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Clean, simple interface that does one thing well",
-     "quotes": [
-      "downgrade in interface, at first it would ask me after I put the money before actually settling it to confirm the pick, now it just does it by itself. Also, combo pick screen doesnt show live anymore and its interface is now not the best",
-      "Platform is designed to take as much from you as possible (fees) . insider trading is 100% happening with certain markets. beware. you are 96% likely to u lose your money."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "should add sound effects lol",
-    "should have a chat"
-   ],
-   "pitch": "A Finance app like Kalshi: Trade Sports & Events, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; privacy-first: minimal permissions, no tracking, works offline."
-  },
-  {
-   "appId": "com.onefinance.one",
-   "title": "OnePay – Mobile Banking",
-   "developer": "ONE Finance, Inc.",
-   "icon": "https://play-lh.googleusercontent.com/OAaTPPNOLRXsREaKs3Lale1w2aIslpnadyCe21yrMWjvG0WxpgT9ikAW51Nlrq_u5__zKGFm6T9p3hZZRUm0_2g",
-   "url": "https://play.google.com/store/apps/details?id=com.onefinance.one&hl=en&gl=us",
-   "rating": 4.76,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 74,
-   "opportunityScore": 23,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 29,
-     "share": 39,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "Worst customer service. If you need to perform a charge back it is incredibly difficult. No temporary credit. For updates it's a nightmare to obtain. You can't write checks. I shop at Walmart and have yet to see my 5%.",
-      "over charged me on Walmart order"
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 18,
-     "share": 24,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "I have had more money taken out of this account than any account I have ever owned in my life from stuff I did not even purchase",
-      "i mean y'all made me create an account in hopes that I would get my $10 cash back after my purchase. and it just doesn't work.... so I will not be using this app"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 8,
-     "share": 11,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "Worst customer service. If you need to perform a charge back it is incredibly difficult. No temporary credit. For updates it's a nightmare to obtain. You can't write checks. I shop at Walmart and have yet to see my 5%."
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "Worst customer service. If you need to perform a charge back it is incredibly difficult. No temporary credit. For updates it's a nightmare to obtain. You can't write checks. I shop at Walmart and have yet to see my 5%."
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 4,
-     "share": 5,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "I don't like it at all I've never been able to sign into my account after I created it. I deleted it"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to perform a charge back it is incredibly difficult",
-    "I wish when I redeem my points that it would make it simple and specify the money amount and not points only"
-   ],
-   "pitch": "A Finance app like OnePay – Mobile Banking, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
-  },
-  {
-   "appId": "com.myklarnamobile",
-   "title": "Klarna: Smarter everyday money",
-   "developer": "Klarna Bank AB (publ)",
-   "icon": "https://play-lh.googleusercontent.com/B0A7tuj9KZrPM8BwVOIf6uvAMceRFHBQQxD3PYPRUGbJGXC5j9X6Cy6A2oha_Y0seMCnDyXV0r22VrAqsGvGEg",
-   "url": "https://play.google.com/store/apps/details?id=com.myklarnamobile&hl=en&gl=us",
-   "rating": 4.81,
-   "installs": "50,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 75,
-   "opportunityScore": 23,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 23,
+     "mentions": 28,
      "share": 31,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "I was charged interest for item that was returned.",
-      "I have an active plus membership and the email states \"This is included with your Plus Membership!!!\". Apparently according to customer service agent, it is only available for Premium & Max memberships but no-one really seems to know.. So annoyed."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 12,
-     "share": 16,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "takes to long to get money back to my bank account",
-      "I have paid full amount and this month another £124 is taken from my account, how?"
-     ]
-    },
-    {
-     "theme": "updates",
-     "label": "New update made it worse",
-     "mentions": 8,
-     "share": 11,
-     "fix": "Keep the features users loved in the old version",
-     "quotes": [
-      "This used to be simple and display my loyalty cards on the main screen now when I'm in a shop and try to get them up quickly I have to click thought menus. I will be uninstalling and moving to another app.",
-      "everytime you open the app it needs to be updated and it's so frustrating"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 7,
-     "share": 9,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "I have an active plus membership and the email states \"This is included with your Plus Membership!!!\". Apparently according to customer service agent, it is only available for Premium & Max memberships but no-one really seems to know.. So annoyed.",
-      "Disappointing customer service and membership. Misleading promotions and basically no benefits. Customer service was absolutely useless and time consuming and the app failed 90% of the time. Wasted so much of my time"
-     ]
-    },
-    {
-     "theme": "dataLoss",
-     "label": "Lost data / sync issues",
-     "mentions": 5,
-     "share": 7,
-     "fix": "Reliable local storage + easy backup/export",
-     "quotes": [
-      "this app installed itself. deleted it and am leaving a bad review. definitely not a trust worthy app because of that",
-      "gone way downhill wants you to pay most of the item upfront so yes you pay in 3 but not equal like it used to be. used to use all the time but not now. use paypal pay in 3 much better."
-     ]
-    }
-   ],
-   "featureRequests": [
-    "needs to be updated and it's so frustrating",
-    "needs to be done here",
-    "need to send me access code to login and it then loop like that for couple times and eventually ask me to setup login pin or fingerprint access",
-    "I wish I could understand why this app is so unfriendly to users",
-    "need to split things up such as a single mom like myself"
-   ],
-   "pitch": "A Finance app like Klarna: Smarter everyday money, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; keep the features users loved in the old version."
-  },
-  {
-   "appId": "com.hellobrigit.Brigit",
-   "title": "Brigit: Cash Advance & Credit",
-   "developer": "Brigit",
-   "icon": "https://play-lh.googleusercontent.com/Y5Gun_k5n33RYnyOds5yhhyBokVuCbmvUuaHXzTaRbkdz9CYxNvP4b60GUqKCqskLBA8DlerQk6HBC9Zdun2zQ",
-   "url": "https://play.google.com/store/apps/details?id=com.hellobrigit.Brigit&hl=en&gl=us",
-   "rating": 4.77,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 85,
-   "opportunityScore": 23,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 41,
-     "share": 48,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "DO NOT DOWNLOAD. They claimed to have sent me $$. Never did. but the are charging me monthly to pay on it. I have reached out to customer service and they will NOT respond",
-      "I cancelled you and you charged me again.."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 23,
-     "share": 27,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "app is broken. it had me connect my bank account five times back to back. it's absolutely stupid. I should have only had to do it one time.",
-      "These people charged my bank account for an unauthorized transaction."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 9,
-     "share": 11,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "DO NOT DOWNLOAD. They claimed to have sent me $$. Never did. but the are charging me monthly to pay on it. I have reached out to customer service and they will NOT respond",
-      "Signed me up and charged me for a premium account that I never wanted. Ignored multiple attempts to contact them. Stay far away from these scam artists."
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 6,
-     "share": 7,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "app is broken. it had me connect my bank account five times back to back. it's absolutely stupid. I should have only had to do it one time.",
-      "this app doesn't work. it just doesn't"
+      "questionable inside trading garbage, nothing more than a money laundering operation at your expense.",
+      "kalshi is out to do 1 thing ..get your cash...from fee to transfer your money to kalshi..to fees to place wagers..to fees to withdraw money....the little guy has no chance..making cash on this... DO NOT INSTALL KALSHI"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 6,
-     "share": 7,
+     "mentions": 19,
+     "share": 21,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "Scam, they charge your debit card a membership fee even if you didn't sign up for a membership. FRAUD",
-      "awful to charge a membership for a cash advance. especially when you charge 9$ a month whether you use it or not and only allowed a $50 advance. SCAM SCAM SCAM...."
+      "this got installed on my devices without my permission I don't know what in the world is going on but I don't do sports",
+      "I did NOT get the bonus as stated!! pissed off!! stupid scamming apps! where's my bonus!??"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 10,
+     "share": 11,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "not happy not being able to verify my account for absolutely no reason",
+      "Disgusting customer service. Would not verify my id no matter i did but allowed me to put money in freely just wouldnt let me take it out probably kept like 40 dollars of my money and then canceled my account. DISGUSTED WITH THEM! DO NOT USE!"
+     ]
+    },
+    {
+     "theme": "dataLoss",
+     "label": "Lost data / sync issues",
+     "mentions": 6,
+     "share": 7,
+     "fix": "Reliable local storage + easy backup/export",
+     "quotes": [
+      "biggest scam app ever lost lot of money because they aren't truthfully honest with things and word rules that make it impossible to win anything",
+      "Lame scam Lost eight hundred dollars in two hours."
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 6,
+     "share": 7,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "support does not exist if you ever need help. you will be greeted by the ai chat bot everywhere you turn with the same two responses and it ending the chat itself. worst support ive ever experienced.",
+      "Disgusting customer service. Would not verify my id no matter i did but allowed me to put money in freely just wouldnt let me take it out probably kept like 40 dollars of my money and then canceled my account. DISGUSTED WITH THEM! DO NOT USE!"
      ]
     }
    ],
    "featureRequests": [
-    "should have only had to do it one time",
-    "need to deposit money to get the money smh stupid 🤦",
-    "need to use again twice isnt a glitch",
-    "need a loan every month",
-    "need to pay for a membership or subscription",
-    "need to go out of business do not download this app please do not download this app"
+    "I wish you would accept Google Play credits 😞😞😭",
+    "needs to be fixed",
+    "need to stop false advertising"
    ],
-   "pitch": "A Finance app like Brigit: Cash Advance & Credit, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+   "pitch": "A Finance app like Kalshi: Trade Sports & Events, but: generous free tier, fair one-time price instead of forced subscription; privacy-first: minimal permissions, no tracking, works offline; works without an account, or simple one-tap login."
   },
   {
    "appId": "com.exto.arrow",
@@ -1102,70 +872,302 @@
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 51,
-   "opportunityScore": 22,
+   "lowStarReviews": 64,
+   "opportunityScore": 24,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 27,
-     "share": 53,
+     "mentions": 31,
+     "share": 48,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "I got approved but no money? no 1000.00???",
-      "I feel like Atlas robbed me of my money. I NEVER gave them permission to take money from my bank account. And not only did they take it, I also couldn't spend it off their stinky appa"
+      "God awful; they refused to delete my account and wouldn't let me unpair my bank so they keep taking my money; service chat never gets a real person, and no one answers",
+      "taking money for no reason do not trust this app"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 19,
-     "share": 37,
+     "mentions": 24,
+     "share": 38,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "I just opened the account I would like to take a little more time",
-      "I feel like Atlas robbed me of my money. I NEVER gave them permission to take money from my bank account. And not only did they take it, I also couldn't spend it off their stinky appa"
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 9,
-     "share": 18,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "awful experience no good no customer support",
-      "This is a terrible app if you need an actual human for customer support. Do not waste your time patience or resources here. If i could i would rate it 0/5 stars."
+      "God awful; they refused to delete my account and wouldn't let me unpair my bank so they keep taking my money; service chat never gets a real person, and no one answers",
+      "Do not ever download this ,they took 173 dallors from my account ,when I had 500. init for future payments it's a scam that fee was to use my own money ! most B's thing I've ever heard of be ware of this theifs"
      ]
     },
     {
      "theme": "privacy",
      "label": "Privacy / permissions worries",
-     "mentions": 8,
-     "share": 16,
+     "mentions": 14,
+     "share": 22,
      "fix": "Privacy-first: minimal permissions, no tracking, works offline",
      "quotes": [
-      "The 1000$ sign up bonus is a complete scam don't do it! it's not a sign up bonus at all.",
-      "I feel like Atlas robbed me of my money. I NEVER gave them permission to take money from my bank account. And not only did they take it, I also couldn't spend it off their stinky appa"
+      "Super simple interface that makes tracking my spending and credit score effortless. I love the automatic rewards at everyday spots and the peace of mind with 0% APR and built-in autopay. Definitely one of the smoothest credit-building apps out there!",
+      "Do not ever download this ,they took 173 dallors from my account ,when I had 500. init for future payments it's a scam that fee was to use my own money ! most B's thing I've ever heard of be ware of this theifs"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 7,
+     "share": 11,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "this company is a complete fraud with absolutely no customer support. DO NOT USE THIS COMPANY!",
+      "awful experience no good no customer support"
      ]
     },
     {
      "theme": "ux",
      "label": "Confusing / cluttered design",
-     "mentions": 5,
-     "share": 10,
+     "mentions": 4,
+     "share": 6,
      "fix": "Clean, simple interface that does one thing well",
      "quotes": [
-      "that app is horribly confusing to use. This card is a scam.",
-      "A little complicated and you have to read the fine print but works as advertised."
+      "Super simple interface that makes tracking my spending and credit score effortless. I love the automatic rewards at everyday spots and the peace of mind with 0% APR and built-in autopay. Definitely one of the smoothest credit-building apps out there!",
+      "LIES! From the start they funnel you into their grip without even telling you your credit limit (which is done last!), it's designed with thier interest in mind NOT YOURS. Don't believe the hype."
      ]
     }
    ],
    "featureRequests": [
-    "need an actual human for customer support",
-    "should have told me something when PNC would not even accept them linking this card to my bank account"
+    "WHY CAN'T YOU BE BETTER THAN REST"
    ],
-   "pitch": "A Finance app like Atlas - Rewards Credit Card, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+   "pitch": "A Finance app like Atlas - Rewards Credit Card, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "com.onefinance.one",
+   "title": "OnePay – Mobile Banking",
+   "developer": "ONE Finance, Inc.",
+   "icon": "https://play-lh.googleusercontent.com/OAaTPPNOLRXsREaKs3Lale1w2aIslpnadyCe21yrMWjvG0WxpgT9ikAW51Nlrq_u5__zKGFm6T9p3hZZRUm0_2g",
+   "url": "https://play.google.com/store/apps/details?id=com.onefinance.one&hl=en&gl=us",
+   "rating": 4.76,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 77,
+   "opportunityScore": 23,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 27,
+     "share": 35,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "very hard to withdraw your money",
+      "great concept if it worked. once I get to Walmart cary. I click one pay and it says insufficient funds for down payment. I already have my card on there. yes I have money"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 14,
+     "share": 18,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "the app had an update and it kicked me out won't let me log in no matter what I do neither email or phone number I'm about to find another card company.",
+      "don't recommend because they'll block your card for any reason and then the verification they say to do won't work and you'll have a card you can't use"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 11,
+     "share": 14,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "absolutely a waste of my money do not buy this card it cannot be used any where but at a debit machine in a store NO ONLINE USE AT ALL HOORIBLE EXPERIENCE IF could give it negative stars it would 12 negativestars support was wasteless.just do not do it",
+      "Worst customer service. If you need to perform a charge back it is incredibly difficult. No temporary credit. For updates it's a nightmare to obtain. You can't write checks. I shop at Walmart and have yet to see my 5%."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 5,
+     "share": 6,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "the app had an update and it kicked me out won't let me log in no matter what I do neither email or phone number I'm about to find another card company.",
+      "Worst customer service. If you need to perform a charge back it is incredibly difficult. No temporary credit. For updates it's a nightmare to obtain. You can't write checks. I shop at Walmart and have yet to see my 5%."
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 4,
+     "share": 5,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "The weekly boosts have stopped working for me. I already spent the amount required to unlock it, but the progress for it isn't moving.",
+      "buttons are broken. can't order replacement card, can't activate a card, can't deposit checks. sloppy does not build confidence in your ability to bank my money"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to contact a specialist, I've been down that road, what I need is my money",
+    "needs to be significantly more control",
+    "I wish someone would call me at the phone number that I typed in",
+    "need to keep my info",
+    "need to perform a charge back it is incredibly difficult"
+   ],
+   "pitch": "A Finance app like OnePay – Mobile Banking, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+  },
+  {
+   "appId": "io.unlo",
+   "title": "Unlocked: Get Paid",
+   "developer": "The Spotlight - Online Make Money Earning Apps",
+   "icon": "https://play-lh.googleusercontent.com/gcKHKvsPc8aafLqDCLQNbmq_akCWY-eiS5ZAPeBvGWVnM1CmintaFnH_nDz15hwkdIo6vM-MmHGCW8xQyDnrxQ",
+   "url": "https://play.google.com/store/apps/details?id=io.unlo&hl=en&gl=us",
+   "rating": 4.54,
+   "installs": "100,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 62,
+   "opportunityScore": 23,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 11,
+     "share": 18,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "If and when i cash out real money, you will definitely get 5 stars!",
+      "unlocked and uninstalled must be a lot of AI bollock reviews. make your mind up. better off using just play or money time. and I am not AI garbage if you want to reach out"
+     ]
+    },
+    {
+     "theme": "ads",
+     "label": "Too many ads",
+     "mentions": 8,
+     "share": 13,
+     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
+     "quotes": [
+      "first off, false advertising to the extreme, paid to watch videos IS NOT the same as forced to watch 2 minute ads way below minimal payout, speak of, the minimum withdrawal is 20 dollars and not 5 dollars as your ad implies, Uninstalling immediately.",
+      "makes you watch ads that kick you out of the game and doesn't register that you even did it. rip off games and it's not good it even boarded on the sucks rating."
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 4,
+     "share": 6,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "scam playd for 30 min and nothing it just keeps taking me to stupid games with outrageous #s to complete.",
+      "after seeing you ad that there's no thresholds for withdrawal it's kind of saddening to see that you have a $30 minimum for cash out. this is usually the mark of a scam app. I'm about to delete the app"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 4,
+     "share": 6,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "we will see... Just downloaded and started playing. its all going to come down to how long its going to take me to reach the min. payout amount & how long it takes to recieve reward & the cash out process. I will update my review accordingly in the future.",
+      "must reach $25.00 to cash out will give new update afterwards"
+     ]
+    },
+    {
+     "theme": "audio",
+     "label": "No audio / bad pronunciation",
+     "mentions": 1,
+     "share": 2,
+     "fix": "Native-speaker audio for every letter, word and sentence",
+     "quotes": [
+      "there okay platform with good games but the only thing its u be hear for a long time trying to get to withdraw has the coins 🪙 payout so little and the clock ⏰️ under 49m so other words u need to be playing all day and night to get your first payout"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to speak up about it",
+    "need to be playing all day and night to get your first payout",
+    "need to download games, quick and easy game play",
+    "need to reach $ 50 for payout",
+    "need to download games alot of choices reach 30"
+   ],
+   "pitch": "A Finance app like Unlocked: Get Paid, but: generous free tier, fair one-time price instead of forced subscription; few or no ads (or a one-time \"remove ads\" purchase); privacy-first: minimal permissions, no tracking, works offline."
+  },
+  {
+   "appId": "gov.trumpaccounts.goldeneagle",
+   "title": "Trump Accounts: Official App",
+   "developer": "Department of the Treasury",
+   "icon": "https://play-lh.googleusercontent.com/mGmQIQ658xKWpwVqE_egxKmG4wYN4IZJR_-peWcREi-D_5RMTq7sEZwvzdgMznmu98pETuhyveW9IPRGetZ_",
+   "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle&hl=en&gl=us",
+   "rating": 4.82,
+   "installs": "1,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 141,
+   "opportunityScore": 22,
+   "painPoints": [
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 90,
+     "share": 64,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "doesnt work, and forced facial recognition. made me give it ALL my info, then take pictures of my face from several angles, then said my face does t match my face on driver's liscence. I tried 🤷‍♂️",
+      "App has many glitches and support is very difficult to find"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 38,
+     "share": 27,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "The app never works. Very glitchy. I wish you could just use online, but there is no way to log in. Support says use online web portal, but where is it? For a government app, it sucks. Absolutely horrible.",
+      "I am in some sort of error loop. Sometimes my name is an error, sometimes my birthday, and my ssn. I cant get past the verification stage on this App. I deleted it and will try on a laptop."
+     ]
+    },
+    {
+     "theme": "offline",
+     "label": "Needs internet / no offline mode",
+     "mentions": 7,
+     "share": 5,
+     "fix": "Full offline mode",
+     "quotes": [
+      "pretty frustrating I had to download an app powered by robinhood instead of complete over the internet.",
+      "I've been plagued with issues with \"Error\" dialogs popping up. I'm attempting to complete the sign up, but unable to finish. I've uninstalled and reinstalled several times, tried different networks, etc."
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 5,
+     "share": 4,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "App has many glitches and support is very difficult to find",
+      "My child was eligible to receive $250 from Michael and Susan Dell but never received it. Contacted customer service and they were no help just gave me the run around. Wouldn't recommend."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 3,
+     "share": 2,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": []
+    }
+   ],
+   "featureRequests": [
+    "I wish you could just use online, but there is no way to log in",
+    "Needs a ton of work, all the issues Im having are in the other reviews Im just adding my little star :)",
+    "need to be worked out",
+    "Why can't you download this on a computer",
+    "should have used AI for Dev instead of SI I guess",
+    "need to be an app",
+    "should have taken 10minutes took nearly an hour of repeating steps",
+    "would be great, if it weren't constantly erroring out or giving \"unexpected server error\" messages"
+   ],
+   "pitch": "A Finance app like Trump Accounts: Official App, but: rock-solid stability as the #1 selling point; works without an account, or simple one-tap login; full offline mode."
   },
   {
    "appId": "com.wf.wellsfargomobile",
@@ -1173,33 +1175,33 @@
    "developer": "Wells Fargo Mobile",
    "icon": "https://play-lh.googleusercontent.com/xcX4XKIBmuMuKFzZ0kLOi1QFFzROgKLI4nIHmOLm8m3Cv2GDWnuWrznTmJSW9t6HNohW8bnyE3kvjQ6MvsS-Gg",
    "url": "https://play.google.com/store/apps/details?id=com.wf.wellsfargomobile&hl=en&gl=us",
-   "rating": 4.84,
+   "rating": 4.83,
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 109,
+   "lowStarReviews": 108,
    "opportunityScore": 22,
    "painPoints": [
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 30,
-     "share": 28,
+     "mentions": 27,
+     "share": 25,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "The new update really is inconvenient. Having to open tabs to see accounts was not the right move.",
-      "New update makes the text so small and hard to read!! Individual account names and how much money is in there is difficult to view. Bring back larger text size or at least make it customizable in the app"
+      "the app has issues loading between pages. after the last few updates it has issues loading pages and even signing out. very unresponsive. The only solution is to log out and try again. very frustrating when trying to do multiple actions or pay bills",
+      "deposit check on app doesnt work. trued 3 different phones with the app just to make sure! reason Im getting a another bank account"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
-     "mentions": 20,
+     "mentions": 19,
      "share": 18,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "will not allow me to use the app unless i update to use their AI. this has been the final push to switch banks",
-      "New update made everything way too small. The tabs are too tiny now and there's too many ads, offers and pop-ups from your stupid Ai that no one cares about. Go back to the bigger tabs."
+      "the app has issues loading between pages. after the last few updates it has issues loading pages and even signing out. very unresponsive. The only solution is to log out and try again. very frustrating when trying to do multiple actions or pay bills",
+      "it's not letting me update my Samsung Galaxy Note 9."
      ]
     },
     {
@@ -1209,114 +1211,44 @@
      "share": 16,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "maybe change the holiday deposit policy, someone us can't afford to wait 5 days! they are withholding MY money",
-      "horrible customer service. tap pay doesn't work half the time and most atms don't accept tap cards so you won't have access to your money without the card"
+      "FICO 9 mainly benefits people with medical debt or paid collections, so it often reads higher than an 8 for the same person. But a score only matters if the lender you're applying with pulls that version — and most still pull 8.",
+      "the app has issues loading between pages. after the last few updates it has issues loading pages and even signing out. very unresponsive. The only solution is to log out and try again. very frustrating when trying to do multiple actions or pay bills"
      ]
     },
     {
      "theme": "crashes",
      "label": "Crashes & bugs",
-     "mentions": 11,
-     "share": 10,
+     "mentions": 12,
+     "share": 11,
      "fix": "Rock-solid stability as the #1 selling point",
      "quotes": [
-      "fraud detection sucks. its like 6 factor authorization, approve on app, approve with pin, phone call, approve with face id, then still doesn't work",
-      "horrible customer service. tap pay doesn't work half the time and most atms don't accept tap cards so you won't have access to your money without the card"
+      "deposit check on app doesnt work. trued 3 different phones with the app just to make sure! reason Im getting a another bank account",
+      "For the past week or 2, every time I want to use the app, I have to force stop it. I've uninstalled and installed several times and nothing seems to fix the issue of it freezing and going blank after each use."
      ]
     },
     {
-     "theme": "ux",
-     "label": "Confusing / cluttered design",
-     "mentions": 6,
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 7,
      "share": 6,
-     "fix": "Clean, simple interface that does one thing well",
+     "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "the new App interface really sucks. I want to change it back. This is cluttered, unclear, and a wall of ads and offers devoid of primary functions.",
-      "The app no longer signs out automatically. It gets stuck on a white screen when reopened after it would usually time out. It's annoying and feels insecure"
+      "customer service representatives not helpful and dont provide immediate support when needed. always tell me they cant help me and I have to go into branch",
+      "horrible customer service. tap pay doesn't work half the time and most atms don't accept tap cards so you won't have access to your money without the card"
      ]
     }
    ],
    "featureRequests": [
+    "needs as their system works",
     "need to see my online banking",
     "need to see my entire history of my transfers and in the currency received",
     "need to be notified when interest rates change",
     "need to transfer money I cant between the two accounts anymore",
     "needs to be shut down for fraud",
     "need to take center stage",
-    "should have a Dark mode",
-    "needs a Dark mode especially for the elderly with poor vision their app is too bright and lettering are too light"
+    "should have a Dark mode"
    ],
    "pitch": "A Finance app like Wells Fargo Mobile®, but: works without an account, or simple one-tap login; keep the features users loved in the old version; generous free tier, fair one-time price instead of forced subscription."
-  },
-  {
-   "appId": "com.dave",
-   "title": "Dave: Credit, Cash & Money App",
-   "developer": "Dave Operating LLC",
-   "icon": "https://play-lh.googleusercontent.com/TRPCib-sZOhE-C_ieBuV0ejFdcMn00E0812d26iQ7_k2eZdKr_aquC61SxFoz574Nlz7YnjKKn3N2Ln9jFosg1g",
-   "url": "https://play.google.com/store/apps/details?id=com.dave&hl=en&gl=us",
-   "rating": 4.75,
-   "installs": "10,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 54,
-   "opportunityScore": 22,
-   "painPoints": [
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 26,
-     "share": 48,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "Beware!!! This app charges multiple monthly reoccurring hidden fees even when you're not using any of the apps finance or financial products or services and makes it difficult to cancel the card / close out services.",
-      "SCAM doesn't let you barrow but if you add a card it randomly starts trying to steal money from you. good thing I have the block option. any positive review is likely fake."
-     ]
-    },
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 20,
-     "share": 37,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "no way to contact Dave to talk to them or anything have to be signed in I made my account 5+ years ago I don't even have the phone number the email goes to the phone number too so",
-      "I actually really like the Dave app. However I am frustrated I can't login from my computer. I unfortunately busted my phone, and it wont allow me to view my statements, accounts at all on my computer."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 12,
-     "share": 22,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "no way to contact Dave to talk to them or anything have to be signed in I made my account 5+ years ago I don't even have the phone number the email goes to the phone number too so",
-      "hate these guy, terrible banking apps and horrible customer service. do not used"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": []
-    },
-    {
-     "theme": "accuracy",
-     "label": "Wrong translations / mistakes",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Content checked by native speakers",
-     "quotes": []
-    }
-   ],
-   "featureRequests": [
-    "would be nice if the app took the repayments in increments instead of one chunk",
-    "need to have supposedly and they may charge you a few times because of that membership",
-    "need to be truthful, GOODBYE DAVE APP AND FALSE ADVERTISEMENTS"
-   ],
-   "pitch": "A Finance app like Dave: Credit, Cash & Money App, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
   },
   {
    "appId": "com.onedebit.chime",
@@ -1328,145 +1260,221 @@
    "installs": "10,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 50,
+   "lowStarReviews": 48,
    "opportunityScore": 21,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 15,
-     "share": 30,
+     "mentions": 21,
+     "share": 44,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "it does the job. they charge you fees to send money evening it's to yourself. they sometimes give you boost to overdraft if you qualify. in my opinion just another cashapp",
-      "not properly taking of my money tsa told me they already returned my money from nov. 2nd your telling me I have to wait until January? WHY?"
+      "the longer you keep it the more money you owe them the less your paychecks are",
+      "easy to get your account hacked takes over 90 days to get your money back. I wouldn't recommend this app to anyone"
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 14,
-     "share": 28,
+     "mentions": 19,
+     "share": 40,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "Tried setting up a account, but couldn't get past the second step. it Just kept sending back to the login or sign up page. Cant get past the second step not sure what's wrong with the app..",
-      "keep your passport on hand in case you have login issues. ID scan won't analyze back error"
+      "Names Asia. I can't sign in on mobile whatsoever.",
+      "easy to get your account hacked takes over 90 days to get your money back. I wouldn't recommend this app to anyone"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 8,
-     "share": 16,
-     "fix": "Fast, human support and a public roadmap",
-     "quotes": [
-      "Chime took $15 from my locked card as a \"tip for the community\". I never agreed to it and calling customer service was useless because I was stuck with an AI talking in circles. I will be switching my banking and never trusting chime again.",
-      "GO USE THE X APP!! I used a referral link that did not apply and called support immediately and they couldnt apply it. BAD CUSTOMER SERVICE. I'll never us this app GO USE THE X CARD AND DOWNLOAD X WHERE THEY CARE ABOUT CUSTOMERS!!!!!"
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
      "mentions": 5,
      "share": 10,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "keep your passport on hand in case you have login issues. ID scan won't analyze back error",
-      "this app constantly crashes. I cant even log in without the app crashing and closing edit: yeah none of that worked. still crashing the second I hit enter after putting in the log in info. garbage app"
-     ]
-    },
-    {
-     "theme": "accuracy",
-     "label": "Wrong translations / mistakes",
-     "mentions": 3,
-     "share": 6,
-     "fix": "Content checked by native speakers",
-     "quotes": [
-      "Tried setting up a account, but couldn't get past the second step. it Just kept sending back to the login or sign up page. Cant get past the second step not sure what's wrong with the app..",
-      "something is wrong completely verified myself successfully and signed up but regardless of the amount of tries the app doesn't accept my sign in or verified my dl# I've tried 6 times and says Incorrect email or password which was immediately after I signed up"
-     ]
-    }
-   ],
-   "featureRequests": [
-    "need to speak to done one today contact me today I'm not going to keep this up so reach out today last request thank you"
-   ],
-   "pitch": "A Finance app like Chime – Fee-Free Banking, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
-  },
-  {
-   "appId": "gov.trumpaccounts.goldeneagle",
-   "title": "Trump Accounts: Official App",
-   "developer": "Department of the Treasury",
-   "icon": "https://play-lh.googleusercontent.com/mGmQIQ658xKWpwVqE_egxKmG4wYN4IZJR_-peWcREi-D_5RMTq7sEZwvzdgMznmu98pETuhyveW9IPRGetZ_",
-   "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle&hl=en&gl=us",
-   "rating": 4.78,
-   "installs": "1,000,000+",
-   "free": true,
-   "reviewsSampled": 300,
-   "lowStarReviews": 77,
-   "opportunityScore": 19,
-   "painPoints": [
-    {
-     "theme": "account",
-     "label": "Login / account problems",
-     "mentions": 28,
-     "share": 36,
-     "fix": "Works without an account, or simple one-tap login",
-     "quotes": [
-      "1 question per slide - time consuming slideshow of identity verification. Make sure you have an extra hour set aside.",
-      "Does not allow for different ETFs. Hit a bug where the saved login password showed up in the username field instead of the password field, which is very dangerous if logged. Has the stupid Trump name instead of the proper Section 530A name."
-     ]
-    },
-    {
-     "theme": "pricing",
-     "label": "Paywall / subscription too expensive",
-     "mentions": 7,
-     "share": 9,
-     "fix": "Generous free tier, fair one-time price instead of forced subscription",
-     "quotes": [
-      "Anything with trump's name on it is garbage. They are just trying to dismantle social security. Take the free money and then FDT...",
-      "app errors stole my money, and support couldn't refund me because once its in it cant be remove till kids are 18. so im not using it again. its only lost money since ive started it anyway."
-     ]
-    },
-    {
-     "theme": "crashes",
-     "label": "Crashes & bugs",
-     "mentions": 6,
-     "share": 8,
-     "fix": "Rock-solid stability as the #1 selling point",
-     "quotes": [
-      "Terrible UX for verifying identity. Let me decide when the photo is clear to take the picture rather than auto-take nonsense. And only used the app because the website is even more broken.",
-      "Does not allow for different ETFs. Hit a bug where the saved login password showed up in the username field instead of the password field, which is very dangerous if logged. Has the stupid Trump name instead of the proper Section 530A name."
-     ]
-    },
-    {
-     "theme": "support",
-     "label": "Bad customer support",
-     "mentions": 6,
-     "share": 8,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Does not support family members who want to contribute when not the primary. And website does not support Robinhood banking debit card donation. there would be a lot more donations for kids if fixed. escalate.",
-      "app errors stole my money, and support couldn't refund me because once its in it cant be remove till kids are 18. so im not using it again. its only lost money since ive started it anyway."
+      "it took 1 day for dispute. every purchase that person took from me , no reimbursement. nothing. had to contact fbi cyber/scam lawyer.",
+      "money transfer not working, I called customer service and they don't even know how to fix it. They need to fix their system before they loose customers"
      ]
     },
     {
      "theme": "updates",
      "label": "New update made it worse",
      "mentions": 4,
-     "share": 5,
+     "share": 8,
      "fix": "Keep the features users loved in the old version",
      "quotes": [
-      "Forced to update to continue to use. Now there is a giant \"Contribute\" button on the bottom that blocks info.",
-      "getting a pop-up I need an update but the update is not even available in the play store yet"
+      "won't let me invest. tells me I have to update my info, but tapping that button simply puts me back on the home screen",
+      "I hate the new update with the new app layout!!! this thing sucks and I miss the way I had access to things alot easier before it"
+     ]
+    },
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "don't pay attention to the \"$100 refer a friend with your link\" bc it's complete bullsh!t. this app is a scam. 100% a scam to get you to download and set up an account. don't fall for it.",
+      "it took 1 day for dispute. every purchase that person took from me , no reimbursement. nothing. had to contact fbi cyber/scam lawyer."
      ]
     }
    ],
    "featureRequests": [
-    "need an update but the update is not even available in the play store yet",
-    "Why can't I set up the account on a desktop",
-    "why can't I use a website"
+    "need to fix their system before they loose customers",
+    "need to deposit a paper check, they won't give you the money for almost a week"
    ],
-   "pitch": "A Finance app like Trump Accounts: Official App, but: works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription; rock-solid stability as the #1 selling point."
+   "pitch": "A Finance app like Chime – Fee-Free Banking, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+  },
+  {
+   "appId": "com.myklarnamobile",
+   "title": "Klarna: Smarter everyday money",
+   "developer": "Klarna Bank AB (publ)",
+   "icon": "https://play-lh.googleusercontent.com/B0A7tuj9KZrPM8BwVOIf6uvAMceRFHBQQxD3PYPRUGbJGXC5j9X6Cy6A2oha_Y0seMCnDyXV0r22VrAqsGvGEg",
+   "url": "https://play.google.com/store/apps/details?id=com.myklarnamobile&hl=en&gl=us",
+   "rating": 4.81,
+   "installs": "50,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 62,
+   "opportunityScore": 21,
+   "painPoints": [
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 19,
+     "share": 31,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "This app is a trap, made to pay you more interests. Every feature is made to take as much money from you as possible.",
+      "they suck because they charge me late fee cause no money but I had the money in the account, they spouse to take out but they never tryed"
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 10,
+     "share": 16,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "poor app and services, I can't use my account anymore, so ugly this klarna",
+      "they suck because they charge me late fee cause no money but I had the money in the account, they spouse to take out but they never tryed"
+     ]
+    },
+    {
+     "theme": "support",
+     "label": "Bad customer support",
+     "mentions": 6,
+     "share": 10,
+     "fix": "Fast, human support and a public roadmap",
+     "quotes": [
+      "Was charged. Never received product. Original vendor was contacted to refund. they agreed. That was 10 days ago. stop charging and refund!",
+      "very long waiting for delivery,that's if it ever turns up, customer service is zero. Avoid"
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 5,
+     "share": 8,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "Becoming worse and worse for accessing loyalty cards. It previously launched straight into your loyalty cards. The more \"features\" they add, the more clicks before you can access your cards. Bring back Storcard...!",
+      "With every update the application is getting slower and slower. When trying to open a card it can take even 30-40 seconds to show the card and that is while you wait in line. This used to work way better before"
+     ]
+    },
+    {
+     "theme": "performance",
+     "label": "Slow / heavy / battery drain",
+     "mentions": 4,
+     "share": 6,
+     "fix": "Lightweight, fast app that works on cheap phones",
+     "quotes": [
+      "always wants to say something when i am wanting to use a card at the counter. it slows me down and gets in the way. dont like it",
+      "With every update the application is getting slower and slower. When trying to open a card it can take even 30-40 seconds to show the card and that is while you wait in line. This used to work way better before"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "need to change their policies, they could care less of what you may be experiencing",
+    "need to remove all purchase power",
+    "needs to make up its mind",
+    "I wish one could split the payment up after the purchase"
+   ],
+   "pitch": "A Finance app like Klarna: Smarter everyday money, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
+  },
+  {
+   "appId": "com.propel.ebenefits",
+   "title": "Propel EBT & SNAP Benefits",
+   "developer": "Propel Inc",
+   "icon": "https://play-lh.googleusercontent.com/m-OlrULzTP-Jijp4rp3KoGkuKb5BfAQLV3fGKAa8EfYHD5Sj_te-2yy7RkaTHgH6M0JCj0qBA9Hx57Wk8MqkBq4",
+   "url": "https://play.google.com/store/apps/details?id=com.propel.ebenefits&hl=en&gl=us",
+   "rating": 4.78,
+   "installs": "10,000,000+",
+   "free": true,
+   "reviewsSampled": 300,
+   "lowStarReviews": 42,
+   "opportunityScore": 19,
+   "painPoints": [
+    {
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 5,
+     "share": 12,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "scam this is not a state app or website or affiliate they are a 3rd party app",
+      "it's ok. works for your balance. some resources it provides is nice but the jobs section it a scam. lots of jobs posted aren't real."
+     ]
+    },
+    {
+     "theme": "account",
+     "label": "Login / account problems",
+     "mentions": 4,
+     "share": 10,
+     "fix": "Works without an account, or simple one-tap login",
+     "quotes": [
+      "Does not let me reset my account pin.",
+      "It tells you that your User ID is sent to the Email address that is associated with your Propel account and it is never sent."
+     ]
+    },
+    {
+     "theme": "pricing",
+     "label": "Paywall / subscription too expensive",
+     "mentions": 4,
+     "share": 10,
+     "fix": "Generous free tier, fair one-time price instead of forced subscription",
+     "quotes": [
+      "Do not download this app. it stole from me and took all off my money. they spent it all in New York and Maryland. I woke up and saw 0 dollars in my EBT. I was supposed to buy groceries, and couldn't.",
+      "i honestly hate this app. i click split payment on my stuff and it says i tried to pay for more than i had, its very buggy and it just isnt it. this app was pretty good 2 years ago now it sucks."
+     ]
+    },
+    {
+     "theme": "updates",
+     "label": "New update made it worse",
+     "mentions": 3,
+     "share": 7,
+     "fix": "Keep the features users loved in the old version",
+     "quotes": [
+      "not allowing me to update email address due to other device crashing"
+     ]
+    },
+    {
+     "theme": "crashes",
+     "label": "Crashes & bugs",
+     "mentions": 2,
+     "share": 5,
+     "fix": "Rock-solid stability as the #1 selling point",
+     "quotes": [
+      "can't change my new card number, app keeps glitching up. so frustrating 😫 I've been trying for hours each day 😫",
+      "not allowing me to update email address due to other device crashing"
+     ]
+    }
+   ],
+   "featureRequests": [
+    "Why can't the out-of- state lock and lock be the same feature",
+    "needs to be fixed"
+   ],
+   "pitch": "A Finance app like Propel EBT & SNAP Benefits, but: privacy-first: minimal permissions, no tracking, works offline; works without an account, or simple one-tap login; generous free tier, fair one-time price instead of forced subscription."
   },
   {
    "appId": "com.kikoff.theseus",
@@ -1474,70 +1482,71 @@
    "developer": "Kikoff Inc.",
    "icon": "https://play-lh.googleusercontent.com/Jao53Si8mnsmwDnB3WCQkCAuuqSluYJWxvnpaBt_YuvF4pu5ccWyUpTi3AMAOBXyjuGpre9loOFbqZdF-wgQ",
    "url": "https://play.google.com/store/apps/details?id=com.kikoff.theseus&hl=en&gl=us",
-   "rating": 4.79,
+   "rating": 4.8,
    "installs": "1,000,000+",
    "free": true,
    "reviewsSampled": 300,
-   "lowStarReviews": 55,
-   "opportunityScore": 17,
+   "lowStarReviews": 49,
+   "opportunityScore": 16,
    "painPoints": [
     {
      "theme": "pricing",
      "label": "Paywall / subscription too expensive",
-     "mentions": 29,
-     "share": 53,
+     "mentions": 31,
+     "share": 63,
      "fix": "Generous free tier, fair one-time price instead of forced subscription",
      "quotes": [
-      "they stole money from account and now having issues getting it back.",
-      "They only gave a 50 advance. It said I had a month free and when I canceled before the month I was charged 9.99. I am done with this app."
+      "stop taking money if the checking account is low. force payback is crazy.",
+      "Fraud Charged 34.99 for money to deposit and withdrawal in hour. if I could give it zero I would. There is no real person to talk with all AI generated. Deny requests to speak with management. Use another service. this one is a scam."
      ]
     },
     {
      "theme": "account",
      "label": "Login / account problems",
-     "mentions": 18,
-     "share": 33,
+     "mentions": 15,
+     "share": 31,
      "fix": "Works without an account, or simple one-tap login",
      "quotes": [
-      "they stole money from account and now having issues getting it back.",
-      "isn't available in my state and won't tell me in advance is blocking me from closing my account so it can steal my data"
-     ]
-    },
-    {
-     "theme": "privacy",
-     "label": "Privacy / permissions worries",
-     "mentions": 5,
-     "share": 9,
-     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
-     "quotes": [
-      "is the scam you don't get approved right away! so don't download the app anyone",
-      "CHARGING 10 DOLLARS FOR WHAT A SORRY 25 ADVANCE THATS ONLY 15 YOU GIVING GENIUS YOU PREY ON THE WEAK AND THAYS SAD IM.NPT GIVING 10 A KONTH 4 WHAT YOU NOT DOING NOTHING FOR ME PERIOD YALL SCAMMERS BASICLLY TAKE THAT IN"
+      "stop taking money if the checking account is low. force payback is crazy.",
+      "I get paid at 10:15 p.m. and it tries pulling the account at 12:00 a.m. the day of and then if it doesn't get the money at 12:00 a.m. it considers it late so it's very back and forth I would recommend tilt instead"
      ]
     },
     {
      "theme": "support",
      "label": "Bad customer support",
-     "mentions": 5,
-     "share": 9,
+     "mentions": 6,
+     "share": 12,
      "fix": "Fast, human support and a public roadmap",
      "quotes": [
-      "Really bad support...dont use it",
-      "I had an extra withdrawal from my debit card and have provided proof of this transaction. Their support are not real humans, when using the email thread. I am disputing this transaction as fraudulent with my bank in order to get my money back."
+      "baaaaad. terrible customer service. not to mention the actors in their ads are paid not actual cutomers"
      ]
     },
     {
-     "theme": "ads",
-     "label": "Too many ads",
-     "mentions": 1,
-     "share": 2,
-     "fix": "Few or no ads (or a one-time \"remove ads\" purchase)",
-     "quotes": []
+     "theme": "privacy",
+     "label": "Privacy / permissions worries",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Privacy-first: minimal permissions, no tracking, works offline",
+     "quotes": [
+      "Fraud Charged 34.99 for money to deposit and withdrawal in hour. if I could give it zero I would. There is no real person to talk with all AI generated. Deny requests to speak with management. Use another service. this one is a scam.",
+      "SCAM You can't get cash advance from here. they just want your personal information, guarantee for malicious purposes. all positive reviews are fake DO NOT TRUST."
+     ]
+    },
+    {
+     "theme": "dataLoss",
+     "label": "Lost data / sync issues",
+     "mentions": 3,
+     "share": 6,
+     "fix": "Reliable local storage + easy backup/export",
+     "quotes": [
+      "Ive been using it for a few months now. Always paid early or on time, yet my amount has stayed the same or gone down! They start big and just go down. Unless you play the games or take the surveys of course 😏"
+     ]
     }
    ],
    "featureRequests": [
-    "need an advance so looking at my money is dumb"
+    "need to give some new training to your CSA's"
    ],
-   "pitch": "A Finance app like Grant Cash Advance, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; privacy-first: minimal permissions, no tracking, works offline."
+   "pitch": "A Finance app like Grant Cash Advance, but: generous free tier, fair one-time price instead of forced subscription; works without an account, or simple one-tap login; fast, human support and a public roadmap."
   }
  ]
 }
